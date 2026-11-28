@@ -1,0 +1,683 @@
+{
+ "checkedAt": "2026-11-28T18:00:38Z",
+ "mode": "preflight",
+ "ok": true,
+ "problems": [],
+ "warnings": [
+  {
+   "area": "codes",
+   "msg": "27 of 316 published live codes no longer load or have no match left; hidden via dead-codes.json: sportybet BDA7K9 (every match has started), footballcom BDA7K9 (every match has started), betika BM6Uyq (Sorry. The picks in this betslip are unavailable.), betpawa 0KWR9RF (every match has started), sportybet 8GVJ8L (every match has started), footballcom 8GVJ8L (every match has started), betika 3jPp1D (Sorry. The picks in this betslip are unavailable.), betpawa 1S7V45T (every match has started)"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-strategy-master.yml: cannot dry-run `engine/vendor/strategy_master.py \"${ARGS[@]}\"` (uses shell variables)"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-hs-goals.yml: cannot dry-run `engine/vendor/hs_goals.py \"${ARGS[@]}\"` (uses shell variables)"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-sure80.yml: cannot dry-run `engine/vendor/sure80_reverse.py \"${ARGS[@]}\"` (uses shell variables)"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-master-pipeline.yml: cannot dry-run `engine/vendor/master_pipeline.py \"${ARGS[@]}\"` (uses shell variables)"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-gg.yml: cannot dry-run `engine/vendor/gg_strategy.py \"${ARGS[@]}\"` (uses shell variables)"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-nysm.yml: cannot dry-run `engine/vendor/nysm_v2.py \"${ARGS[@]}\"` (uses shell variables)"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-nt-tomorrow.yml: cannot dry-run `engine/vendor/nt_tomorrow.py \"${ARGS[@]}\"` (uses shell variables)"
+  },
+  {
+   "area": "strategies",
+   "msg": "20 picks in 2026-11-29's file kick off before 2026-11-29, i.e. already today (e.g. ['Birmingham City v Bolton Wanderers (2026-11-28, ah-minus-one.json)', 'Brighton v Newcastle (2026-11-28, ah-minus-one.json)', 'Elche CF v Atletico Madrid (2026-11-28, ah-minus-one.json)'])"
+  }
+ ],
+ "healed": [
+  "hid 27 dead codes on the site (dead-codes.json)"
+ ],
+ "passed": [
+  {
+   "area": "code",
+   "msg": "no undefined names in engine/ (pyflakes)"
+  },
+  {
+   "area": "code",
+   "msg": "engine.check_rules passed"
+  },
+  {
+   "area": "code",
+   "msg": "115 engine files compile; 14 engine modules checked for import"
+  },
+  {
+   "area": "site",
+   "msg": "all 217 pages return 200"
+  },
+  {
+   "area": "site",
+   "msg": "home-picks.json fresh (10.9h old)"
+  },
+  {
+   "area": "site",
+   "msg": "picks.json fresh (17.7h old)"
+  },
+  {
+   "area": "site",
+   "msg": "high_odds.json fresh (1.1h old)"
+  },
+  {
+   "area": "site",
+   "msg": "hot-picks.json fresh (1.7h old)"
+  },
+  {
+   "area": "site",
+   "msg": "record.json fresh (1.1h old)"
+  },
+  {
+   "area": "site",
+   "msg": "news-hub.json fresh (0.4h old)"
+  },
+  {
+   "area": "site",
+   "msg": "live-scores.json fresh (0.3h old)"
+  },
+  {
+   "area": "site",
+   "msg": "data-meta.json fresh (0.4h old)"
+  },
+  {
+   "area": "site",
+   "msg": "staked-codes.json fresh (0.3h old)"
+  },
+  {
+   "area": "site",
+   "msg": "fixtures.js fresh (0.4h old)"
+  },
+  {
+   "area": "site",
+   "msg": "sportybet-odds.js fresh (0.4h old)"
+  },
+  {
+   "area": "site",
+   "msg": "current-data.js fresh (0.4h old)"
+  },
+  {
+   "area": "favourites",
+   "msg": "favourites by league: 42 leagues, 238 fixtures on the site"
+  },
+  {
+   "area": "actions",
+   "msg": "on-time ticker is running"
+  },
+  {
+   "area": "actions",
+   "msg": "engine-fav-leagues.yml 06:00 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "engine-strategy-master.yml 06:00 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "engine-morning.yml 07:00 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "engine-shield.yml 21:00 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "engine-hs-goals.yml 21:30 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "engine-m1m2.yml 21:45 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "engine-daily.yml 22:00 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "engine-sure80.yml 22:00 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "engine-master-pipeline.yml 22:45 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "engine-strategies.yml 22:30 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "engine-gg.yml 23:10 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "engine-nysm.yml 23:30 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "engine-nt-tomorrow.yml 23:50 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "engine-settle.yml 16:15 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "sportybet-odds.yml 15:19 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "engine-self-heal.yml 14:15 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "daymasters-guard.yml 17:40 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "engine-refresh.yml 17:25 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "daily-picks-email.yml 00:15 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "results-email.yml 00:30 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "tracker-email.yml 00:45 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "post-social.yml 00:50 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "engine-health.yml 07:30 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "engine-watchdog.yml 17:35 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "monitor.yml 13:17 slot succeeded"
+  },
+  {
+   "area": "registry",
+   "msg": "42 workflows read, 20 run engine commands, 26 on the ticker"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-daily.yml: python -m engine.pipeline daily --dry-run ran clean in 62s"
+  },
+  {
+   "area": "strategies",
+   "msg": "47 favourites picks for 2026-11-29: fields, odds and DC veto all fine"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-fav-leagues.yml: python -m engine.pipeline fav --dry-run ran clean in 42s"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-morning.yml: python -m engine.pipeline morning --dry-run ran clean in 33s"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-shield.yml: python -m engine.pipeline shield --dry-run ran clean in 151s"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-m1m2.yml: python -m engine.vendor.m1m2 ran clean in 59s"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-m1m2.yml: python -m engine.vendor.safe50 ran clean in 46s"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-m1m2.yml: python engine/vendor/prune_live.py /home/runner/work/Predict2u/Predict2u ran clean in 0s"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-strategies.yml: python -m engine.vendor.three_strategies 4 ran clean in 44s"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-strategies.yml: python engine/vendor/three_strategies.py 4 ran clean in 50s"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-strategies.yml: python engine/vendor/verzzify_banker.py ran clean in 43s"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-strategies.yml: python engine/vendor/nerdytips_strategies.py ran clean in 37s"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-strategies.yml: python -m engine.vendor.nerdytips_strategies ran clean in 39s"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-strategies.yml: python engine/vendor/daily_master.py /home/runner/work/Predict2u/Predict2u ran clean in 1s"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-strategies.yml: python engine/vendor/share_cards.py /home/runner/work/Predict2u/Predict2u ran clean in 3s"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-settle.yml: python -m engine.pipeline settle ran clean in 26s"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-refresh.yml: python engine/vendor/news_hub.py /home/runner/work/Predict2u/Predict2u ran clean in 3s"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-refresh.yml: python engine/vendor/live_scores.py /home/runner/work/Predict2u/Predict2u ran clean in 0s"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-refresh.yml: python engine/vendor/staked_feed.py /home/runner/work/Predict2u/Predict2u ran clean in 3s"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-hot-picks.yml: python -m engine.pipeline hot --dry-run ran clean in 0s"
+  }
+ ],
+ "sections": {
+  "codes": {
+   "checked": 316,
+   "dead": [
+    {
+     "book": "sportybet",
+     "code": "BDA7K9",
+     "reason": "every match has started",
+     "in": [
+      "home-picks.json"
+     ]
+    },
+    {
+     "book": "footballcom",
+     "code": "BDA7K9",
+     "reason": "every match has started",
+     "in": [
+      "home-picks.json"
+     ]
+    },
+    {
+     "book": "betika",
+     "code": "BM6Uyq",
+     "reason": "Sorry. The picks in this betslip are unavailable.",
+     "in": [
+      "home-picks.json"
+     ]
+    },
+    {
+     "book": "betpawa",
+     "code": "0KWR9RF",
+     "reason": "every match has started",
+     "in": [
+      "home-picks.json"
+     ]
+    },
+    {
+     "book": "sportybet",
+     "code": "8GVJ8L",
+     "reason": "every match has started",
+     "in": [
+      "home-picks.json"
+     ]
+    },
+    {
+     "book": "footballcom",
+     "code": "8GVJ8L",
+     "reason": "every match has started",
+     "in": [
+      "home-picks.json"
+     ]
+    },
+    {
+     "book": "betika",
+     "code": "3jPp1D",
+     "reason": "Sorry. The picks in this betslip are unavailable.",
+     "in": [
+      "home-picks.json"
+     ]
+    },
+    {
+     "book": "betpawa",
+     "code": "1S7V45T",
+     "reason": "every match has started",
+     "in": [
+      "home-picks.json"
+     ]
+    },
+    {
+     "book": "sportybet",
+     "code": "DXZXYV",
+     "reason": "every match has started",
+     "in": [
+      "hot-picks.json"
+     ]
+    },
+    {
+     "book": "footballcom",
+     "code": "DXZXYV",
+     "reason": "every match has started",
+     "in": [
+      "hot-picks.json"
+     ]
+    },
+    {
+     "book": "betika",
+     "code": "m9pNHT",
+     "reason": "Sorry. The picks in this betslip are unavailable.",
+     "in": [
+      "hot-picks.json"
+     ]
+    },
+    {
+     "book": "betpawa",
+     "code": "5MF04MN",
+     "reason": "every match has started",
+     "in": [
+      "hot-picks.json"
+     ]
+    },
+    {
+     "book": "sportybet",
+     "code": "F5W5M7",
+     "reason": "every match has started",
+     "in": [
+      "hot-picks.json"
+     ]
+    },
+    {
+     "book": "footballcom",
+     "code": "F5W5M7",
+     "reason": "every match has started",
+     "in": [
+      "hot-picks.json"
+     ]
+    },
+    {
+     "book": "msport",
+     "code": "B3P2YFD",
+     "reason": "The code has expired.",
+     "in": [
+      "hot-picks.json"
+     ]
+    },
+    {
+     "book": "betika",
+     "code": "tUq9MA",
+     "reason": "Sorry. The picks in this betslip are unavailable.",
+     "in": [
+      "hot-picks.json"
+     ]
+    },
+    {
+     "book": "betpawa",
+     "code": "UQMLKD2",
+     "reason": "not found",
+     "in": [
+      "hot-picks.json"
+     ]
+    },
+    {
+     "book": "sportybet",
+     "code": "C82E4X",
+     "reason": "every match has started",
+     "in": [
+      "hot-picks.json"
+     ]
+    },
+    {
+     "book": "footballcom",
+     "code": "C82E4X",
+     "reason": "every match has started",
+     "in": [
+      "hot-picks.json"
+     ]
+    },
+    {
+     "book": "betika",
+     "code": "9UcHs9",
+     "reason": "Sorry. The picks in this betslip are unavailable.",
+     "in": [
+      "hot-picks.json"
+     ]
+    },
+    {
+     "book": "betpawa",
+     "code": "N5JO7CA",
+     "reason": "every match has started",
+     "in": [
+      "hot-picks.json"
+     ]
+    },
+    {
+     "book": "sportybet",
+     "code": "89B04A",
+     "reason": "every match has started",
+     "in": [
+      "hot-picks.json"
+     ]
+    },
+    {
+     "book": "footballcom",
+     "code": "89B04A",
+     "reason": "every match has started",
+     "in": [
+      "hot-picks.json"
+     ]
+    },
+    {
+     "book": "msport",
+     "code": "B3P2YFP",
+     "reason": "The code has expired.",
+     "in": [
+      "hot-picks.json"
+     ]
+    },
+    {
+     "book": "betika",
+     "code": "rp8tZL",
+     "reason": "Sorry. The picks in this betslip are unavailable.",
+     "in": [
+      "hot-picks.json"
+     ]
+    },
+    {
+     "book": "betpawa",
+     "code": "D692RE9",
+     "reason": "not found",
+     "in": [
+      "hot-picks.json"
+     ]
+    },
+    {
+     "book": "betika",
+     "code": "a6Xw3W",
+     "reason": "Sorry. The picks in this betslip are unavailable.",
+     "in": [
+      "hot-picks.json"
+     ]
+    }
+   ],
+   "uncheckable": []
+  },
+  "strategies": [
+   {
+    "workflow": "engine-daily.yml",
+    "command": "-m engine.pipeline daily --dry-run",
+    "rc": 0,
+    "seconds": 62,
+    "errors": [],
+    "tail": "12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/inject_exempt.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/prune_live.py /home/runner/work/Predict2u/Predict2u\npublish: free-codes mode (p2u-free-mode.js) — nothing flagged or sealed; unsealed nothing\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/high_odds.py /home/runner/work/Predict2u/Predict2u --settle-only\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/split_codes.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/daily_master.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/prune_live.py /home/runner/work/Predict2u/Predict2u\npublish: free-codes mode (p2u-free-mode.js) — nothing flagged or sealed; unsealed nothing\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/build_record.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/share_cards.py /home/runner/work/Predict2u/Predict2u\npublish: Telegram skipped (TELEGRAM_BOT_TOKEN / TELEGRAM_CHANNEL not set)\n"
+   },
+   {
+    "workflow": "engine-fav-leagues.yml",
+    "command": "-m engine.pipeline fav --dry-run",
+    "rc": 0,
+    "seconds": 42,
+    "errors": [],
+    "tail": "res\":44,\"fixturesUsed\":44,\"input\":49,\"job\":\"pipeline-fav\",\"kept\":49,\"known\":0,\"script\":\"scan\",\"threshold\":300,\"topDropped\":{},\"ts\":\"2026-11-28T18:02:38Z\"}\n561 /home/runner/work/Predict2u/Predict2u/engine/data/sb.json\n52 leagues 27 picks [('Safe slip (low risk)', 2.01, 5, None), ('Medium slip (balanced)', 8.8, 14, None), ('Alternative B: skip the top 5 (>=25)', 27.67, 19, None)]\nfavDayMaster 2026-11-29 legs 18 of 18 odds 19.59 parts 1 codes {}\nfavDayMaster 2026-11-30 legs 9 of 9 odds 4.43 parts 1 codes {}\nfavLeagues 2026-11-29 leagues 52 picks 47 {'2026-11-28': {'sportybet': ['CX86VN', 'EXS8MV'], 'footballcom': ['CX86VN', 'EXS8MV'], 'msport': ['B3Q9WV2', 'B3Q9X2C'], 'betika': ['vTLSb9', 'b9sY8d'], 'betpawa': ['HX41W1R', 'OY5SETB']}, '2026-11-29': {'sportybet': ['DMQC01'], 'footballcom': ['DMQC01'], 'msport': ['B3Q9X7S'], 'betika': ['Gmn8LT'], 'betpawa': ['3ID6PNZ']}, '2026-11-30': {}}\nfavLeagues: dry run, home-picks.json not written\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/scan.py\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/run.py 2026-11-29 --days 2\ninbox: kept 21 extra picks, dropped 16, combined slips 2\ncollect: /home/runner/work/Predict2u/Predict2u/engine/data/2026-11-29.json picks 47\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/fav_leagues.py /home/runner/work/Predict2u/Predict2u --dry-run\n"
+   },
+   {
+    "workflow": "engine-morning.yml",
+    "command": "-m engine.pipeline morning --dry-run",
+    "rc": 0,
+    "seconds": 33,
+    "errors": [],
+    "tail": "2h; λ 2.56-1.62; model 73% vs implied 65% (edge 12%); table 9 v 11/18\n  PICK 20:00 SE Palmeiras SP v Estudiantes de La Plata | 2nd Half - Total Over 0.5 @ 1.4 ev=15.44% p=82% — season+form; λ 2.03-1.13; model 82% vs implied 71% (edge 15%); table 2 v 2/4\n  PICK 20:30 Vitoria SC Guimaraes v Estrela Amadora | Away O/U Under 1.5 @ 1.44 ev=13.39% p=79% — season+form+h2h; λ 1.74-0.86; model 79% vs implied 69% (edge 13%); table 13 v 12/18\n  PICK 21:30 Philadelphia Union v New England Revolution | Home O/U Under 2.5 @ 1.48 ev=9.38% p=74% — season+form+h2h; λ 1.77-1.31; model 74% vs implied 68% (edge 9%); table 6 v 3/30\n  skip Velez Sarsfield v CA Independiente Avellaneda: no 1.20–1.60 market with an edge\n  skip Fortaleza EC CE v Criciuma EC SC: even matchup (5 v 4/20)\n  skip Deportivo Madryn v Gimnasia y Esgrima de Jujuy: even matchup (4 v 4/18)\n  PICK 23:00 Sportivo Trinidense v Recoleta FC | Home O/U Under 2.5 @ 1.5 ev=15.90% p=77% — season+form+h2h; λ 1.64-1.18; model 77% vs implied 67% (edge 16%); table 4 v 11/12\n  skip FC Cincinnati v Nashville SC: no 1.20–1.60 market with an edge\ndry-run slip 1: 5 legs, 8.93 odds\ndry-run slip 2: 5 legs, 4.95 odds\ndry-run slip 3: 5 legs, 7.12 odds\ndry-run slip 4: 1 legs, 1.5 odds\ndry-run master: 16 legs, 472.21 odds\npublish: dry-run, not writing home-picks.json\n{\n  \"picked\": 16,\n  \"slips\": 0,\n  \"rejected\": 9\n}\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/sb_morning_markets.py --dry-run\n"
+   },
+   {
+    "workflow": "engine-shield.yml",
+    "command": "-m engine.pipeline shield --dry-run",
+    "rc": 0,
+    "seconds": 151,
+    "errors": [],
+    "tail": "12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/inject_exempt.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/prune_live.py /home/runner/work/Predict2u/Predict2u\npublish: free-codes mode (p2u-free-mode.js) — nothing flagged or sealed; unsealed nothing\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/high_odds.py /home/runner/work/Predict2u/Predict2u --settle-only\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/split_codes.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/daily_master.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/prune_live.py /home/runner/work/Predict2u/Predict2u\npublish: free-codes mode (p2u-free-mode.js) — nothing flagged or sealed; unsealed nothing\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/build_record.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/share_cards.py /home/runner/work/Predict2u/Predict2u\npublish: Telegram skipped (TELEGRAM_BOT_TOKEN / TELEGRAM_CHANNEL not set)\n"
+   },
+   {
+    "workflow": "engine-m1m2.yml",
+    "command": "-m engine.vendor.m1m2",
+    "rc": 0,
+    "seconds": 59,
+    "errors": [],
+    "tail": "busy-day: {\"busy\":true,\"capable\":3,\"date\":\"2026-11-28\",\"dropped\":58,\"fixtures\":73,\"fixturesUsed\":673,\"input\":83,\"job\":\"m1m2\",\"kept\":25,\"known\":22,\"script\":\"m1m2\",\"threshold\":300,\"topDropped\":{\"Belgium - Nationale 1 ACFF\":4,\"Bolivia - Division Profesional\":3,\"Guatemala - Liga Nacional\":6,\"Mexico - Liga Primera Premier\":4,\"USA - USL Super League, Women\":4},\"ts\":\"2026-11-28T18:06:24Z\"}\nbusy-day: {\"busy\":true,\"capable\":30,\"date\":\"2026-11-29\",\"dropped\":592,\"fixtures\":582,\"fixturesUsed\":582,\"input\":696,\"job\":\"m1m2\",\"kept\":104,\"known\":74,\"script\":\"m1m2\",\"threshold\":300,\"topDropped\":{\"France - U19 National\":10,\"Italy - Serie D, Group A\":9,\"Japan - J2 League\":9,\"Japan - J3 League\":9,\"Spain - U19 Division de Honor Juvenil\":10},\"ts\":\"2026-11-28T18:06:24Z\"}\nbusy-day: {\"busy\":false,\"capable\":0,\"date\":\"2026-11-30\",\"dropped\":0,\"fixtures\":44,\"fixturesUsed\":44,\"input\":49,\"job\":\"m1m2\",\"kept\":49,\"known\":0,\"script\":\"m1m2\",\"threshold\":300,\"topDropped\":{},\"ts\":\"2026-11-28T18:06:24Z\"}\nm1m2: 256 events in 4 days\nm1m2 raw {'M1': 13, 'M2': 2, 'T2': 9}\nm1m2 kept {'M1': 4, 'M2': 0, 'MIXED': 5} dropped 15\nM1 no bookmaker returned a code M1 Team or Over 2.5\nMIXED no bookmaker returned a code M1/M2 team 2+\n{\n \"counts\": {\n  \"M1\": 4,\n  \"M2\": 0,\n  \"MIXED\": 5\n },\n \"slips\": []\n}\n"
+   },
+   {
+    "workflow": "engine-m1m2.yml",
+    "command": "-m engine.vendor.safe50",
+    "rc": 0,
+    "seconds": 46,
+    "errors": [],
+    "tail": "busy-day: {\"busy\":true,\"capable\":3,\"date\":\"2026-11-28\",\"dropped\":58,\"fixtures\":73,\"fixturesUsed\":673,\"input\":83,\"job\":\"safe50\",\"kept\":25,\"known\":22,\"script\":\"safe50\",\"threshold\":300,\"topDropped\":{\"Belgium - Nationale 1 ACFF\":4,\"Bolivia - Division Profesional\":3,\"Guatemala - Liga Nacional\":6,\"Mexico - Liga Primera Premier\":4,\"USA - USL Super League, Women\":4},\"ts\":\"2026-11-28T18:07:23Z\"}\nbusy-day: {\"busy\":true,\"capable\":30,\"date\":\"2026-11-29\",\"dropped\":592,\"fixtures\":582,\"fixturesUsed\":582,\"input\":696,\"job\":\"safe50\",\"kept\":104,\"known\":74,\"script\":\"safe50\",\"threshold\":300,\"topDropped\":{\"France - U19 National\":10,\"Italy - Serie D, Group A\":9,\"Japan - J2 League\":9,\"Japan - J3 League\":9,\"Spain - U19 Division de Honor Juvenil\":10},\"ts\":\"2026-11-28T18:07:23Z\"}\nbusy-day: {\"busy\":false,\"capable\":0,\"date\":\"2026-11-30\",\"dropped\":0,\"fixtures\":44,\"fixturesUsed\":44,\"input\":49,\"job\":\"safe50\",\"kept\":49,\"known\":0,\"script\":\"safe50\",\"threshold\":300,\"topDropped\":{},\"ts\":\"2026-11-28T18:07:23Z\"}\nsafe50: 256 events in 4 days\nsafe50 priced 0\nsafe50 kept 0 dropped 0 checked 0\nsafe50 no code for Safest market\n{\n \"kept\": 0,\n \"slips\": []\n}\n"
+   },
+   {
+    "workflow": "engine-m1m2.yml",
+    "command": "engine/vendor/prune_live.py /home/runner/work/Predict2u/Predict2u",
+    "rc": 0,
+    "seconds": 0,
+    "errors": [],
+    "tail": "home-picks unchanged\npicks.json unchanged\nhot-picks pruned 2 slips 6 picks\nhigh_odds pruned 3 active 120 history\nremoved 0 changed\n"
+   },
+   {
+    "workflow": "engine-strategies.yml",
+    "command": "-m engine.vendor.three_strategies 4",
+    "rc": 0,
+    "seconds": 44,
+    "errors": [],
+    "tail": "busy-day: {\"busy\":true,\"capable\":3,\"date\":\"2026-11-28\",\"dropped\":58,\"fixtures\":73,\"fixturesUsed\":673,\"input\":83,\"job\":\"three_strategies\",\"kept\":25,\"known\":22,\"script\":\"three_strategies\",\"threshold\":300,\"topDropped\":{\"Belgium - Nationale 1 ACFF\":4,\"Bolivia - Division Profesional\":3,\"Guatemala - Liga Nacional\":6,\"Mexico - Liga Primera Premier\":4,\"USA - USL Super League, Women\":4},\"ts\":\"2026-11-28T18:08:09Z\"}\nbusy-day: {\"busy\":true,\"capable\":30,\"date\":\"2026-11-29\",\"dropped\":592,\"fixtures\":582,\"fixturesUsed\":582,\"input\":696,\"job\":\"three_strategies\",\"kept\":104,\"known\":74,\"script\":\"three_strategies\",\"threshold\":300,\"topDropped\":{\"France - U19 National\":10,\"Italy - Serie D, Group A\":9,\"Japan - J2 League\":9,\"Japan - J3 League\":9,\"Spain - U19 Division de Honor Juvenil\":10},\"ts\":\"2026-11-28T18:08:09Z\"}\nbusy-day: {\"busy\":false,\"capable\":0,\"date\":\"2026-11-30\",\"dropped\":0,\"fixtures\":44,\"fixturesUsed\":44,\"input\":49,\"job\":\"three_strategies\",\"kept\":49,\"known\":0,\"script\":\"three_strategies\",\"threshold\":300,\"topDropped\":{},\"ts\":\"2026-11-28T18:08:09Z\"}\nthree_strategies: scanning 256 events (days=4)\nthree_strategies diag {'events': 0, 'no_data': 256, 'raw': 0, 'gated': 0, 'dropped': 0}\npool 0 by strategy: {'o25-2of3': 0, 'top3-form-win': 0, 'top3-form-dnb': 0, 'bottom3-form-dc': 0, 'weaker-score': 0, 'ah-minus1-screen': 0}\nwrote []\n"
+   },
+   {
+    "workflow": "engine-strategies.yml",
+    "command": "engine/vendor/three_strategies.py 4",
+    "rc": 0,
+    "seconds": 50,
+    "errors": [],
+    "tail": "busy-day: {\"busy\":true,\"capable\":3,\"date\":\"2026-11-28\",\"dropped\":58,\"fixtures\":73,\"fixturesUsed\":673,\"input\":83,\"job\":\"three_strategies\",\"kept\":25,\"known\":22,\"script\":\"three_strategies\",\"threshold\":300,\"topDropped\":{\"Belgium - Nationale 1 ACFF\":4,\"Bolivia - Division Profesional\":3,\"Guatemala - Liga Nacional\":6,\"Mexico - Liga Primera Premier\":4,\"USA - USL Super League, Women\":4},\"ts\":\"2026-11-28T18:08:56Z\"}\nbusy-day: {\"busy\":true,\"capable\":30,\"date\":\"2026-11-29\",\"dropped\":592,\"fixtures\":582,\"fixturesUsed\":582,\"input\":696,\"job\":\"three_strategies\",\"kept\":104,\"known\":74,\"script\":\"three_strategies\",\"threshold\":300,\"topDropped\":{\"France - U19 National\":10,\"Italy - Serie D, Group A\":9,\"Japan - J2 League\":9,\"Japan - J3 League\":9,\"Spain - U19 Division de Honor Juvenil\":10},\"ts\":\"2026-11-28T18:08:56Z\"}\nbusy-day: {\"busy\":false,\"capable\":0,\"date\":\"2026-11-30\",\"dropped\":0,\"fixtures\":44,\"fixturesUsed\":44,\"input\":49,\"job\":\"three_strategies\",\"kept\":49,\"known\":0,\"script\":\"three_strategies\",\"threshold\":300,\"topDropped\":{},\"ts\":\"2026-11-28T18:08:56Z\"}\nthree_strategies: scanning 256 events (days=4)\nthree_strategies diag {'events': 0, 'no_data': 256, 'raw': 0, 'gated': 0, 'dropped': 0}\npool 0 by strategy: {'o25-2of3': 0, 'top3-form-win': 0, 'top3-form-dnb': 0, 'bottom3-form-dc': 0, 'weaker-score': 0, 'ah-minus1-screen': 0}\nwrote []\n"
+   },
+   {
+    "workflow": "engine-strategies.yml",
+    "command": "engine/vendor/verzzify_banker.py",
+    "rc": 0,
+    "seconds": 43,
+    "errors": [],
+    "tail": "busy-day: {\"busy\":true,\"capable\":3,\"date\":\"2026-11-28\",\"dropped\":31,\"fixtures\":73,\"fixturesUsed\":673,\"input\":56,\"job\":\"verzzify_banker\",\"kept\":25,\"known\":22,\"script\":\"verzzify_banker\",\"threshold\":300,\"topDropped\":{\"Bolivia - Division Profesional\":3,\"Chile - Primera Division\":2,\"Ecuador - LigaPro Primera A\":2,\"Guatemala - Liga Nacional\":6,\"International Clubs - CAF Confederations Cup\":2},\"ts\":\"2026-11-28T18:09:37Z\"}\nbusy-day: {\"busy\":true,\"capable\":30,\"date\":\"2026-11-29\",\"dropped\":404,\"fixtures\":582,\"fixturesUsed\":582,\"input\":508,\"job\":\"verzzify_banker\",\"kept\":104,\"known\":74,\"script\":\"verzzify_banker\",\"threshold\":300,\"topDropped\":{\"Italy - Serie D, Group A\":9,\"Italy - Serie D, Group B\":9,\"Italy - Serie D, Group E\":9,\"Japan - J2 League\":9,\"Japan - J3 League\":9},\"ts\":\"2026-11-28T18:09:37Z\"}\nbusy-day: {\"busy\":false,\"capable\":0,\"date\":\"2026-11-30\",\"dropped\":0,\"fixtures\":44,\"fixturesUsed\":44,\"input\":40,\"job\":\"verzzify_banker\",\"kept\":40,\"known\":0,\"script\":\"verzzify_banker\",\"threshold\":300,\"topDropped\":{},\"ts\":\"2026-11-28T18:09:37Z\"}\nverzzify scan added 11\nverzzify: candidates 2 packed 0 @0 (dropped 9)\nverzzify: no banker today (would be under 25 without padding)\n"
+   },
+   {
+    "workflow": "engine-strategies.yml",
+    "command": "engine/vendor/nerdytips_strategies.py",
+    "rc": 0,
+    "seconds": 37,
+    "errors": [],
+    "tail": "busy-day: {\"busy\":true,\"capable\":1,\"date\":\"2026-11-28\",\"dropped\":8,\"fixtures\":73,\"fixturesUsed\":673,\"input\":30,\"job\":\"nerdytips_strategies\",\"kept\":22,\"known\":21,\"script\":\"nerdytips_strategies\",\"threshold\":300,\"topDropped\":{\"Chile - Primera Division\":2,\"International - CONCACAF Championship, Women\":1,\"International - FIFA World Cup, Women, Qualification\":1,\"International Clubs - CAF Confederations Cup\":2,\"Spain - LALIGA HYPERMOTION\":1},\"ts\":\"2026-11-28T18:10:16Z\"}\nbusy-day: {\"busy\":true,\"capable\":14,\"date\":\"2026-11-29\",\"dropped\":156,\"fixtures\":582,\"fixturesUsed\":582,\"input\":221,\"job\":\"nerdytips_strategies\",\"kept\":65,\"known\":51,\"script\":\"nerdytips_strategies\",\"threshold\":300,\"topDropped\":{\"Italy - Serie D, Group A\":9,\"Italy - Serie D, Group B\":9,\"Italy - Serie D, Group E\":9,\"Japan - J2 League\":9,\"Japan - J3 League\":9},\"ts\":\"2026-11-28T18:10:16Z\"}\nnerdytips: 0 picks -> /home/runner/work/Predict2u/Predict2u/engine/inbox/nerdytips-strategies.json ({'streak_2plus': 0, 'team_win_lt_150': 0, 'draw_rules': 0, 'heavy_home_fav': 0, 'team_total_o25': 0, 'exclusive_o25': 0, 'betmines_trends': 0})\n"
+   },
+   {
+    "workflow": "engine-strategies.yml",
+    "command": "-m engine.vendor.nerdytips_strategies",
+    "rc": 0,
+    "seconds": 39,
+    "errors": [],
+    "tail": "busy-day: {\"busy\":true,\"capable\":1,\"date\":\"2026-11-28\",\"dropped\":8,\"fixtures\":73,\"fixturesUsed\":673,\"input\":30,\"job\":\"nerdytips_strategies\",\"kept\":22,\"known\":21,\"script\":\"nerdytips_strategies\",\"threshold\":300,\"topDropped\":{\"Chile - Primera Division\":2,\"International - CONCACAF Championship, Women\":1,\"International - FIFA World Cup, Women, Qualification\":1,\"International Clubs - CAF Confederations Cup\":2,\"Spain - LALIGA HYPERMOTION\":1},\"ts\":\"2026-11-28T18:10:56Z\"}\nbusy-day: {\"busy\":true,\"capable\":14,\"date\":\"2026-11-29\",\"dropped\":156,\"fixtures\":582,\"fixturesUsed\":582,\"input\":221,\"job\":\"nerdytips_strategies\",\"kept\":65,\"known\":51,\"script\":\"nerdytips_strategies\",\"threshold\":300,\"topDropped\":{\"Italy - Serie D, Group A\":9,\"Italy - Serie D, Group B\":9,\"Italy - Serie D, Group E\":9,\"Japan - J2 League\":9,\"Japan - J3 League\":9},\"ts\":\"2026-11-28T18:10:56Z\"}\nnerdytips: 0 picks -> /home/runner/work/Predict2u/Predict2u/engine/inbox/nerdytips-strategies.json ({'streak_2plus': 0, 'team_win_lt_150': 0, 'draw_rules': 0, 'heavy_home_fav': 0, 'team_total_o25': 0, 'exclusive_o25': 0, 'betmines_trends': 0})\n"
+   },
+   {
+    "workflow": "engine-strategies.yml",
+    "command": "engine/vendor/daily_master.py /home/runner/work/Predict2u/Predict2u",
+    "rc": 0,
+    "seconds": 1,
+    "errors": [],
+    "tail": "daily master: [('AJ8D6U', '2026-11-07', 'lost', '47/77')]\n"
+   },
+   {
+    "workflow": "engine-strategies.yml",
+    "command": "engine/vendor/share_cards.py /home/runner/work/Predict2u/Predict2u",
+    "rc": 0,
+    "seconds": 3,
+    "errors": [],
+    "tail": "share cards 199\n"
+   },
+   {
+    "workflow": "engine-settle.yml",
+    "command": "-m engine.pipeline settle",
+    "rc": 0,
+    "seconds": 26,
+    "errors": [],
+    "tail": "icks unchanged\npicks.json unchanged\nhot-picks unchanged\nhigh_odds pruned 3 active 120 history\nremoved 0 changed\nrecord wrote settled_slips 697 winRate 17.4 roi 181.4 pending 348 ledger 2604 -> /home/runner/work/Predict2u/Predict2u/engine/data/code-ledger.json\nsettle home-picks.json: 18 updates\nsettle picks.json: 0 updates\nsettle hot-picks.json: 0 updates\nsettle high_odds.json: 687 updates\nsettle staked-codes.json: 636 updates\nsettle 2026-11-29.json: 8 updates\n{\"pending_looked_up\": 922, \"updated\": 1349, \"events\": 301}\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/inject_exempt.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/high_odds.py /home/runner/work/Predict2u/Predict2u --settle-only\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/split_codes.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/daily_master.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/prune_live.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/build_record.py /home/runner/work/Predict2u/Predict2u\nfavGuard: ok \n"
+   },
+   {
+    "workflow": "engine-refresh.yml",
+    "command": "engine/vendor/news_hub.py /home/runner/work/Predict2u/Predict2u",
+    "rc": 0,
+    "seconds": 3,
+    "errors": [],
+    "tail": "previews 14 injuries 8 transfers 14 fixtures 38 codes 58 record {'won': 0, 'lost': 13, 'settled': 13, 'pending': 45, 'winRate': 0.0}\n"
+   },
+   {
+    "workflow": "engine-refresh.yml",
+    "command": "engine/vendor/live_scores.py /home/runner/work/Predict2u/Predict2u",
+    "rc": 0,
+    "seconds": 0,
+    "errors": [],
+    "tail": "live-scores 5\n"
+   },
+   {
+    "workflow": "engine-refresh.yml",
+    "command": "engine/vendor/staked_feed.py /home/runner/work/Predict2u/Predict2u",
+    "rc": 0,
+    "seconds": 3,
+    "errors": [],
+    "tail": "68 codes 68 with legs\n"
+   },
+   {
+    "workflow": "engine-hot-picks.yml",
+    "command": "-m engine.pipeline hot --dry-run",
+    "rc": 0,
+    "seconds": 0,
+    "errors": [],
+    "tail": "hot: dry-run, skipped the Code Hub scan and booking\n"
+   }
+  ]
+ }
+}
