@@ -1,5 +1,5 @@
 {
- "DATA_UPDATED": "2026-11-29T00:15:55Z",
+ "DATA_UPDATED": "2026-11-29T01:46:06Z",
  "stakeCurrency": "GHS",
  "flatStake": 10.0,
  "note": "Figures use only settled booking codes from our published slips. Pending codes are excluded. ROI assumes a flat GH₵10 stake on every settled code (no cash-out). The same slip booked on several sites is counted once in the headline, and once per site in the by-site table.",
@@ -13,7 +13,7 @@
   "returned": 20668.5,
   "profit": 13558.5,
   "roi": 190.7,
-  "pending": 363,
+  "pending": 433,
   "codesSettled": 2294,
   "codesWon": 513,
   "codesLost": 1781
@@ -669,9 +669,9 @@
   }
  ],
  "picks": {
-  "settled": 6001,
-  "won": 4467,
-  "lost": 1534,
+  "settled": 5977,
+  "won": 4448,
+  "lost": 1529,
   "winRate": 74.4
  },
  "recent": [
@@ -872,7 +872,7 @@
    "kind": "high-odds",
    "odds": 309.09,
    "status": "lost",
-   "hit": 11,
+   "hit": 12,
    "total": 18,
    "profit": -10.0,
    "legs": [
@@ -957,15 +957,15 @@
      "match": "FC Cincinnati v Nashville SC",
      "selection": "Over 2.5",
      "odds": 1.47,
-     "result": "pending",
-     "score": "0:0"
+     "result": "lost",
+     "score": "1:0"
     },
     {
      "match": "CA Nacional Potosi v Oriente Petrolero",
      "selection": "Over 2.5",
      "odds": 1.16,
-     "result": "pending",
-     "score": "1:0"
+     "result": "won",
+     "score": "5:0"
     },
     {
      "match": "Guabira Montero v FC Universitario de Vinto",
@@ -1012,7 +1012,7 @@
    "kind": "high-odds",
    "odds": 261.65,
    "status": "lost",
-   "hit": 16,
+   "hit": 17,
    "total": 23,
    "profit": -10.0,
    "legs": [
@@ -1062,8 +1062,8 @@
      "match": "FC Cincinnati v Nashville SC",
      "selection": "Under 4.5",
      "odds": 1.28,
-     "result": "pending",
-     "score": "0:0"
+     "result": "won",
+     "score": "1:0"
     },
     {
      "match": "Guabira Montero v FC Universitario de Vinto",
@@ -1187,7 +1187,7 @@
    "kind": "high-odds",
    "odds": 78722.66,
    "status": "lost",
-   "hit": 24,
+   "hit": 25,
    "total": 35,
    "profit": -10.0,
    "legs": [
@@ -1230,8 +1230,8 @@
      "match": "Velez Sarsfield v CA Independiente Avellaneda",
      "selection": "Home",
      "odds": 1.45,
-     "result": "pending",
-     "score": "0:0"
+     "result": "void",
+     "score": "2:4"
     },
     {
      "match": "Elgin City FC v Partick Thistle FC",
@@ -1293,8 +1293,8 @@
      "match": "Deportivo Madryn v Gimnasia y Esgrima de Jujuy",
      "selection": "Home",
      "odds": 1.41,
-     "result": "pending",
-     "score": "1:0"
+     "result": "won",
+     "score": "2:1"
     },
     {
      "match": "Columbus Crew v Inter Miami CF",
@@ -1957,7 +1957,7 @@
    "kind": "high-odds",
    "odds": 581.21,
    "status": "lost",
-   "hit": 14,
+   "hit": 15,
    "total": 21,
    "profit": -10.0,
    "legs": [
@@ -1965,8 +1965,8 @@
      "match": "CA Nacional Potosi v Oriente Petrolero",
      "selection": "Over 2.5",
      "odds": 1.16,
-     "result": "pending",
-     "score": "1:0"
+     "result": "won",
+     "score": "5:0"
     },
     {
      "match": "Bodoe/Glimt v KFUM Oslo",
@@ -2167,7 +2167,7 @@
    "kind": "slip",
    "odds": 18785.83,
    "status": "lost",
-   "hit": 26,
+   "hit": 15,
    "total": 50,
    "profit": -10.0,
    "legs": [
@@ -2175,7 +2175,7 @@
      "match": "CSD Tristan Suarez v Gimnasia Y Tiro de Salta",
      "selection": "Under 3.5",
      "odds": 1.09,
-     "result": "won",
+     "result": "pending",
      "score": "1:1"
     },
     {
@@ -2189,7 +2189,7 @@
      "match": "Olympique Charleville Prix Ardenne Metropole v Reims",
      "selection": "Over 1.5",
      "odds": 1.2,
-     "result": "won",
+     "result": "pending",
      "score": "0:2"
     },
     {
@@ -2210,7 +2210,7 @@
      "match": "Tremblay FC v Red Star FC",
      "selection": "Over 1.5",
      "odds": 5.5,
-     "result": "lost",
+     "result": "pending",
      "score": "0:1"
     },
     {
@@ -2392,7 +2392,7 @@
      "match": "US Feurs v FC Annecy",
      "selection": "Over 1.5",
      "odds": 1.2,
-     "result": "won",
+     "result": "pending",
      "score": "2:3"
     },
     {
@@ -2413,7 +2413,7 @@
      "match": "Saint-Pryve Saint-Hilaire FC v SC Selongey",
      "selection": "Over 1.5",
      "odds": 1.32,
-     "result": "won",
+     "result": "pending",
      "score": "3:0"
     },
     {
@@ -2441,7 +2441,7 @@
      "match": "Castanet US v Pau FC",
      "selection": "Over 1.5",
      "odds": 1.22,
-     "result": "won",
+     "result": "pending",
      "score": "4:3"
     },
     {
@@ -2461,7 +2461,7 @@
    "kind": "high-odds",
    "odds": 5648575.13,
    "status": "lost",
-   "hit": 12,
+   "hit": 3,
    "total": 25,
    "profit": -10.0,
    "legs": [
@@ -2475,15 +2475,15 @@
     {
      "match": "Deportivo Madryn v Gimnasia y Esgrima de Jujuy",
      "selection": "Deportivo Madryn",
-     "odds": 1.18,
-     "result": "pending",
-     "score": "1:0"
+     "odds": 1.14,
+     "result": "won",
+     "score": "2:1"
     },
     {
      "match": "Olympique Charleville Prix Ardenne Metropole v Reims",
      "selection": "Reims",
      "odds": 1.57,
-     "result": "won",
+     "result": "pending",
      "score": "0:2"
     },
     {
@@ -2518,7 +2518,7 @@
      "match": "US Feurs v FC Annecy",
      "selection": "FC Annecy",
      "odds": 1.06,
-     "result": "won",
+     "result": "pending",
      "score": "2:3"
     },
     {
@@ -2602,7 +2602,7 @@
      "match": "Nimes v Grenoble Foot",
      "selection": "Grenoble Foot",
      "odds": 100.0,
-     "result": "lost",
+     "result": "pending",
      "score": "1:0"
     },
     {
@@ -2650,7 +2650,7 @@
    "kind": "high-odds",
    "odds": 40940.22,
    "status": "lost",
-   "hit": 7,
+   "hit": 3,
    "total": 18,
    "profit": -10.0,
    "legs": [
@@ -2742,7 +2742,7 @@
      "match": "Real Salt Lake v Vancouver Whitecaps FC",
      "selection": "Vancouver Whitecaps FC",
      "odds": 1.01,
-     "result": "won",
+     "result": "pending",
      "score": "0:1"
     },
     {
@@ -2770,7 +2770,7 @@
      "match": "Houston Dynamo v San Jose Earthquakes",
      "selection": "San Jose Earthquakes",
      "odds": 2.25,
-     "result": "lost",
+     "result": "pending",
      "score": "3:2"
     },
     {
@@ -2790,7 +2790,7 @@
    "kind": "high-odds",
    "odds": 249.55,
    "status": "lost",
-   "hit": 15,
+   "hit": 7,
    "total": 24,
    "profit": -10.0,
    "legs": [
@@ -2861,7 +2861,7 @@
      "match": "Real Salt Lake v Vancouver Whitecaps FC",
      "selection": "Over 0.5",
      "odds": 1.9,
-     "result": "won",
+     "result": "pending",
      "score": "0:1"
     },
     {
@@ -2952,7 +2952,7 @@
      "match": "Nimes v Grenoble Foot",
      "selection": "Over 1.5",
      "odds": 17.0,
-     "result": "lost",
+     "result": "pending",
      "score": "1:0"
     },
     {
@@ -2972,7 +2972,7 @@
    "kind": "high-odds",
    "odds": 87.4,
    "status": "lost",
-   "hit": 6,
+   "hit": 3,
    "total": 9,
    "profit": -10.0,
    "legs": [
@@ -3133,7 +3133,7 @@
    "kind": "slip",
    "odds": 2.02,
    "status": "lost",
-   "hit": 2,
+   "hit": 1,
    "total": 5,
    "profit": -10.0,
    "legs": [
@@ -3142,7 +3142,7 @@
      "selection": "Under 3.5",
      "odds": 1.11,
      "result": "pending",
-     "score": "0:0"
+     "score": "1:1"
     },
     {
      "match": "Hamburg v Bayern Munich",
@@ -3182,7 +3182,7 @@
    "kind": "slip",
    "odds": 7.78,
    "status": "lost",
-   "hit": 3,
+   "hit": 0,
    "total": 6,
    "profit": -10.0,
    "legs": [
@@ -3190,7 +3190,7 @@
      "match": "Charlotte FC v Chicago Fire",
      "selection": "Over 2.5",
      "odds": 6.5,
-     "result": "won",
+     "result": "pending",
      "score": "2:1"
     },
     {
@@ -3211,7 +3211,7 @@
      "match": "Columbus Crew v Inter Miami CF",
      "selection": "Over 2.5",
      "odds": 9.0,
-     "result": "lost",
+     "result": "pending",
      "score": "1:0"
     },
     {
@@ -3238,7 +3238,7 @@
    "kind": "high-odds",
    "odds": 7902.21,
    "status": "lost",
-   "hit": 20,
+   "hit": 7,
    "total": 35,
    "profit": -10.0,
    "legs": [
@@ -3316,21 +3316,21 @@
      "match": "FC Chambly Oise v US Avranches",
      "selection": "Under 3.5",
      "odds": 1.29,
-     "result": "won",
+     "result": "pending",
      "score": "1:0"
     },
     {
      "match": "Nimes v Grenoble Foot",
      "selection": "Over 1.5",
      "odds": 17.0,
-     "result": "lost",
+     "result": "pending",
      "score": "1:0"
     },
     {
      "match": "Football Bourg-En-Bresse Peronnas 01 v Thionville US Lusitanos",
      "selection": "Over 0.5",
      "odds": 5.5,
-     "result": "won",
+     "result": "pending",
      "score": "3:0"
     },
     {
@@ -3358,14 +3358,14 @@
      "match": "Charlotte FC v Chicago Fire",
      "selection": "Over 2.5",
      "odds": 6.5,
-     "result": "won",
+     "result": "pending",
      "score": "2:1"
     },
     {
      "match": "Castanet US v Pau FC",
      "selection": "Pau FC",
      "odds": 1.77,
-     "result": "lost",
+     "result": "pending",
      "score": "4:3"
     },
     {
@@ -3393,7 +3393,7 @@
      "match": "Houston Dynamo v San Jose Earthquakes",
      "selection": "Under 4.5",
      "odds": 1.16,
-     "result": "lost",
+     "result": "pending",
      "score": "3:2"
     },
     {
@@ -3456,34 +3456,34 @@
      "match": "Philadelphia Union v New England Revolution",
      "selection": "Over 2.5",
      "odds": 9.75,
-     "result": "lost",
+     "result": "pending",
      "score": "1:0"
     },
     {
      "match": "Deportivo Madryn v Gimnasia y Esgrima de Jujuy",
      "selection": "Deportivo Madryn",
-     "odds": 1.18,
-     "result": "pending",
-     "score": "1:0"
+     "odds": 1.14,
+     "result": "won",
+     "score": "2:1"
     },
     {
      "match": "Velez Sarsfield v CA Independiente Avellaneda",
      "selection": "Velez Sarsfield",
-     "odds": 1.6,
+     "odds": 1.83,
      "result": "pending",
-     "score": "0:0"
+     "score": "1:1"
     },
     {
      "match": "CA Nacional Potosi v Oriente Petrolero",
      "selection": "Over 2.5",
-     "odds": 1.07,
-     "result": "pending",
-     "score": "1:0"
+     "odds": 1.3,
+     "result": "won",
+     "score": "5:0"
     },
     {
      "match": "FC Cincinnati v Nashville SC",
      "selection": "Under 4.5",
-     "odds": 1.18,
+     "odds": 1.01,
      "result": "pending",
      "score": "0:0"
     }
@@ -3497,7 +3497,7 @@
    "kind": "high-odds",
    "odds": 3115.41,
    "status": "lost",
-   "hit": 21,
+   "hit": 8,
    "total": 34,
    "profit": -10.0,
    "legs": [
@@ -3511,9 +3511,9 @@
     {
      "match": "CA Nacional Potosi v Oriente Petrolero",
      "selection": "Over 2.5",
-     "odds": 1.07,
-     "result": "pending",
-     "score": "1:0"
+     "odds": 1.3,
+     "result": "won",
+     "score": "5:0"
     },
     {
      "match": "West Bromwich v Bristol City",
@@ -3554,7 +3554,7 @@
      "match": "Houston Dynamo v San Jose Earthquakes",
      "selection": "Under 4.5",
      "odds": 1.16,
-     "result": "lost",
+     "result": "pending",
      "score": "3:2"
     },
     {
@@ -3638,7 +3638,7 @@
      "match": "FC Chambly Oise v US Avranches",
      "selection": "Under 3.5",
      "odds": 1.29,
-     "result": "won",
+     "result": "pending",
      "score": "1:0"
     },
     {
@@ -3651,7 +3651,7 @@
     {
      "match": "FC Cincinnati v Nashville SC",
      "selection": "Under 4.5",
-     "odds": 1.18,
+     "odds": 1.01,
      "result": "pending",
      "score": "0:0"
     },
@@ -3666,7 +3666,7 @@
      "match": "Football Bourg-En-Bresse Peronnas 01 v Thionville US Lusitanos",
      "selection": "Over 0.5",
      "odds": 5.5,
-     "result": "won",
+     "result": "pending",
      "score": "3:0"
     },
     {
@@ -3729,15 +3729,15 @@
      "match": "Tremblay FC v Red Star FC",
      "selection": "Over 2.5",
      "odds": 17.0,
-     "result": "lost",
+     "result": "pending",
      "score": "0:1"
     },
     {
      "match": "Deportivo Madryn v Gimnasia y Esgrima de Jujuy",
      "selection": "Deportivo Madryn",
-     "odds": 1.18,
-     "result": "pending",
-     "score": "1:0"
+     "odds": 1.14,
+     "result": "won",
+     "score": "2:1"
     }
    ]
   },
@@ -3749,7 +3749,7 @@
    "kind": "high-odds",
    "odds": 737.88,
    "status": "lost",
-   "hit": 26,
+   "hit": 12,
    "total": 35,
    "profit": -10.0,
    "legs": [
@@ -3777,9 +3777,9 @@
     {
      "match": "CA Nacional Potosi v Oriente Petrolero",
      "selection": "Over 2.5",
-     "odds": 1.07,
-     "result": "pending",
-     "score": "1:0"
+     "odds": 1.3,
+     "result": "won",
+     "score": "5:0"
     },
     {
      "match": "Inter v Genoa",
@@ -3862,14 +3862,14 @@
      "match": "Houston Dynamo v San Jose Earthquakes",
      "selection": "Under 4.5",
      "odds": 1.16,
-     "result": "lost",
+     "result": "pending",
      "score": "3:2"
     },
     {
      "match": "Real Salt Lake v Vancouver Whitecaps FC",
      "selection": "Over 0.5",
      "odds": 1.9,
-     "result": "won",
+     "result": "pending",
      "score": "0:1"
     },
     {
@@ -4008,7 +4008,7 @@
    "kind": "high-odds",
    "odds": 81.72,
    "status": "lost",
-   "hit": 2,
+   "hit": 3,
    "total": 12,
    "profit": -10.0,
    "legs": [
@@ -4051,7 +4051,7 @@
      "match": "Philadelphia Union v New England Revolution",
      "selection": "Over 2.5",
      "odds": 9.75,
-     "result": "lost",
+     "result": "pending",
      "score": "1:0"
     },
     {
@@ -4086,15 +4086,15 @@
      "match": "Olympique Charleville Prix Ardenne Metropole v Reims",
      "selection": "Reims",
      "odds": 1.57,
-     "result": "won",
+     "result": "pending",
      "score": "0:2"
     },
     {
      "match": "Velez Sarsfield v CA Independiente Avellaneda",
      "selection": "Velez Sarsfield",
-     "odds": 1.6,
+     "odds": 1.83,
      "result": "pending",
-     "score": "0:0"
+     "score": "1:1"
     }
    ]
   },
@@ -4106,7 +4106,7 @@
    "kind": "high-odds",
    "odds": 63.04,
    "status": "won",
-   "hit": 15,
+   "hit": 4,
    "total": 18,
    "profit": 620.4,
    "legs": [
@@ -4135,7 +4135,7 @@
      "match": "Real Salt Lake v Vancouver Whitecaps FC",
      "selection": "Over 0.5",
      "odds": 1.9,
-     "result": "won",
+     "result": "pending",
      "score": "0:1"
     },
     {
@@ -4205,7 +4205,7 @@
      "match": "Football Bourg-En-Bresse Peronnas 01 v Thionville US Lusitanos",
      "selection": "Over 0.5",
      "odds": 5.5,
-     "result": "won",
+     "result": "pending",
      "score": "3:0"
     },
     {
@@ -4246,7 +4246,7 @@
    "kind": "high-odds",
    "odds": 27.41,
    "status": "lost",
-   "hit": 11,
+   "hit": 4,
    "total": 16,
    "profit": -10.0,
    "legs": [
@@ -4352,7 +4352,7 @@
      "match": "Nimes v Grenoble Foot",
      "selection": "Over 1.5",
      "odds": 17.0,
-     "result": "lost",
+     "result": "pending",
      "score": "1:0"
     },
     {
@@ -4372,7 +4372,7 @@
    "kind": "hot",
    "odds": 7.54,
    "status": "lost",
-   "hit": 6,
+   "hit": 4,
    "total": 9,
    "profit": -10.0,
    "legs": [
@@ -4458,7 +4458,7 @@
      "selection": "Real Madrid",
      "odds": 1.14,
      "result": "lost",
-     "score": "1:2"
+     "score": null
     },
     {
      "match": "PSG v Lorient",
@@ -4472,7 +4472,7 @@
      "selection": "Inter",
      "odds": 1.32,
      "result": "won",
-     "score": "4:0"
+     "score": null
     },
     {
      "match": "Roma v Monza",
@@ -4507,7 +4507,7 @@
      "selection": "Rangers",
      "odds": 1.25,
      "result": "won",
-     "score": "2:1"
+     "score": null
     },
     {
      "match": "Mainz v Union Berlin",
@@ -4535,7 +4535,7 @@
      "selection": "Real Madrid",
      "odds": 5.8,
      "result": "lost",
-     "score": "1:2"
+     "score": null
     },
     {
      "match": "PSG v Lorient",
@@ -4549,7 +4549,7 @@
      "selection": "Inter",
      "odds": 1.02,
      "result": "won",
-     "score": "4:0"
+     "score": null
     },
     {
      "match": "Roma v Monza",
@@ -4584,7 +4584,7 @@
      "selection": "Rangers",
      "odds": 7.9,
      "result": "won",
-     "score": "2:1"
+     "score": null
     },
     {
      "match": "Mainz v Union Berlin",
@@ -4603,7 +4603,7 @@
    "kind": "hot",
    "odds": 7.54,
    "status": "lost",
-   "hit": 6,
+   "hit": 4,
    "total": 9,
    "profit": -10.0,
    "legs": [
@@ -4689,7 +4689,7 @@
      "selection": "Real Madrid",
      "odds": 1.14,
      "result": "lost",
-     "score": "1:2"
+     "score": null
     },
     {
      "match": "PSG v Lorient",
@@ -4703,7 +4703,7 @@
      "selection": "Inter",
      "odds": 1.32,
      "result": "won",
-     "score": "4:0"
+     "score": null
     },
     {
      "match": "Roma v Monza",
@@ -4738,7 +4738,7 @@
      "selection": "Rangers",
      "odds": 1.25,
      "result": "won",
-     "score": "2:1"
+     "score": null
     },
     {
      "match": "Mainz v Union Berlin",
@@ -4757,7 +4757,7 @@
    "kind": "hot",
    "odds": 254.07,
    "status": "lost",
-   "hit": 15,
+   "hit": 9,
    "total": 30,
    "profit": -10.0,
    "legs": [
@@ -4841,7 +4841,7 @@
     {
      "match": "Celta v Villarreal",
      "selection": "Over 1.5",
-     "odds": 1.24,
+     "odds": 1.23,
      "result": "pending",
      "score": null
     },
@@ -4855,7 +4855,7 @@
     {
      "match": "Fulham v Bournemouth",
      "selection": "Over 1.5",
-     "odds": 1.24,
+     "odds": 1.25,
      "result": "pending",
      "score": null
     },
@@ -4904,7 +4904,7 @@
     {
      "match": "Roma v Monza",
      "selection": "Over 1.5",
-     "odds": 1.09,
+     "odds": 1.1,
      "result": "pending",
      "score": null
     },
@@ -4997,21 +4997,21 @@
      "selection": "Over 1.5",
      "odds": 1.18,
      "result": "won",
-     "score": "2:2"
+     "score": null
     },
     {
      "match": "Leeds United v Coventry City",
      "selection": "Over 1.5",
      "odds": 1.21,
      "result": "won",
-     "score": "3:0"
+     "score": null
     },
     {
      "match": "Man Utd v Brentford",
      "selection": "Over 1.5",
      "odds": 1.18,
      "result": "won",
-     "score": "0:4"
+     "score": null
     },
     {
      "match": "Le Havre v Strasbourg",
@@ -5109,7 +5109,7 @@
      "selection": "Over 1.5",
      "odds": 1.17,
      "result": "won",
-     "score": "4:0"
+     "score": null
     },
     {
      "match": "Torino v Lazio",
@@ -5158,7 +5158,7 @@
      "selection": "Over 1.5",
      "odds": 1.09,
      "result": "won",
-     "score": "1:2"
+     "score": null
     },
     {
      "match": "Udinese v Fiorentina",
@@ -5172,7 +5172,7 @@
      "selection": "Over 1.5",
      "odds": 1.26,
      "result": "won",
-     "score": "3:4"
+     "score": null
     },
     {
      "match": "PSG v Lorient",
@@ -5221,21 +5221,21 @@
      "selection": "Over 1.5",
      "odds": 1.05,
      "result": "won",
-     "score": "2:2"
+     "score": null
     },
     {
      "match": "Leeds United v Coventry City",
      "selection": "Over 1.5",
      "odds": 1.2,
      "result": "won",
-     "score": "3:0"
+     "score": null
     },
     {
      "match": "Man Utd v Brentford",
      "selection": "Over 1.5",
      "odds": 1.06,
      "result": "won",
-     "score": "0:4"
+     "score": null
     },
     {
      "match": "Le Havre v Strasbourg",
@@ -5333,7 +5333,7 @@
      "selection": "Over 1.5",
      "odds": 1.09,
      "result": "won",
-     "score": "4:0"
+     "score": null
     },
     {
      "match": "Torino v Lazio",
@@ -5382,7 +5382,7 @@
      "selection": "Over 1.5",
      "odds": 1.14,
      "result": "won",
-     "score": "1:2"
+     "score": null
     },
     {
      "match": "Udinese v Fiorentina",
@@ -5396,7 +5396,7 @@
      "selection": "Over 1.5",
      "odds": 1.14,
      "result": "won",
-     "score": "3:4"
+     "score": null
     },
     {
      "match": "PSG v Lorient",
@@ -5429,7 +5429,7 @@
    "kind": "hot",
    "odds": 254.07,
    "status": "lost",
-   "hit": 15,
+   "hit": 9,
    "total": 30,
    "profit": -10.0,
    "legs": [
@@ -5513,7 +5513,7 @@
     {
      "match": "Celta v Villarreal",
      "selection": "Over 1.5",
-     "odds": 1.24,
+     "odds": 1.23,
      "result": "pending",
      "score": null
     },
@@ -5527,7 +5527,7 @@
     {
      "match": "Fulham v Bournemouth",
      "selection": "Over 1.5",
-     "odds": 1.24,
+     "odds": 1.25,
      "result": "pending",
      "score": null
     },
@@ -5576,7 +5576,7 @@
     {
      "match": "Roma v Monza",
      "selection": "Over 1.5",
-     "odds": 1.09,
+     "odds": 1.1,
      "result": "pending",
      "score": null
     },
@@ -5669,21 +5669,21 @@
      "selection": "Over 1.5",
      "odds": 1.18,
      "result": "won",
-     "score": "2:2"
+     "score": null
     },
     {
      "match": "Leeds United v Coventry City",
      "selection": "Over 1.5",
      "odds": 1.21,
      "result": "won",
-     "score": "3:0"
+     "score": null
     },
     {
      "match": "Man Utd v Brentford",
      "selection": "Over 1.5",
      "odds": 1.18,
      "result": "won",
-     "score": "0:4"
+     "score": null
     },
     {
      "match": "Le Havre v Strasbourg",
@@ -5781,7 +5781,7 @@
      "selection": "Over 1.5",
      "odds": 1.17,
      "result": "won",
-     "score": "4:0"
+     "score": null
     },
     {
      "match": "Torino v Lazio",
@@ -5830,7 +5830,7 @@
      "selection": "Over 1.5",
      "odds": 1.09,
      "result": "won",
-     "score": "1:2"
+     "score": null
     },
     {
      "match": "Udinese v Fiorentina",
@@ -5844,7 +5844,7 @@
      "selection": "Over 1.5",
      "odds": 1.26,
      "result": "won",
-     "score": "3:4"
+     "score": null
     },
     {
      "match": "PSG v Lorient",
@@ -5877,7 +5877,7 @@
    "kind": "hot",
    "odds": 11.36,
    "status": "lost",
-   "hit": 4,
+   "hit": 3,
    "total": 9,
    "profit": -10.0,
    "legs": [
@@ -5919,7 +5919,7 @@
     {
      "match": "Roma v Monza",
      "selection": "Over 2.5",
-     "odds": 1.33,
+     "odds": 1.34,
      "result": "pending",
      "score": null
     },
@@ -5963,7 +5963,7 @@
      "selection": "Over 2.5",
      "odds": 1.31,
      "result": "won",
-     "score": "1:2"
+     "score": null
     },
     {
      "match": "Hamburg v Bayern Munich",
@@ -6040,7 +6040,7 @@
      "selection": "Over 2.5",
      "odds": 1.22,
      "result": "won",
-     "score": "1:2"
+     "score": null
     },
     {
      "match": "Hamburg v Bayern Munich",
@@ -6108,7 +6108,7 @@
    "kind": "hot",
    "odds": 11.36,
    "status": "lost",
-   "hit": 4,
+   "hit": 3,
    "total": 9,
    "profit": -10.0,
    "legs": [
@@ -6150,7 +6150,7 @@
     {
      "match": "Roma v Monza",
      "selection": "Over 2.5",
-     "odds": 1.33,
+     "odds": 1.34,
      "result": "pending",
      "score": null
     },
@@ -6194,7 +6194,7 @@
      "selection": "Over 2.5",
      "odds": 1.31,
      "result": "won",
-     "score": "1:2"
+     "score": null
     },
     {
      "match": "Hamburg v Bayern Munich",
@@ -6262,7 +6262,7 @@
    "kind": "hot",
    "odds": 6.26,
    "status": "lost",
-   "hit": 2,
+   "hit": 1,
    "total": 7,
    "profit": -10.0,
    "legs": [
@@ -6284,7 +6284,7 @@
      "match": "Al-Hazm v Al Nassr Club",
      "selection": "Over 1.5",
      "odds": 3.85,
-     "result": "lost",
+     "result": "pending",
      "score": "0:1"
     },
     {
@@ -6305,7 +6305,7 @@
      "match": "Al-Ettifaq FC v Al Hilal SFC",
      "selection": "Over 1.5",
      "odds": 1.33,
-     "result": "won",
+     "result": "pending",
      "score": "1:3"
     },
     {
@@ -6362,7 +6362,7 @@
      "selection": "Over 1.5",
      "odds": 1.32,
      "result": "won",
-     "score": "2:3"
+     "score": null
     },
     {
      "match": "Al-Ettifaq FC v Al Hilal SFC",
@@ -6425,7 +6425,7 @@
      "selection": "Over 1.5",
      "odds": 1.25,
      "result": "won",
-     "score": "2:3"
+     "score": null
     },
     {
      "match": "Al-Ettifaq FC v Al Hilal SFC",
