@@ -1,5 +1,5 @@
 {
- "DATA_UPDATED": "2026-11-29T21:02:49Z",
+ "DATA_UPDATED": "2026-11-29T22:07:27Z",
  "stakeCurrency": "GHS",
  "flatStake": 10.0,
  "note": "Figures use only settled booking codes from our published slips. Pending codes are excluded. ROI assumes a flat GH₵10 stake on every settled code (no cash-out). The same slip booked on several sites is counted once in the headline, and once per site in the by-site table.",
@@ -13,7 +13,7 @@
   "returned": 21010.6,
   "profit": 13320.6,
   "roi": 173.2,
-  "pending": 241,
+  "pending": 245,
   "codesSettled": 2486,
   "codesWon": 570,
   "codesLost": 1916
@@ -681,9 +681,9 @@
   }
  ],
  "picks": {
-  "settled": 6091,
-  "won": 4547,
-  "lost": 1544,
+  "settled": 6102,
+  "won": 4556,
+  "lost": 1546,
   "winRate": 74.7
  },
  "recent": [
@@ -695,7 +695,7 @@
    "kind": "high-odds",
    "odds": 28334.79,
    "status": "lost",
-   "hit": 8,
+   "hit": 9,
    "total": 16,
    "profit": -10.0,
    "legs": [
@@ -718,13 +718,13 @@
      "selection": "Home",
      "odds": 1.46,
      "result": "pending",
-     "score": "1:1"
+     "score": "2:2"
     },
     {
      "match": "Almeria v Sporting Gijon",
      "selection": "Home",
      "odds": 1.57,
-     "result": "pending",
+     "result": "won",
      "score": "1:0"
     },
     {
@@ -801,8 +801,8 @@
      "match": "Lyon v Monaco",
      "selection": "Home",
      "odds": 2.46,
-     "result": "pending",
-     "score": "1:1"
+     "result": "lost",
+     "score": "1:3"
     },
     {
      "match": "IK Start v Sarpsborg 08",
@@ -871,7 +871,7 @@
      "match": "Coritiba FC PR v CR Flamengo RJ",
      "selection": "Away",
      "odds": 1.76,
-     "result": "pending",
+     "result": "lost",
      "score": "2:2"
     },
     {
@@ -940,7 +940,7 @@
    "kind": "high-odds",
    "odds": 10082.95,
    "status": "lost",
-   "hit": 3,
+   "hit": 4,
    "total": 15,
    "profit": -10.0,
    "legs": [
@@ -1011,8 +1011,8 @@
      "match": "Lyon v Monaco",
      "selection": "Away",
      "odds": 2.1,
-     "result": "pending",
-     "score": "1:1"
+     "result": "won",
+     "score": "1:3"
     },
     {
      "match": "FK Jablonec v FK Pardubice",
@@ -1059,7 +1059,7 @@
    "kind": "high-odds",
    "odds": 539.33,
    "status": "lost",
-   "hit": 14,
+   "hit": 15,
    "total": 20,
    "profit": -10.0,
    "legs": [
@@ -1186,7 +1186,7 @@
      "match": "Jagiellonia Bialystok v RKS Radomiak Radom",
      "selection": "Over 2.5",
      "odds": 1.48,
-     "result": "pending",
+     "result": "won",
      "score": "2:1"
     },
     {
@@ -1318,7 +1318,7 @@
    "kind": "high-odds",
    "odds": 31.68,
    "status": "lost",
-   "hit": 10,
+   "hit": 11,
    "total": 15,
    "profit": -10.0,
    "legs": [
@@ -1389,8 +1389,8 @@
      "match": "Real Sociedad v Sevilla",
      "selection": "Over 0.5",
      "odds": 1.36,
-     "result": "pending",
-     "score": "0:2"
+     "result": "won",
+     "score": "2:4"
     },
     {
      "match": "Celta v Villarreal",
@@ -1410,7 +1410,7 @@
      "match": "Coritiba FC PR v CR Flamengo RJ",
      "selection": "Away",
      "odds": 1.34,
-     "result": "pending",
+     "result": "void",
      "score": "2:2"
     },
     {
@@ -1530,7 +1530,7 @@
      "selection": "Over 1.5",
      "odds": 1.23,
      "result": "pending",
-     "score": null
+     "score": "1:0"
     },
     {
      "match": "NEC Nijmegen v FC Twente Enschede",
@@ -1544,7 +1544,7 @@
      "selection": "Over 1.5",
      "odds": 1.28,
      "result": "pending",
-     "score": null
+     "score": "3:0"
     }
    ]
   },
@@ -1661,7 +1661,7 @@
    "kind": "high-odds",
    "odds": 286.71,
    "status": "lost",
-   "hit": 14,
+   "hit": 15,
    "total": 25,
    "profit": -10.0,
    "legs": [
@@ -1740,7 +1740,7 @@
      "selection": "Over 1.5",
      "odds": 1.23,
      "result": "pending",
-     "score": null
+     "score": "1:0"
     },
     {
      "match": "Celta v Villarreal",
@@ -1782,7 +1782,7 @@
      "selection": "Over 1.5",
      "odds": 1.28,
      "result": "pending",
-     "score": null
+     "score": "3:0"
     },
     {
      "match": "FK Jablonec v FK Pardubice",
@@ -1816,8 +1816,8 @@
      "match": "Real Sociedad v Sevilla",
      "selection": "Over 0.5",
      "odds": 1.37,
-     "result": "pending",
-     "score": "0:2"
+     "result": "won",
+     "score": "2:4"
     },
     {
      "match": "Libertad Asuncion v CS 2 de Mayo",
@@ -1998,7 +1998,7 @@
      "match": "Coritiba FC PR v CR Flamengo RJ",
      "selection": "Away",
      "odds": 1.34,
-     "result": "pending",
+     "result": "void",
      "score": "2:2"
     },
     {
@@ -2046,7 +2046,7 @@
    "kind": "high-odds",
    "odds": 7098.66,
    "status": "lost",
-   "hit": 12,
+   "hit": 14,
    "total": 29,
    "profit": -10.0,
    "legs": [
@@ -2054,8 +2054,8 @@
      "match": "Como 1907 v Juventus",
      "selection": "Home",
      "odds": 1.45,
-     "result": "pending",
-     "score": "1:0"
+     "result": "won",
+     "score": "3:0"
     },
     {
      "match": "Eintracht Braunschweig v Wolfsburg",
@@ -2159,14 +2159,14 @@
      "match": "Real Sociedad v Sevilla",
      "selection": "Over 0.5",
      "odds": 1.37,
-     "result": "pending",
-     "score": "0:2"
+     "result": "won",
+     "score": "2:4"
     },
     {
      "match": "Coritiba FC PR v CR Flamengo RJ",
      "selection": "Away",
      "odds": 1.34,
-     "result": "pending",
+     "result": "void",
      "score": "2:2"
     },
     {
@@ -2209,7 +2209,7 @@
      "selection": "Over 1.5",
      "odds": 1.28,
      "result": "pending",
-     "score": null
+     "score": "3:0"
     },
     {
      "match": "NEC Nijmegen v FC Twente Enschede",
@@ -2419,7 +2419,7 @@
      "selection": "Over 1.5",
      "odds": 1.23,
      "result": "pending",
-     "score": null
+     "score": "1:0"
     },
     {
      "match": "Standard Liege v Club Brugge",
@@ -2480,7 +2480,7 @@
    "kind": "high-odds",
    "odds": 1558.96,
    "status": "lost",
-   "hit": 15,
+   "hit": 17,
    "total": 29,
    "profit": -10.0,
    "legs": [
@@ -2614,7 +2614,7 @@
      "match": "Coritiba FC PR v CR Flamengo RJ",
      "selection": "Away",
      "odds": 1.34,
-     "result": "pending",
+     "result": "void",
      "score": "2:2"
     },
     {
@@ -2642,29 +2642,29 @@
      "match": "Como 1907 v Juventus",
      "selection": "Home",
      "odds": 1.45,
-     "result": "pending",
-     "score": "1:0"
+     "result": "won",
+     "score": "3:0"
     },
     {
      "match": "Real Sociedad v Sevilla",
      "selection": "Over 0.5",
      "odds": 1.37,
-     "result": "pending",
-     "score": "0:2"
+     "result": "won",
+     "score": "2:4"
     },
     {
      "match": "SC Corinthians SP v Gremio FB Porto Alegrense RS",
      "selection": "Over 1.5",
      "odds": 1.28,
      "result": "pending",
-     "score": null
+     "score": "3:0"
     },
     {
      "match": "SC Internacional RS v Red Bull Bragantino SP",
      "selection": "Over 1.5",
      "odds": 1.23,
      "result": "pending",
-     "score": null
+     "score": "1:0"
     },
     {
      "match": "Libertad Asuncion v CS 2 de Mayo",
@@ -2935,7 +2935,7 @@
    "kind": "slip",
    "odds": 624.18,
    "status": "lost",
-   "hit": 8,
+   "hit": 9,
    "total": 33,
    "profit": -10.0,
    "legs": [
@@ -3117,7 +3117,7 @@
     {
      "match": "AL Hilal (SDN) v Horoya AC",
      "selection": "Over 1.5",
-     "odds": 4.5,
+     "odds": 7.5,
      "result": "pending",
      "score": "0:0"
     },
@@ -3125,41 +3125,41 @@
      "match": "Jagiellonia Bialystok v RKS Radomiak Radom",
      "selection": "Over 1.5",
      "odds": 1.04,
-     "result": "pending",
-     "score": "1:1"
+     "result": "won",
+     "score": "2:1"
     },
     {
      "match": "Almeria v Sporting Gijon",
      "selection": "Over 1.5",
-     "odds": 1.47,
+     "odds": 1.6,
      "result": "pending",
-     "score": "0:0"
+     "score": "1:0"
     },
     {
      "match": "CA Rosario Central v CA Barracas Central",
      "selection": "Over 1.5",
-     "odds": 1.49,
+     "odds": 1.12,
      "result": "pending",
-     "score": "0:1"
+     "score": "1:1"
     },
     {
      "match": "SC Corinthians SP v Gremio FB Porto Alegrense RS",
      "selection": "Over 1.5",
-     "odds": 1.37,
+     "odds": 1.33,
      "result": "pending",
      "score": null
     },
     {
      "match": "Libertad Asuncion v CS 2 de Mayo",
      "selection": "Over 1.5",
-     "odds": 1.23,
+     "odds": 1.22,
      "result": "pending",
      "score": null
     },
     {
      "match": "Boca Juniors v Gimnasia y Esgrima La Plata",
      "selection": "Over 1.5",
-     "odds": 1.26,
+     "odds": 1.23,
      "result": "pending",
      "score": null
     },
@@ -3257,9 +3257,9 @@
     {
      "match": "Como 1907 v Juventus",
      "selection": "Over 1.5",
-     "odds": 1.78,
+     "odds": 1.47,
      "result": "pending",
-     "score": "0:0"
+     "score": "3:0"
     },
     {
      "match": "Celta v Villarreal",
@@ -3273,7 +3273,7 @@
      "selection": "Over 1.5",
      "odds": 1.1,
      "result": "pending",
-     "score": "1:1"
+     "score": "1:2"
     },
     {
      "match": "Udinese v Fiorentina",
@@ -3334,9 +3334,9 @@
     {
      "match": "Porto v Sporting",
      "selection": "Over 1.5",
-     "odds": 1.28,
+     "odds": 1.07,
      "result": "pending",
-     "score": null
+     "score": "2:0"
     }
    ]
   },
@@ -3385,7 +3385,7 @@
      "selection": "Over 1.5",
      "odds": 1.25,
      "result": "pending",
-     "score": "0:0"
+     "score": "3:0"
     },
     {
      "match": "Celta v Villarreal",
@@ -3399,7 +3399,7 @@
      "selection": "Over 1.5",
      "odds": 1.3,
      "result": "pending",
-     "score": "1:1"
+     "score": "1:2"
     },
     {
      "match": "Udinese v Fiorentina",
@@ -3462,7 +3462,7 @@
      "selection": "Over 1.5",
      "odds": 1.27,
      "result": "pending",
-     "score": null
+     "score": "2:0"
     }
    ]
   },
@@ -3509,9 +3509,9 @@
     {
      "match": "Como 1907 v Juventus",
      "selection": "Over 1.5",
-     "odds": 1.78,
+     "odds": 1.47,
      "result": "pending",
-     "score": "0:0"
+     "score": "3:0"
     },
     {
      "match": "Celta v Villarreal",
@@ -3525,7 +3525,7 @@
      "selection": "Over 1.5",
      "odds": 1.1,
      "result": "pending",
-     "score": "1:1"
+     "score": "1:2"
     },
     {
      "match": "Udinese v Fiorentina",
@@ -3586,9 +3586,9 @@
     {
      "match": "Porto v Sporting",
      "selection": "Over 1.5",
-     "odds": 1.28,
+     "odds": 1.07,
      "result": "pending",
-     "score": null
+     "score": "2:0"
     }
    ]
   },
@@ -3635,9 +3635,9 @@
     {
      "match": "Como 1907 v Juventus",
      "selection": "Over 1.5",
-     "odds": 1.78,
+     "odds": 1.47,
      "result": "pending",
-     "score": "0:0"
+     "score": "3:0"
     },
     {
      "match": "Celta v Villarreal",
@@ -3651,7 +3651,7 @@
      "selection": "Over 1.5",
      "odds": 1.1,
      "result": "pending",
-     "score": "1:1"
+     "score": "1:2"
     },
     {
      "match": "Udinese v Fiorentina",
@@ -3705,9 +3705,9 @@
     {
      "match": "FC Porto v Sporting CP",
      "selection": "Over 1.5",
-     "odds": 1.28,
+     "odds": 1.07,
      "result": "pending",
-     "score": null
+     "score": "2:0"
     }
    ]
   },
@@ -3756,7 +3756,7 @@
      "selection": "Over 1.5",
      "odds": 1.25,
      "result": "pending",
-     "score": "0:0"
+     "score": "3:0"
     },
     {
      "match": "Celta v Villarreal",
@@ -3770,7 +3770,7 @@
      "selection": "Over 1.5",
      "odds": 1.3,
      "result": "pending",
-     "score": "1:1"
+     "score": "1:2"
     },
     {
      "match": "Udinese v Fiorentina",
@@ -3833,7 +3833,7 @@
      "selection": "Over 1.5",
      "odds": 1.27,
      "result": "pending",
-     "score": null
+     "score": "2:0"
     }
    ]
   },
@@ -3882,7 +3882,7 @@
      "selection": "Over 1.5",
      "odds": 1.25,
      "result": "pending",
-     "score": "0:0"
+     "score": "3:0"
     },
     {
      "match": "Celta v Villarreal",
@@ -3896,7 +3896,7 @@
      "selection": "Over 1.5",
      "odds": 1.3,
      "result": "pending",
-     "score": "1:1"
+     "score": "1:2"
     },
     {
      "match": "Udinese v Fiorentina",
@@ -3964,9 +3964,9 @@
     {
      "match": "Como 1907 v Juventus",
      "selection": "Over 1.5",
-     "odds": 1.78,
+     "odds": 1.47,
      "result": "pending",
-     "score": "0:0"
+     "score": "3:0"
     },
     {
      "match": "Celta v Villarreal",
@@ -3980,7 +3980,7 @@
      "selection": "Over 1.5",
      "odds": 1.1,
      "result": "pending",
-     "score": "1:1"
+     "score": "1:2"
     },
     {
      "match": "Udinese v Fiorentina",
@@ -4050,7 +4050,7 @@
      "selection": "Over 1.5",
      "odds": 1.25,
      "result": "pending",
-     "score": "0:0"
+     "score": "3:0"
     },
     {
      "match": "Celta v Villarreal",
@@ -4064,7 +4064,7 @@
      "selection": "Over 1.5",
      "odds": 1.3,
      "result": "pending",
-     "score": "1:1"
+     "score": "1:2"
     },
     {
      "match": "Udinese v Fiorentina",
@@ -4132,9 +4132,9 @@
     {
      "match": "Como 1907 v Juventus",
      "selection": "Over 1.5",
-     "odds": 1.78,
+     "odds": 1.47,
      "result": "pending",
-     "score": "0:0"
+     "score": "3:0"
     },
     {
      "match": "Celta v Villarreal",
@@ -4148,7 +4148,7 @@
      "selection": "Over 1.5",
      "odds": 1.1,
      "result": "pending",
-     "score": "1:1"
+     "score": "1:2"
     },
     {
      "match": "Udinese v Fiorentina",
@@ -4209,9 +4209,9 @@
     {
      "match": "Porto v Sporting",
      "selection": "Over 1.5",
-     "odds": 1.28,
+     "odds": 1.07,
      "result": "pending",
-     "score": null
+     "score": "2:0"
     },
     {
      "match": "Toulouse v Rennes",
@@ -4223,9 +4223,9 @@
     {
      "match": "Real Sociedad v Sevilla",
      "selection": "Over 1.5",
-     "odds": 1.07,
+     "odds": 1.14,
      "result": "pending",
-     "score": "0:1"
+     "score": "1:2"
     },
     {
      "match": "Copenhagen v FC Midtjylland",
@@ -4568,7 +4568,7 @@
      "selection": "Over 1.5",
      "odds": 1.25,
      "result": "pending",
-     "score": "0:0"
+     "score": "3:0"
     },
     {
      "match": "Celta v Villarreal",
@@ -4582,7 +4582,7 @@
      "selection": "Over 1.5",
      "odds": 1.3,
      "result": "pending",
-     "score": "1:1"
+     "score": "1:2"
     },
     {
      "match": "Udinese v Fiorentina",
@@ -4645,7 +4645,7 @@
      "selection": "Over 1.5",
      "odds": 1.27,
      "result": "pending",
-     "score": null
+     "score": "2:0"
     },
     {
      "match": "Toulouse v Rennes",
@@ -4659,7 +4659,7 @@
      "selection": "Over 1.5",
      "odds": 1.25,
      "result": "pending",
-     "score": "0:1"
+     "score": "1:2"
     },
     {
      "match": "Copenhagen v FC Midtjylland",
@@ -4755,7 +4755,7 @@
    "kind": "hot",
    "odds": 162.52,
    "status": "lost",
-   "hit": 17,
+   "hit": 18,
    "total": 30,
    "profit": -10.0,
    "legs": [
@@ -4819,7 +4819,7 @@
      "match": "NEC Nijmegen v FC Twente Enschede",
      "selection": "Over 2.5",
      "odds": 1.37,
-     "result": "pending",
+     "result": "lost",
      "score": "0:1"
     },
     {
@@ -4854,8 +4854,8 @@
      "match": "AEK Athens v PAOK",
      "selection": "Over 1.5",
      "odds": 1.23,
-     "result": "pending",
-     "score": "2:0"
+     "result": "won",
+     "score": "3:2"
     },
     {
      "match": "Hobro IK v FC Fredericia",
@@ -5014,9 +5014,9 @@
     {
      "match": "Como 1907 v Juventus",
      "selection": "Over 1.5",
-     "odds": 1.78,
+     "odds": 1.47,
      "result": "pending",
-     "score": "0:0"
+     "score": "3:0"
     },
     {
      "match": "Celta v Villarreal",
@@ -5030,7 +5030,7 @@
      "selection": "Over 1.5",
      "odds": 1.1,
      "result": "pending",
-     "score": "1:1"
+     "score": "1:2"
     },
     {
      "match": "Udinese v Fiorentina",
@@ -5091,9 +5091,9 @@
     {
      "match": "Porto v Sporting",
      "selection": "Over 1.5",
-     "odds": 1.28,
+     "odds": 1.07,
      "result": "pending",
-     "score": null
+     "score": "2:0"
     },
     {
      "match": "Toulouse v Rennes",
@@ -5105,9 +5105,9 @@
     {
      "match": "Real Sociedad v Sevilla",
      "selection": "Over 1.5",
-     "odds": 1.07,
+     "odds": 1.14,
      "result": "pending",
-     "score": "0:1"
+     "score": "1:2"
     },
     {
      "match": "Copenhagen v FC Midtjylland",
@@ -5203,7 +5203,7 @@
    "kind": "hot",
    "odds": 43.83,
    "status": "lost",
-   "hit": 17,
+   "hit": 18,
    "total": 30,
    "profit": -10.0,
    "legs": [
@@ -5267,7 +5267,7 @@
      "match": "NEC Nijmegen v FC Twente Enschede",
      "selection": "Over 2.5",
      "odds": 1.37,
-     "result": "pending",
+     "result": "lost",
      "score": "0:1"
     },
     {
@@ -5302,8 +5302,8 @@
      "match": "AEK Athens v PAOK",
      "selection": "Over 1.5",
      "odds": 1.25,
-     "result": "pending",
-     "score": "2:0"
+     "result": "won",
+     "score": "3:2"
     },
     {
      "match": "Hobro IK v FC Fredericia",
@@ -5877,7 +5877,7 @@
      "selection": "Over 1.5",
      "odds": 1.25,
      "result": "pending",
-     "score": "0:0"
+     "score": "3:0"
     },
     {
      "match": "Celta v Villarreal",
@@ -5891,7 +5891,7 @@
      "selection": "Over 1.5",
      "odds": 1.3,
      "result": "pending",
-     "score": "1:1"
+     "score": "1:2"
     },
     {
      "match": "Udinese v Fiorentina",
@@ -5954,7 +5954,7 @@
      "selection": "Over 1.5",
      "odds": 1.27,
      "result": "pending",
-     "score": null
+     "score": "2:0"
     },
     {
      "match": "Toulouse v Rennes",
@@ -5968,7 +5968,7 @@
      "selection": "Over 1.5",
      "odds": 1.25,
      "result": "pending",
-     "score": "0:1"
+     "score": "1:2"
     },
     {
      "match": "Copenhagen v FC Midtjylland",
@@ -6064,7 +6064,7 @@
    "kind": "hot",
    "odds": 59.6,
    "status": "lost",
-   "hit": 17,
+   "hit": 18,
    "total": 30,
    "profit": -10.0,
    "legs": [
@@ -6128,7 +6128,7 @@
      "match": "NEC Nijmegen v FC Twente Enschede",
      "selection": "Over 2.5",
      "odds": 1.37,
-     "result": "pending",
+     "result": "lost",
      "score": "0:1"
     },
     {
@@ -6163,8 +6163,8 @@
      "match": "AEK Athens v PAOK",
      "selection": "Over 1.5",
      "odds": 1.23,
-     "result": "pending",
-     "score": "2:0"
+     "result": "won",
+     "score": "3:2"
     },
     {
      "match": "Hobro IK v FC Fredericia",
