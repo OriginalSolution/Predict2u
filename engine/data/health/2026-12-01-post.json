@@ -1,10 +1,22 @@
 {
- "checkedAt": "2026-11-17T23:15:57Z",
+ "checkedAt": "2026-12-01T07:30:33Z",
  "mode": "post",
- "ok": true,
- "problems": [],
- "warnings": [],
- "healed": [],
+ "ok": false,
+ "problems": [
+  {
+   "area": "site",
+   "msg": "live-scores.json is stale: last updated 2026-12-01 00:25 GMT (7h ago, limit 4h)"
+  }
+ ],
+ "warnings": [
+  {
+   "area": "codes",
+   "msg": "1 of 334 published live codes no longer load or have no match left; hidden via dead-codes.json: betpawa missing (BOOKING_CODE_NOT_FOUND)"
+  }
+ ],
+ "healed": [
+  "hid 1 dead codes on the site (dead-codes.json)"
+ ],
  "passed": [
   {
    "area": "code",
@@ -16,7 +28,7 @@
   },
   {
    "area": "code",
-   "msg": "97 engine files compile; 12 engine modules checked for import"
+   "msg": "115 engine files compile; 14 engine modules checked for import"
   },
   {
    "area": "site",
@@ -24,59 +36,51 @@
   },
   {
    "area": "site",
-   "msg": "home-picks.json fresh (1.0h old)"
+   "msg": "home-picks.json fresh (0.5h old)"
   },
   {
    "area": "site",
-   "msg": "picks.json fresh (1.0h old)"
+   "msg": "picks.json fresh (7.2h old)"
   },
   {
    "area": "site",
-   "msg": "high_odds.json fresh (0.9h old)"
+   "msg": "high_odds.json fresh (0.5h old)"
   },
   {
    "area": "site",
-   "msg": "hot-picks.json fresh (1.2h old)"
+   "msg": "hot-picks.json fresh (6.9h old)"
   },
   {
    "area": "site",
-   "msg": "record.json fresh (0.9h old)"
+   "msg": "record.json fresh (1.2h old)"
   },
   {
    "area": "site",
-   "msg": "news-hub.json fresh (0.8h old)"
+   "msg": "news-hub.json fresh (0.1h old)"
   },
   {
    "area": "site",
-   "msg": "live-scores.json fresh (0.8h old)"
+   "msg": "data-meta.json fresh (1.2h old)"
   },
   {
    "area": "site",
-   "msg": "data-meta.json fresh (1.9h old)"
+   "msg": "staked-codes.json fresh (0.1h old)"
   },
   {
    "area": "site",
-   "msg": "staked-codes.json fresh (0.8h old)"
+   "msg": "fixtures.js fresh (1.2h old)"
   },
   {
    "area": "site",
-   "msg": "fixtures.js fresh (1.9h old)"
+   "msg": "sportybet-odds.js fresh (1.2h old)"
   },
   {
    "area": "site",
-   "msg": "sportybet-odds.js fresh (1.9h old)"
-  },
-  {
-   "area": "site",
-   "msg": "current-data.js fresh (1.9h old)"
+   "msg": "current-data.js fresh (1.2h old)"
   },
   {
    "area": "favourites",
-   "msg": "favourites by league: 40 leagues, 94 fixtures on the site"
-  },
-  {
-   "area": "codes",
-   "msg": "all 309 published live codes load with matches still to play"
+   "msg": "favourites by league: 66 leagues, 219 fixtures on the site"
   },
   {
    "area": "actions",
@@ -100,11 +104,23 @@
   },
   {
    "area": "actions",
+   "msg": "engine-hs-goals.yml 21:30 slot succeeded"
+  },
+  {
+   "area": "actions",
    "msg": "engine-m1m2.yml 21:45 slot succeeded"
   },
   {
    "area": "actions",
    "msg": "engine-daily.yml 22:00 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "engine-sure80.yml 22:00 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "engine-master-pipeline.yml 22:45 slot succeeded"
   },
   {
    "area": "actions",
@@ -124,23 +140,23 @@
   },
   {
    "area": "actions",
-   "msg": "engine-settle.yml 22:15 slot succeeded"
+   "msg": "engine-settle.yml 06:15 slot succeeded"
   },
   {
    "area": "actions",
-   "msg": "sportybet-odds.yml 21:19 slot succeeded"
+   "msg": "sportybet-odds.yml 06:19 slot succeeded"
   },
   {
    "area": "actions",
-   "msg": "engine-self-heal.yml 22:15 slot succeeded"
+   "msg": "engine-self-heal.yml 06:15 slot succeeded"
   },
   {
    "area": "actions",
-   "msg": "daymasters-guard.yml 22:40 slot succeeded"
+   "msg": "daymasters-guard.yml 07:10 slot succeeded"
   },
   {
    "area": "actions",
-   "msg": "engine-refresh.yml 22:25 slot succeeded"
+   "msg": "engine-refresh.yml 06:25 slot succeeded"
   },
   {
    "area": "actions",
@@ -160,25 +176,34 @@
   },
   {
    "area": "actions",
-   "msg": "engine-health.yml 18:00 slot succeeded"
+   "msg": "engine-health.yml 23:15 slot succeeded"
   },
   {
    "area": "actions",
-   "msg": "engine-watchdog.yml 22:35 slot succeeded"
+   "msg": "engine-watchdog.yml 07:05 slot succeeded"
   },
   {
    "area": "actions",
-   "msg": "monitor.yml 19:17 slot succeeded"
+   "msg": "monitor.yml 01:17 slot succeeded"
   },
   {
    "area": "registry",
-   "msg": "39 workflows read, 17 run engine commands, 23 on the ticker"
+   "msg": "42 workflows read, 20 run engine commands, 26 on the ticker"
   }
  ],
  "sections": {
   "codes": {
-   "checked": 309,
-   "dead": [],
+   "checked": 334,
+   "dead": [
+    {
+     "book": "betpawa",
+     "code": "missing",
+     "reason": "BOOKING_CODE_NOT_FOUND",
+     "in": [
+      "home-picks.json"
+     ]
+    }
+   ],
    "uncheckable": []
   }
  }
