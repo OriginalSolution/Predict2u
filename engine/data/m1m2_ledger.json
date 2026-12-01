@@ -2825,6 +2825,281 @@
     }
    ],
    "mixed": "built"
+  },
+  "2026-12-01": {
+   "built": "2026-12-01 21:46 GMT",
+   "slips": {
+    "M1": {
+     "name": "M1 Team or Over 2.5",
+     "codes": {
+      "sportybet": "CMFTGH",
+      "footballcom": "CMFTGH",
+      "msport": "B3RUABU"
+     },
+     "total": 2.28,
+     "legs": 12,
+     "meetsFloor": false,
+     "result": "pending"
+    },
+    "M2": {
+     "name": "M2 Double Chance & Over 1.5",
+     "codes": {
+      "sportybet": "80UKHV",
+      "footballcom": "80UKHV",
+      "msport": "B3RUADY",
+      "betika": "Tjz46u"
+     },
+     "total": 2.47,
+     "legs": 10,
+     "meetsFloor": false,
+     "result": "pending"
+    },
+    "MIXED": {
+     "name": "M1/M2 team 2+",
+     "codes": {
+      "sportybet": "D9RZLA",
+      "footballcom": "D9RZLA",
+      "msport": "B3RUAFJ",
+      "betika": "tXJwy4",
+      "betpawa": "E35M83T"
+     },
+     "total": 75.74,
+     "legs": 20,
+     "meetsFloor": true,
+     "result": "pending"
+    }
+   },
+   "dropped": [
+    {
+     "match": "Como 1907 v US Cremonese",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Como 1907 v US Cremonese",
+     "rule": "T2",
+     "selection": "Home over 1.5 goals",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Arosa SC v Celta",
+     "rule": "M1",
+     "selection": "Away or Over 2.5",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Arosa SC v Celta",
+     "rule": "T2",
+     "selection": "Away over 1.5 goals",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Wimborne Town v Bradford City FC",
+     "rule": "M1",
+     "selection": "Away or Over 2.5",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Wimborne Town v Bradford City FC",
+     "rule": "T2",
+     "selection": "Away over 1.5 goals",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "SC Heerenveen v De Treffers Groesbeek",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Netherlands - KNVB beker: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "SC Heerenveen v De Treffers Groesbeek",
+     "rule": "M2",
+     "selection": "Home/Draw & Over 1.5",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "SC Heerenveen v De Treffers Groesbeek",
+     "rule": "T2",
+     "selection": "Home over 1.5 goals",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Antalyaspor v Bursa Yildirim Spor",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Turkiye - Turkiye Kupasi: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "Antalyaspor v Bursa Yildirim Spor",
+     "rule": "T2",
+     "selection": "Home over 1.5 goals",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Shakhtar D v FC Kryvbas Kriviy Rih",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Ukraine - Premier League: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "Brabrand IF v AGF Aarhus",
+     "rule": "M1",
+     "selection": "Away or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Denmark - DBU Pokalen: non-goals market Away or Over 2.5 not allowed"
+    },
+    {
+     "match": "Brabrand IF v AGF Aarhus",
+     "rule": "T2",
+     "selection": "Away over 1.5 goals",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Ross County FC v East Fife FC",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Scotland - League 1: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "Al Hilal SFC v Diriyah Club",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Saudi Arabia - Saudi Pro League: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "Al Ahli Saudi FC v Al-Faisaly FC",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Saudi Arabia - Saudi Pro League: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "Atromitos Athinon v Nestos Chrysoupoli FC",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Greece - Greece Cup: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "Inter Kashi FC v Mohun Bagan Super Giant",
+     "rule": "M1",
+     "selection": "Away or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — India - Indian Super League: non-goals market Away or Over 2.5 not allowed"
+    },
+    {
+     "match": "PFC CSKA Sofia v FK Septemvri Sofia",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Bulgaria - Parva Liga: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "Connah`s Quay Nomads FC v Holywell Town",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Wales - Cymru Premier: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "Limavady United FC v Coleraine FC",
+     "rule": "M1",
+     "selection": "Away or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Northern Ireland - Premiership: non-goals market Away or Over 2.5 not allowed"
+    },
+    {
+     "match": "Karmiotissa FC v APOEL Nikosia",
+     "rule": "M1",
+     "selection": "Away or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Cyprus - 1st Division: non-goals market Away or Over 2.5 not allowed"
+    },
+    {
+     "match": "Karmiotissa FC v APOEL Nikosia",
+     "rule": "T2",
+     "selection": "Away over 1.5 goals",
+     "reason": "Away over 1.5 goals not allowed in a middle game (fav @1.22, table 10 v 6/14)"
+    },
+    {
+     "match": "Aris Limassol v Als Omonia",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Cyprus - 1st Division: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "Aris Limassol v Als Omonia",
+     "rule": "T2",
+     "selection": "Home over 1.5 goals",
+     "reason": "Home over 1.5 goals not allowed in a middle game (fav @1.29, table 4 v 8/14)"
+    },
+    {
+     "match": "Club Olimpia v Sportivo San Lorenzo",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Paraguay - Division de Honor: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "Club Olimpia v Sportivo San Lorenzo",
+     "rule": "M2",
+     "selection": "Home/Draw & Over 1.5",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Maccabi Tel Aviv FC v Ironi Tiberias",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Israel - Premier League: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "NK Celje v NK Radomlje",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Slovenia - PrvaLiga: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "Slavonija Pozega v HNK Hajduk Split",
+     "rule": "M1",
+     "selection": "Away or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Croatia - Croatian Cup: non-goals market Away or Over 2.5 not allowed"
+    },
+    {
+     "match": "Slavonija Pozega v HNK Hajduk Split",
+     "rule": "M2",
+     "selection": "Draw/Away & Over 1.5",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Slavonija Pozega v HNK Hajduk Split",
+     "rule": "T2",
+     "selection": "Away over 1.5 goals",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Ferencvarosi Budapest v Budapest Honved FC",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Hungary - NB I: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "Bangkok United FC v Pattani FC",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Thailand - Thai League 1: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "Always Ready v Blooming Santa Cruz",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Bolivia - Division Profesional: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "AL-Khaldiya SC v Malkiya Club",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Bahrain - Premier League: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "Treowen Stars v Llanelli Town",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Wales - Cymru Championship South: non-goals market Home Team or Over 2.5 not allowed"
+    }
+   ],
+   "mixed": "built"
   }
  }
 }
