@@ -3100,6 +3100,65 @@
     }
    ],
    "mixed": "built"
+  },
+  "2026-12-02": {
+   "built": "2026-12-02 17:03 GMT",
+   "slips": {
+    "M1": {
+     "name": "M1 Team or Over 2.5",
+     "codes": {
+      "sportybet": "9LP2B0",
+      "footballcom": "9LP2B0",
+      "msport": "B3S3HFU"
+     },
+     "total": 1.19,
+     "legs": 3,
+     "meetsFloor": false,
+     "result": "pending"
+    },
+    "M2": {
+     "name": "M2 Double Chance & Over 1.5",
+     "codes": {
+      "sportybet": "9F8642",
+      "footballcom": "9F8642",
+      "msport": "B3S3HGM",
+      "betika": "KjLrWU"
+     },
+     "total": 1.18,
+     "legs": 2,
+     "meetsFloor": false,
+     "result": "pending"
+    },
+    "MIXED": {
+     "name": "M1/M2 team 2+",
+     "codes": {
+      "sportybet": "A42QY9",
+      "footballcom": "A42QY9",
+      "msport": "B3S3HHF",
+      "betika": "b4bepx",
+      "betpawa": "G6PK88G"
+     },
+     "total": 1.6,
+     "legs": 3,
+     "meetsFloor": false,
+     "result": "pending"
+    }
+   },
+   "dropped": [
+    {
+     "match": "Como 1907 v US Cremonese",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Como 1907 v US Cremonese",
+     "rule": "T2",
+     "selection": "Home over 1.5 goals",
+     "reason": "no league table to verify the matchup"
+    }
+   ],
+   "mixed": "built"
   }
  }
 }
