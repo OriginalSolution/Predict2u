@@ -10,6 +10,7 @@ Common rules (all three):
 - No NG. Max 25 legs per code, at least 25 combined odds per code, up to 2 codes (50 legs) per strategy.
 - Never padded: a code that cannot reach 25 odds inside the rules is not booked.
 - A match sits on at most 2 codes overall (strategy-usage file shared with GG / NYSM / NT / master).
+  On a busy day, 80% Form, Match Over 2.5 and AH -1 Favourite may use a third slot (HANDOFF 5.12).
 - Never places a bet. Codes come only from SportyBet's share response.
 
 1) 80% SURE  (code id ``sure80``)
@@ -54,7 +55,9 @@ import night_trio as trio  # noqa: E402
 import ah1_fav as ah1  # noqa: E402
 
 KINDS = ("sure80", "rev-u45", "rev-u45-draw")
-ALL_KINDS = KINDS + trio.KINDS + ah1.KINDS   # trio (Team To Win, 80% Form, Match Over 2.5), then AH -1 Favourite
+# Book 80% Sure first, then the scarce strategies (form80 / mo25 / ah1) so they get first
+# claim on a short busy-day pool, then Team To Win and the Reverse pair. HANDOFF 5.12.
+ALL_KINDS = ("sure80", "form80", "mo25", "ah1", "ttw", "rev-u45", "rev-u45-draw")
 CODE_CAP = 25          # legs per code
 MAX_CODES = 2          # codes per strategy per night (50 legs)
 SURE_MIN = 0.80        # data estimate must be strictly above this
@@ -468,16 +471,16 @@ def run(day: dt.date, repo: Path, dry_run: bool = False, only: tuple = ALL_KINDS
     usage = lib.load_usage(repo, day.isoformat())
     rows, seen = load_rows(day)
     cache: dict = {}
+    day_s = day.isoformat()
     found = select_all(rows, cache, usage)
     if any(k in trio.KINDS for k in only):
-        found.update(trio.select(rows, cache, usage, season_gpg, make_leg))
+        found.update(trio.select(rows, cache, usage, season_gpg, make_leg, day=day_s))
     if any(k in ah1.KINDS for k in only):
-        found.update(ah1.select(rows, cache, usage, make_leg))
+        found.update(ah1.select(rows, cache, usage, make_leg, day=day_s))
     summary = {}
     for kind in [k for k in ALL_KINDS if k in only]:
-        # the shared 2-codes-per-match usage, including codes booked earlier in this same run
-        legs = [leg for leg in found[kind]["legs"] if lib.can_take(usage, leg["eventId"])]
-        capped = len(found[kind]["legs"]) - len(legs)
+        # shared usage, including codes booked earlier in this same run (HANDOFF 5.12 cap)
+        legs, capped, limit = lib.claimable(usage, found[kind]["legs"], kind, day=day_s)
         lib.leg_guard().enforce(legs, f"sure80:{kind}")  # final Over 1.5 <-> Under 3.5 rule (HANDOFF 5.10)
         parts = trio.split_many(legs) if kind in trio.KINDS + ah1.KINDS else split_codes(legs)
         booked = []
@@ -486,13 +489,13 @@ def run(day: dt.date, repo: Path, dry_run: bool = False, only: tuple = ALL_KINDS
                 booked.append({"dryRun": True, "part": index, "n": len(part),
                                "total": round(lib.product(leg["odds"] for leg in part), 2), "legs": part})
                 for leg in part:
-                    lib.take(usage, leg["eventId"], f"dry-{kind}-{index}")
+                    lib.take(usage, leg["eventId"], f"dry-{kind}-{index}", limit)
                 continue
             result = lib.book_confirmed(part)
             result["part"] = index
             if result.get("code"):
                 for leg in result["legs"]:
-                    lib.take(usage, leg["eventId"], result["code"])
+                    lib.take(usage, leg["eventId"], result["code"], limit)
                 slip = lib.public_slip(kind, day.isoformat(), result["code"], result["legs"], result["total"],
                                        index if len(parts) > 1 else None)
                 lib.publish_high_odds(repo, slip)
@@ -505,7 +508,10 @@ def run(day: dt.date, repo: Path, dry_run: bool = False, only: tuple = ALL_KINDS
             "booked": [{k: v for k, v in b.items() if k != "legs"} | {"n": len(b.get("legs") or [])} for b in booked],
             "legs": [leg for b in booked if b.get("code") for leg in (b.get("legs") or [])],
             "rules": {"cap": CODE_CAP, "minTotal": lib.MIN_TOTAL, "leagueFitRatio": LEAGUE_FIT_RATIO,
-                      "sureMin": SURE_MIN, "highScoringGpg": HIGH_SCORING_GPG},
+                      "sureMin": SURE_MIN, "highScoringGpg": HIGH_SCORING_GPG,
+                      "matchCap": limit, "busyCapRelief": limit > 2},
+            "candidates": [{"eventId": leg["eventId"], "odds": leg["odds"],
+                            "selection": leg.get("selection")} for leg in found[kind]["legs"]],
         }
         if not dry_run:
             lib.write_record(repo, kind, day.isoformat(), payload)

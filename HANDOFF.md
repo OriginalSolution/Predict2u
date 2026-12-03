@@ -140,7 +140,7 @@ history if any job emptied it. It runs after every engine job and never books.
 | 21:00 | `engine-shield.yml` | yes | DC Shield Goals and AH −1 scan |
 | 21:30 | `engine-hs-goals.yml` | yes | High-Scoring O1.5/O2.5 for the next day: Over 1.5 code, Over 2.5 code, master (Hot + Bankers tabs, §5.9) |
 | 21:45 | `engine-m1m2.yml` | yes | M1/M2 and Safest market (Hot page) |
-| 22:00 | `engine-sure80.yml` | yes | 80% Sure, Reverse U4.5, Reverse U4.5 + Draw, then Team To Win, 80% Form, Match Over 2.5 for the next day (SportyBet GH, §5.4, §5.6) |
+| 22:00 | `engine-sure80.yml` | yes | 80% Sure, then 80% Form, Match Over 2.5, AH -1 Favourite, then Team To Win, Reverse U4.5, Reverse U4.5 + Draw for the next day (SportyBet GH, §5.4, §5.6, §5.8, §5.12) |
 | 22:00 | `engine-daily.yml` | yes | Daily collect, book, publish (home code, slips, **Hot Picks**, high odds, three strategies, Verzzify, daily master) |
 | 22:30 | `engine-strategies.yml` | yes | Three-strategy High Odds and Verzzify Edge Banker |
 | 22:45 | `engine-master-pipeline.yml` | yes | Master pipeline: next-day master codes rebuilt from the night's codes (§5.5) |
@@ -205,7 +205,7 @@ from Betting Strategies (NerdyTips), 19 Nov 2026. Books SportyBet GH share codes
 off the next GMT day; ticker slot 22:00, gate `--at 22:00 --job sure80`, watchdog key `sure80-reverse`, concurrency
 `predict2u-strategy-night`. Dry run: dispatch with `dry_run=true` or `python engine/vendor/sure80_reverse.py --dry-run [--date D] [--only sure80]`.
 - **Common:** no NG; ≤25 legs per code, ≥25 combined odds per code, ≤2 codes (50 legs) per strategy; never padded;
-  a match on ≤2 codes overall (shared `engine/data/strategy-usage/`); no-login share + read-back (`strategy_lib.book_confirmed`).
+  a match on ≤2 codes overall (shared `engine/data/strategy-usage/`; on a busy day form80/mo25/ah1 may use a third slot, §5.12); no-login share + read-back (`strategy_lib.book_confirmed`).
   Records: `engine/data/strategy-codes/{sure80,rev-u45,rev-u45-draw}/<day>.json`; cards go to `high_odds.json`
   (free mode keeps them public).
 - **80% Sure (`sure80`):** legs 1.20–1.45; team O0.5, O1.5/O2.5, U3.5/U4.5/U5.5, win, DNB; no DC/NG/GG. Data estimate
@@ -251,15 +251,16 @@ Dry run: `python engine/vendor/master_pipeline.py --dry-run --date D`; `--simula
    2-codes-per-match usage file (the spec books each match on several derived codes).
 
 
-### 5.6 Team To Win, 80% Form, Match Over 2.5 (22:00, same job as §5.4; AH -1 Favourite §5.8 books after them)
-`engine/vendor/night_trio.py`, called from `sure80_reverse.run` after 80% Sure / Reverse U4.5 / + Draw, so the run-once
-gate (`--job sure80`) and watchdog product `sure80-reverse` cover all six strategies and nothing is double-booked.
+### 5.6 Team To Win, 80% Form, Match Over 2.5 (22:00, same job as §5.4; booking order is §5.12)
+`engine/vendor/night_trio.py`, called from `sure80_reverse.run` in the same 22:00 job, so the run-once
+gate (`--job sure80`) and watchdog product `sure80-reverse` cover all seven strategies and nothing is double-booked.
 Tests: `engine/tests/test_night_trio.py`. Spec from Betting Strategies (NerdyTips), 21 Nov 2026.
 Dry run: `python engine/vendor/sure80_reverse.py --dry-run [--date D] [--only ttw,form80,mo25]`
 (leave `--only` out to see the cap from the earlier three strategies: `cappedByUsage` per strategy).
 - **Shared:** SportyBet GH, not-started legs, no NG/DC, ≤25 legs and ≥25 odds per code, never padded; big pools become
   several 25-leg codes that each reach 25 (round-robin, or rank-order cut when that books more legs); a match on ≤2
-  codes (shared usage, booked in order sure80 → rev-u45 → rev-u45-draw → ttw → form80 → mo25); top-5 v top-5 and
+  codes (shared usage, booked in order sure80 → form80 → mo25 → ah1 → ttw → rev-u45 → rev-u45-draw; on a busy day
+  form80/mo25/ah1 may use a third slot, §5.12); top-5 v top-5 and
   bottom-3 v bottom-3 dropped when both teams share a table (no table = not checked). Strong team = 1X2 favourite.
 - **Team To Win (`ttw`):** favourite WIN with ≥2 of 7 checks (fav team O2.5 offered; win <1.45; dog O0.5 >1.65;
   draw >4.00; GG >1.70; U3.5 >1.60; fav O2.5 <2.00). Ranked by checks, then lower win price.
@@ -310,13 +311,13 @@ amateur, regional, women's, youth (U17–U23, Primavera, Juvenil…) and reserve
   capable, top dropped leagues) to the workflow output and the job summary, and appends the same JSON line to
   `engine/data/busy-day/<date>/<job>.jsonl` (one file per job, so concurrent jobs never conflict). The engine
   workflows commit `engine/data/busy-day`. Job name = `P2U_JOB` (pipeline sets `pipeline-<command>`) or the script.
-- **Switches:** `P2U_BUSY_FILTER=0` disables; `P2U_BUSY_THRESHOLD=<n>` overrides the threshold; `P2U_BUSY_LOG_DIR`
-  redirects the log (tests). Dry run (no log, no booking): `python engine/vendor/busy_day.py [YYYY-MM-DD ...]`.
-- **Tests:** `engine/tests/test_busy_day.py`.
+- **Switches:** `P2U_BUSY_FILTER=0` disables the league filter; `P2U_BUSY_THRESHOLD=<n>` overrides the threshold; `P2U_BUSY_LOG_DIR`
+  redirects the log (tests). Busy-day match-cap relief switches are in §5.12. Dry run (no log, no booking): `python engine/vendor/busy_day.py [YYYY-MM-DD ...]`.
+- **Tests:** `engine/tests/test_busy_day.py`, `engine/tests/test_busy_day_cap.py`.
 
-### 5.8 AH -1 Favourite (22:00, same job as §5.4, after the §5.6 trio)
+### 5.8 AH -1 Favourite (22:00, same job as §5.4; books after 80% Form / Match Over 2.5, before Team To Win / Reverse)
 `engine/vendor/ah1_fav.py` (kind `ah1`, public name "AH -1 Favourite"), called from `sure80_reverse.run` after Match
-Over 2.5, so the `sure80` run-once gate, the `sure80-reverse` watchdog product and the shared 2-codes-per-match usage
+Over 2.5 and before Team To Win (§5.12), so the `sure80` run-once gate, the `sure80-reverse` watchdog product and the shared usage cap
 cover it. Spec: Riddim Boss via Betting Strategies (NerdyTips), 21 Nov 2026; tested by hand as SportyBet `8H3ZTC`
 (12 legs; the module picks the same market on all 12). Tests: `engine/tests/test_ah1_fav.py`.
 Dry run: `python engine/vendor/sure80_reverse.py --dry-run [--date D] --only ah1`.
@@ -387,6 +388,17 @@ A strategy section with zero valid codes is not written to the public feeds (Hig
 - History cards that have codes are kept. Only a card with no valid code is dropped.
 - Each strategy keeps its own origin (`strategy-ttw`, `strategy-form80`, `strategy-mo25`, `strategy-ah1`, …). A generic `strategy` overwrite is forbidden, because the High tab groups codes by that origin.
 - The High tab frontend (PR #51) also hides an empty section. That is a display fallback; this rule is what stops an empty section being published.
+
+### 5.12 Fair 22:00 order and busy-day match-cap relief
+On a busy day the 22:00 job's late strategies were booking nothing: the busy-day filter (§5.7) leaves a short pool, each match may sit on only 2 codes, and 80% Form, Match Over 2.5 and AH -1 Favourite ran after 80% Sure, the Reverse pair and Team To Win had already used those slots. Example: 22 Nov 2026 (78 of 555 fixtures kept) — 80% Form 13/17 capped (4 leftovers under the 25-odds floor), Match Over 2.5 17/21 capped, AH -1 Favourite 7/7 capped (GitHub Actions run 44954400035). Riddim Boss, 3 Dec 2026: fix it (move them earlier, or let them go past the cap on busy days). Both are on.
+
+- **Fair run order** (`engine/vendor/sure80_reverse.py` `ALL_KINDS`): **80% Sure → 80% Form → Match Over 2.5 → AH -1 Favourite → Team To Win → Reverse U4.5 → Reverse U4.5 + Draw**. 80% Sure stays first. The three scarce strategies get first claim on what is left of the pool. The master pipeline `STRENGTH` list is unchanged (clash priority is not booking order).
+- **Busy-day cap relief:** on a **busy** day only, `form80`, `mo25` and `ah1` may place a match on **3** codes. Other strategies, and every strategy on a quiet day, stay at 2. The 25-odds minimum, the O1.5/U3.5 1.39 rule (§5.10, `leg_guard.py` still runs last), empty-sections (§5.11) and free mode are unchanged.
+- **Config:** `engine/busy_day.json` keys `busy_day_match_cap` (default 3) and `busy_day_cap_strategies` (`form80`, `mo25`, `ah1`). Helper: `busy_day.match_cap` / `strategy_lib.event_cap` / `strategy_lib.claimable`. Applied at selection (`night_trio.select`, `ah1.select`) and at booking (`sure80_reverse.run`). A day is busy via the same sticky count as §5.7.
+- **Switches:** `P2U_BUSY_CAP_RELIEF=0` disables the relief (everyone stays at cap 2). `P2U_BUSY_MATCH_CAP=<n>` overrides the relieved cap. `P2U_BUSY_FILTER=0` still only disables the league filter; it does not turn off cap relief.
+- **Tests:** `engine/tests/test_busy_day_cap.py` (busy cap 3 for the three, quiet cap 2, other strategies stay at 2, env disable, run order, select/booking first claim). Dry run: `python engine/vendor/sure80_reverse.py --dry-run [--date D]`.
+- **Records:** each strategy record now also stores `candidates` (qualifying eventId/odds/selection, including legs later dropped by the cap) and `rules.matchCap`, so a later busy day can be replayed without relying on the job log alone.
+
 
 ## 6. Services and accounts
 

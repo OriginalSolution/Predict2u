@@ -1,9 +1,11 @@
 {
-  "_doc": "Busy-day league filter (HANDOFF section 5.7). On a BUSY day (open senior fixtures for that date >= busy_threshold) every strategy keeps only KNOWN leagues plus CAPABLE top flights; quiet days keep the full pool. Names are SportyBet category (country) -> tournament names, matched case/accent-insensitively; a trailing * is a prefix match. Env overrides: P2U_BUSY_FILTER=0 disables, P2U_BUSY_THRESHOLD=<n> changes the threshold.",
+  "_doc": "Busy-day league filter (HANDOFF section 5.7) and match-cap relief (HANDOFF section 5.12). On a BUSY day (open senior fixtures for that date >= busy_threshold) every strategy keeps only KNOWN leagues plus CAPABLE top flights; quiet days keep the full pool. Names are SportyBet category (country) -> tournament names, matched case/accent-insensitively; a trailing * is a prefix match. On a busy day only, form80, mo25 and ah1 may place a match on busy_day_match_cap codes (default 3); other strategies and quiet days stay at 2. Env overrides: P2U_BUSY_FILTER=0 disables the league filter, P2U_BUSY_THRESHOLD=<n> changes the threshold, P2U_BUSY_CAP_RELIEF=0 disables the cap relief, P2U_BUSY_MATCH_CAP=<n> overrides the relieved cap.",
   "enabled": true,
   "busy_threshold": 300,
   "sticky_busy": true,
   "log_dir": "engine/data/busy-day",
+  "busy_day_match_cap": 3,
+  "busy_day_cap_strategies": ["form80", "mo25", "ah1"],
   "non_senior_regex": "women|wfc|ladies|female|femen|feminin|frauen|damen|\\bliga f\\b|wsl|youth|juvenil|juniores|primavera|u-?1\\d\\b|u-?2[0-3]\\b|reserve|academy|nachwuchs|\\bclj\\b|srl|simulated|esoccer|e-?football|virtual",
   "reserve_team_regex": "\\bii\\b|\\biii\\b| 2$| b$|\\bjong\\b|\\bu-?1\\d\\b|\\bu-?2[0-3]\\b|\\bw$|\\breserves?\\b",
   "known": {

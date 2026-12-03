@@ -256,58 +256,80 @@ def fetch(row: dict, cache: dict) -> dict:
     return out
 
 
-def select(rows: list[dict], cache: dict, usage: dict, season_gpg, make_leg) -> dict:
+def select(rows: list[dict], cache: dict, usage: dict, season_gpg, make_leg,
+           day: str | None = None, busy: bool | None = None) -> dict:
     """Candidates per kind (ranked). `season_gpg(sid, cache, memo)` and `make_leg(event, odds, key, kind, **x)`
-    come from sure80_reverse so the goals-per-game calc and leg shape match #37."""
+    come from sure80_reverse so the goals-per-game calc and leg shape match #37.
+
+    Per-kind match caps (HANDOFF 5.12): on a busy day form80 and mo25 may take a
+    third slot; ttw stays at 2. Pass ``day=`` or ``busy=`` so the cap is applied
+    at selection time, not only at booking.
+    """
     out = {k: {"legs": [], "removed": {}} for k in KINDS}
 
     def drop(kind, why):
         out[kind]["removed"][why] = out[kind]["removed"].get(why, 0) + 1
 
-    todo = [r for r in rows if lib.can_take(usage, r["eventId"])]
+    def limit_for(kind):
+        return lib.event_cap(kind, day=day, busy=busy)
+
+    todo, allowed = [], {}
     for r in rows:
-        if r not in todo:
+        eid = r["eventId"]
+        ok = {k for k in KINDS if lib.can_take(usage, eid, limit_for(k))}
+        if not ok:
             for kind in KINDS:
-                drop(kind, "already on 2 codes")
+                drop(kind, f"already on {limit_for(kind)} codes")
+            continue
+        for kind in KINDS:
+            if kind not in ok:
+                drop(kind, f"already on {limit_for(kind)} codes")
+        todo.append(r)
+        allowed[eid] = ok
     with ThreadPoolExecutor(8) as pool:
         infos = list(pool.map(lambda r: fetch(r, cache), todo))
     memo: dict = {}
     for r, info in zip(todo, infos):
         odds, ev = r["odds"], r["event"]
+        ok = allowed[r["eventId"]]
         clash = table_clash(info["table"])
         if clash:
             for kind in KINDS:
-                drop(kind, clash)
+                if kind in ok:
+                    drop(kind, clash)
             continue
         sd = sides(odds)
         # 1) Team To Win
-        n, passed = ttw_checks(odds)
-        if sd and n >= MIN_CHECKS:
-            key = "home" if sd[0] == "h" else "away"
-            leg = make_leg(ev, odds, key, "ttw", checks="".join(passed))
-            out["ttw"]["legs"].append(leg) if leg else drop("ttw", "no price")
-        else:
-            drop("ttw", f"under {MIN_CHECKS} checks")
+        if "ttw" in ok:
+            n, passed = ttw_checks(odds)
+            if sd and n >= MIN_CHECKS:
+                key = "home" if sd[0] == "h" else "away"
+                leg = make_leg(ev, odds, key, "ttw", checks="".join(passed))
+                out["ttw"]["legs"].append(leg) if leg else drop("ttw", "no price")
+            else:
+                drop("ttw", f"under {MIN_CHECKS} checks")
         # 2) 80% Form
-        name, strength, why = form_pick(*info["form"])
-        leg = make_leg(ev, odds, name, "form80", formStrength=strength) if name else None
-        if leg:
-            out["form80"]["legs"].append(leg)
-        else:
-            drop("form80", why if not name else "market not offered")
+        if "form80" in ok:
+            name, strength, why = form_pick(*info["form"])
+            leg = make_leg(ev, odds, name, "form80", formStrength=strength) if name else None
+            if leg:
+                out["form80"]["legs"].append(leg)
+            else:
+                drop("form80", why if not name else "market not offered")
         # 3) Match Over 2.5
-        home, away = ev.get("homeTeamName") or "", ev.get("awayTeamName") or ""
-        gpg = season_gpg(info["sid"], cache, memo)[0] if info["sid"] else None
-        kind_l = league_kind(r["league"], home, away, info["level"], gpg)
-        if not kind_l:
-            drop("mo25", "not youth / high-scoring / lower-tier")
-            continue
-        n, passed = mo25_checks(odds)
-        leg = make_leg(ev, odds, "o25", "mo25", checks="".join(passed), leagueKind=kind_l) if n >= MIN_CHECKS else None
-        if leg:
-            out["mo25"]["legs"].append(leg)
-        else:
-            drop("mo25", f"under {MIN_CHECKS} checks" if n < MIN_CHECKS else "no Over 2.5 price")
+        if "mo25" in ok:
+            home, away = ev.get("homeTeamName") or "", ev.get("awayTeamName") or ""
+            gpg = season_gpg(info["sid"], cache, memo)[0] if info["sid"] else None
+            kind_l = league_kind(r["league"], home, away, info["level"], gpg)
+            if not kind_l:
+                drop("mo25", "not youth / high-scoring / lower-tier")
+                continue
+            n, passed = mo25_checks(odds)
+            leg = make_leg(ev, odds, "o25", "mo25", checks="".join(passed), leagueKind=kind_l) if n >= MIN_CHECKS else None
+            if leg:
+                out["mo25"]["legs"].append(leg)
+            else:
+                drop("mo25", f"under {MIN_CHECKS} checks" if n < MIN_CHECKS else "no Over 2.5 price")
     out["ttw"]["legs"].sort(key=lambda x: (-len(x.get("checks") or ""), x["odds"]))
     out["form80"]["legs"].sort(key=lambda x: (-(x.get("formStrength") or 0), x["odds"]))
     out["mo25"]["legs"].sort(key=lambda x: (-len(x.get("checks") or ""), x["odds"]))

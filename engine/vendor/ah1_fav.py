@@ -1,4 +1,4 @@
-"""AH -1 Favourite (22:00 job, after Team To Win / 80% Form / Match Over 2.5). HANDOFF section 5.8.
+"""AH -1 Favourite (22:00 job, after 80% Sure / 80% Form / Match Over 2.5). HANDOFF sections 5.8 and 5.12.
 
 Spec: Riddim Boss via Betting Strategies (NerdyTips), 21 Nov 2026 (tested as SportyBet 8H3ZTC).
 
@@ -15,7 +15,7 @@ Spec: Riddim Boss via Betting Strategies (NerdyTips), 21 Nov 2026 (tested as Spo
    win -> strong team Over 1.5 -> match Over 2.5; nothing reaches 1.20 -> drop the match.
 3. Standing rules: busy-day league filter (feed level, busy_day.py), top-5 v top-5 and bottom-3 v
    bottom-3 dropped (same table only), one pick per match, <= 25 legs and >= 25 odds per code, never
-   padded, shared 2-codes-per-match usage cap (applied in sure80_reverse.run).
+   padded, shared 2-codes-per-match usage cap (3 on a busy day; HANDOFF 5.12, applied in select and sure80_reverse.run).
 """
 from __future__ import annotations
 
@@ -166,16 +166,18 @@ def fetch(row: dict, cache: dict) -> dict:
     return out
 
 
-def select(rows: list[dict], cache: dict, usage: dict, make_leg) -> dict:
+def select(rows: list[dict], cache: dict, usage: dict, make_leg,
+           day: str | None = None, busy: bool | None = None) -> dict:
     out = {KIND: {"legs": [], "removed": {}}}
 
     def drop(why):
         out[KIND]["removed"][why] = out[KIND]["removed"].get(why, 0) + 1
 
     todo = []
-    live = [r for r in rows if lib.can_take(usage, r["eventId"])]
+    limit = lib.event_cap(KIND, day=day, busy=busy)
+    live = [r for r in rows if lib.can_take(usage, r["eventId"], limit)]
     for _ in range(len(rows) - len(live)):
-        drop("already on 2 codes")
+        drop(f"already on {limit} codes")
     with ThreadPoolExecutor(8) as pool:
         full = list(pool.map(lambda r: with_ah(r, cache), live))
     for r, odds in zip(live, full):

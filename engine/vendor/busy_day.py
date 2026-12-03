@@ -292,6 +292,43 @@ def is_busy(fixtures: int, cfg: dict | None = None, day: str | None = None) -> t
     return n >= int(cfg.get("busy_threshold", 300)), n
 
 
+DEFAULT_MATCH_CAP = 2
+RELIEF_OFF = {"0", "off", "false", "no"}
+DEFAULT_CAP_STRATEGIES = ("form80", "mo25", "ah1")
+
+
+def cap_relief_enabled(cfg: dict | None = None) -> bool:
+    """P2U_BUSY_CAP_RELIEF=0 turns off the busy-day per-match cap of 3."""
+    return os.environ.get("P2U_BUSY_CAP_RELIEF", "").strip().lower() not in RELIEF_OFF
+
+
+def match_cap(kind: str | None = None, *, day: str | None = None, busy: bool | None = None,
+              cfg: dict | None = None) -> int:
+    """Codes allowed on one match for this strategy (HANDOFF 5.12).
+
+    Quiet days, strategies outside ``busy_day_cap_strategies``, and runs with
+    ``P2U_BUSY_CAP_RELIEF=0`` stay at 2. On a busy day, form80 / mo25 / ah1 may
+    use ``busy_day_match_cap`` (default 3, overridable with ``P2U_BUSY_MATCH_CAP``).
+    Pass ``busy=`` to skip the fixture-count lookup (tests); otherwise the day is
+    decided with :func:`is_busy` (sticky logs included).
+    """
+    cfg = cfg or load_config()
+    if not cap_relief_enabled(cfg):
+        return DEFAULT_MATCH_CAP
+    strategies = tuple(cfg.get("busy_day_cap_strategies") or DEFAULT_CAP_STRATEGIES)
+    if kind not in strategies:
+        return DEFAULT_MATCH_CAP
+    if busy is None:
+        if not day:
+            return DEFAULT_MATCH_CAP
+        busy, _ = is_busy(0, cfg, day)
+    if not busy:
+        return DEFAULT_MATCH_CAP
+    if os.environ.get("P2U_BUSY_MATCH_CAP"):
+        return int(os.environ["P2U_BUSY_MATCH_CAP"])
+    return int(cfg.get("busy_day_match_cap") or 3)
+
+
 # ------------------------------------------------------------------ logging
 def log_dir(cfg: dict | None = None) -> Path:
     cfg = cfg or load_config()
