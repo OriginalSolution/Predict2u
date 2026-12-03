@@ -3,7 +3,7 @@
 
 SportyBet Ghana share codes only (no-login). Never places a bet and never logs in.
 A slip is booked only when the combined price is at least 25. Nothing is padded.
-One match may sit on at most two codes. NG and DC 12 legs are never booked.
+One match may sit on at most two codes (three for form80/mo25/ah1 on a busy day; HANDOFF 5.12). NG and DC 12 legs are never booked.
 """
 from __future__ import annotations
 
@@ -178,12 +178,21 @@ def chunk_bookable(legs: list[dict], cap: int = MAX_LEGS) -> list[list[dict]]:
     return [part for part in parts if product(leg.get("odds") or 0 for leg in part) >= MIN_TOTAL]
 
 
+def event_cap(kind: str | None = None, day: str | None = None, busy: bool | None = None) -> int:
+    """Per-match code cap for this strategy. Default 2; busy-day relief is HANDOFF 5.12."""
+    try:
+        import busy_day as _bd
+        return int(_bd.match_cap(kind, day=day, busy=busy))
+    except Exception:
+        return MAX_CODES_PER_EVENT
+
+
 def can_take(usage: dict, event_id: str, limit: int = MAX_CODES_PER_EVENT) -> bool:
     return len(usage.get(event_id) or []) < limit
 
 
 def take(usage: dict, event_id: str, code_id: str, limit: int = MAX_CODES_PER_EVENT) -> bool:
-    """Record event_id on code_id when that would not be a third code."""
+    """Record event_id on code_id when that would not exceed ``limit`` codes."""
     have = usage.setdefault(event_id, [])
     if code_id in have:
         return True
@@ -191,6 +200,17 @@ def take(usage: dict, event_id: str, code_id: str, limit: int = MAX_CODES_PER_EV
         return False
     have.append(code_id)
     return True
+
+
+def claimable(usage: dict, legs: list, kind: str | None = None, day: str | None = None,
+              busy: bool | None = None) -> tuple[list, int, int]:
+    """Legs this strategy may still book under the per-match cap.
+
+    Returns (kept, capped_count, limit).
+    """
+    limit = event_cap(kind, day=day, busy=busy)
+    kept = [leg for leg in legs if can_take(usage, leg["eventId"], limit)]
+    return kept, len(legs) - len(kept), limit
 
 
 def usage_path(repo: Path, day: str) -> Path:

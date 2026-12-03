@@ -28,6 +28,8 @@ def _isolate(tmp_path, monkeypatch):
     monkeypatch.setenv("P2U_BUSY_LOG_DIR", str(tmp_path / "busy-day"))
     monkeypatch.delenv("P2U_BUSY_THRESHOLD", raising=False)
     monkeypatch.delenv("P2U_BUSY_FILTER", raising=False)
+    monkeypatch.delenv("P2U_BUSY_CAP_RELIEF", raising=False)
+    monkeypatch.delenv("P2U_BUSY_MATCH_CAP", raising=False)
     monkeypatch.delenv("GITHUB_STEP_SUMMARY", raising=False)
     monkeypatch.setattr(bd, "_CFG", None)
     monkeypatch.setattr(bd, "_CAPABLE", None)
@@ -42,12 +44,14 @@ CAP = {"Norway|Eliteserien": {"n": 13, "won": 12, "rate": 0.92, "capable": True}
 def test_config_file_is_valid_and_documented():
     cfg = json.loads((Path(__file__).resolve().parents[1] / "busy_day.json").read_text())
     assert cfg["busy_threshold"] == 300 and cfg["enabled"] is True
+    assert cfg["busy_day_match_cap"] == 3 and cfg["busy_day_cap_strategies"] == ["form80", "mo25", "ah1"]
     assert cfg["capable"]["min_sample"] >= 5 and 0.5 <= cfg["capable"]["min_hit_rate"] <= 1
     for country, league in [("England", "Championship"), ("Germany", "2. Bundesliga"), ("Italy", "Serie B"),
                             ("Spain", "LALIGA HYPERMOTION"), ("France", "Ligue 2"), ("USA", "MLS"), ("Mexico", "Liga MX")]:
         assert bd._lookup(cfg["known"], country, league), (country, league)
     handoff = (Path(__file__).resolve().parents[2] / "HANDOFF.md").read_text()
     assert "busy_day.json" in handoff and "Busy-day league filter" in handoff
+    assert "5.12" in handoff and "busy_day_match_cap" in handoff
 
 
 @pytest.mark.parametrize("country,league,home,want", [

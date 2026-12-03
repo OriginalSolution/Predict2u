@@ -119,7 +119,11 @@ def test_with_ah_reads_full_event_only_when_needed(monkeypatch):
 
 
 def test_wired_into_the_22_00_job_master_and_site():
-    assert sr.ALL_KINDS[-1] == "ah1" and sr.ALL_KINDS.index("ah1") > sr.ALL_KINDS.index("mo25")
+    assert sr.ALL_KINDS.index("sure80") == 0
+    assert sr.ALL_KINDS.index("form80") < sr.ALL_KINDS.index("ttw")
+    assert sr.ALL_KINDS.index("mo25") < sr.ALL_KINDS.index("ttw")
+    assert sr.ALL_KINDS.index("ah1") < sr.ALL_KINDS.index("ttw")
+    assert sr.ALL_KINDS.index("ah1") == sr.ALL_KINDS.index("mo25") + 1
     assert mp.STRENGTH.index("ah1") == mp.STRENGTH.index("mo25") + 1
     assert lib.PUBLIC_NAME["ah1"] == "AH -1 Favourite"
     html = (ROOT / "high-odds" / "index.html").read_text()

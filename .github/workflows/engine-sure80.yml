@@ -1,7 +1,7 @@
 name: Predict2u engine — 80% Sure + Reverse U4.5
 run-name: "${{ github.workflow }}${{ inputs.dry_run == true && ' (dry run)' || '' }}"
 
-# 80% Sure, Reverse U4.5, Reverse U4.5 + Draw, then Team To Win, 80% Form, Match Over 2.5, AH -1 Favourite (sure80_reverse.py + night_trio.py + ah1_fav.py).
+# 80% Sure, then 80% Form, Match Over 2.5, AH -1 Favourite, then Team To Win, Reverse U4.5, Reverse U4.5 + Draw (sure80_reverse.py + night_trio.py + ah1_fav.py). HANDOFF 5.12.
 # Books the NEXT day's SportyBet GH share codes at 22:00 Africa/Accra (= GMT).
 on:
   schedule:
@@ -59,7 +59,7 @@ jobs:
         with: { python-version: "3.12" }
       - name: Install runtime extras
         run: pip install cryptography
-      - name: 80% Sure, Reverse U4.5 (+ Draw), Team To Win, 80% Form, Match Over 2.5, AH -1 Favourite
+      - name: 80% Sure, 80% Form, Match Over 2.5, AH -1 Favourite, Team To Win, Reverse U4.5 (+ Draw)
         id: strategy
         env:
           P2U_LOCK_KEY: ${{ secrets.P2U_LOCK_KEY }}
