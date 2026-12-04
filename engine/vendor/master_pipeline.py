@@ -386,7 +386,7 @@ def run(day: dt.date, repo: Path, dry_run: bool = False, simulate: bool = False)
             skipped.append({"id": c["id"], "label": c["label"], "n": len(legs), "reason": booked.get("reason")})
         row["legs"] = booked.get("legs") or []
         result.append(row)
-    payload = {"strategy": KIND, "date": ds, "simulated": simulate, "log": log,
+    payload = {"strategy": KIND, "date": ds, "seen": len(rows), "simulated": simulate, "log": log,
                "codes": [{k: v for k, v in r.items() if k != "legs"} for r in result], "skipped": skipped,
                "booked": [{"code": r["code"], "legs": r["legs"]} for r in result if r.get("code")],
                "legs": clean(final),
@@ -394,7 +394,7 @@ def run(day: dt.date, repo: Path, dry_run: bool = False, simulate: bool = False)
                          "slipCap": SLIP_CAP, "groupCap": GROUP_CAP, "split": SPLIT_AT, "swapMax": SWAP_MAX}}
     if not dry_run:
         lib.write_record(repo, KIND, ds, payload)
-    print(json.dumps({"master_pipeline": ds, "dry": dry_run, "simulated": simulate, "log": log,
+    print(json.dumps({"master_pipeline": ds, "seen": len(rows), "dry": dry_run, "simulated": simulate, "log": log,
                       "codes": payload["codes"], "skipped": skipped}, default=str))
     return payload
 
@@ -409,7 +409,8 @@ def main(argv=None) -> int:
     day = lib.nightly_target(explicit=args.date)
     repo = Path(args.repo) if args.repo else lib.repo_root()
     dry = args.dry_run or args.simulate or os.environ.get("P2U_HEALTH_DRY_RUN") == "1"
-    run(day, repo, dry_run=dry, simulate=args.simulate)
+    result = run(day, repo, dry_run=dry, simulate=args.simulate)
+    lib.require_fixtures(result.get("seen"), day, "pipeline", dry_run=dry)
     return 0
 
 

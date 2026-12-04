@@ -363,7 +363,9 @@ def main(argv=None) -> int:
     day = lib.nightly_target(explicit=args.date)
     repo = Path(args.repo) if args.repo else lib.repo_root()
     dry = args.dry_run or os.environ.get("P2U_HEALTH_DRY_RUN") == "1"
-    run(day, repo, dry_run=dry, force=args.force)
+    result = run(day, repo, dry_run=dry, force=args.force)
+    if not (isinstance(result, dict) and result.get("skipped")):
+        lib.require_fixtures(result.get("seen"), day, "hs15", dry_run=dry)
     return 0
 
 

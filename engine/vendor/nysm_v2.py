@@ -688,7 +688,8 @@ def main(argv=None) -> int:
     args = parser.parse_args(argv)
     day = lib.nightly_target(explicit=args.date)
     repo = Path(args.repo) if args.repo else lib.repo_root()
-    run(day, repo, dry_run=args.dry_run)
+    result = run(day, repo, dry_run=args.dry_run)
+    lib.require_fixtures(result.get("events"), day, "nysm", dry_run=args.dry_run)
     return 0
 
 

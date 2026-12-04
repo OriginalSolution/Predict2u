@@ -519,8 +519,9 @@ def run(day: dt.date, repo: Path, dry_run: bool = False, only: tuple = ALL_KINDS
                          "codes": [{"n": b.get("n") or len(b.get("legs") or []), "total": b.get("total"),
                                     "code": b.get("code"), "reason": b.get("reason")} for b in booked],
                          "removed": payload["removed"]}
-    print(json.dumps({"sure80_reverse": day.isoformat(), "seen": seen, "dry": dry_run, "strategies": summary}, default=str))
-    return summary
+    out = {"sure80_reverse": day.isoformat(), "seen": seen, "dry": dry_run, "strategies": summary}
+    print(json.dumps(out, default=str))
+    return out
 
 
 def main(argv=None) -> int:
@@ -534,7 +535,8 @@ def main(argv=None) -> int:
     repo = Path(args.repo) if args.repo else lib.repo_root()
     dry = args.dry_run or os.environ.get("P2U_HEALTH_DRY_RUN") == "1"
     only = tuple(k for k in (args.only or "").split(",") if k in ALL_KINDS) or ALL_KINDS
-    run(day, repo, dry_run=dry, only=only)
+    result = run(day, repo, dry_run=dry, only=only)
+    lib.require_fixtures(result.get("seen"), day, "sure80", dry_run=dry)
     return 0
 
 
