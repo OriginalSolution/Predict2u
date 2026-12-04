@@ -73,6 +73,21 @@ def merge_high_odds(b, o, t):
     return merged
 
 
+USAGE_DIR = "engine/data/strategy-usage"
+
+
+def merge_usage(ours, theirs):
+    """Union of two strategy-usage docs: every code another job put on a match stays (HANDOFF 5.13)."""
+    events = {}
+    for doc in (theirs, ours):
+        for eid, codes in ((doc or {}).get("events") or {}).items():
+            have = events.setdefault(eid, [])
+            have.extend(c for c in codes if c not in have)
+    out = dict(ours or theirs or {})
+    out["events"] = events
+    return out
+
+
 def show_file(rev, path):
     if not rev:
         return None
@@ -102,13 +117,24 @@ def main(argv):
         if merged != ho:
             hpath.write_text(ES.compact_text(merged))  # stays one-line JSON
             msgs.append("slip-merged high_odds.json with the newer main")
+    if base and ours and theirs and base != theirs:
+        names = subprocess.run(["git", "-C", str(REPO), "ls-tree", "-r", "--name-only", ours, USAGE_DIR],
+                               capture_output=True, text=True).stdout.split()
+        for name in names:
+            uo, ut = show_file(ours, name), show_file(theirs, name)
+            if isinstance(uo, dict) and isinstance(ut, dict) and uo != ut:
+                merged_u = merge_usage(uo, ut)
+                if merged_u != uo:
+                    (REPO / name).write_text(json.dumps(merged_u, indent=1) + "\n")
+                    subprocess.run(["git", "-C", str(REPO), "add", "-f", "--", name], check=False)
+                    msgs.append(f"union-merged {name}")
     changes, ok = G.repair_repo(REPO, extra_sources=[t] if t else [], history=False)
     msgs += changes
     if not ok:
         msgs.append("WARNING favourites section still empty")
-    st = subprocess.run(["git", "-C", str(REPO), "status", "--porcelain", "--", FILE, G.SNAPSHOT, HIGH_ODDS], capture_output=True, text=True).stdout.strip()
+    st = subprocess.run(["git", "-C", str(REPO), "status", "--porcelain", "--", FILE, G.SNAPSHOT, HIGH_ODDS, USAGE_DIR], capture_output=True, text=True).stdout.strip()
     if st:
-        subprocess.run(["git", "-C", str(REPO), "add", "--", FILE, G.SNAPSHOT, HIGH_ODDS], check=True)
+        subprocess.run(["git", "-C", str(REPO), "add", "-f", "--", FILE, G.SNAPSHOT, HIGH_ODDS, USAGE_DIR], check=True)
         subprocess.run(["git", "-C", str(REPO), "commit", "--amend", "--no-edit", "--no-verify", "-q"], check=True)
         msgs.append("amended commit")
     print("p2u_merge_live:", "; ".join(msgs) or "nothing to do")

@@ -12,6 +12,12 @@ Writes run=true|false to $GITHUB_OUTPUT. It says false when, inside the slot
 window (6h before the scheduled time to 18h after), an older run of this
 workflow is still in flight, or already finished with the real job (--job)
 succeeding. Dry runs are ignored. Any API error fails open (run=true).
+
+Daily-slot mode (no --window-hours, HANDOFF 5.13): only runs created from 15 minutes before the
+slot count, and a cron `schedule` run that starts more than 15 minutes BEFORE the slot is skipped
+(the ticker owns the slot; the cron is only a late fallback). Before this, GitHub cron runs that
+fired at 17:13 / 21:19 / 21:50 counted as "this slot already done" and the on-time 22:00 and
+22:45 runs were skipped (2 and 3 Dec: no 22:00 strategy codes, no 22:45 master).
 """
 from __future__ import annotations
 import argparse, datetime as dt, json, os, sys, urllib.request
@@ -37,11 +43,19 @@ def slot_window(at: str, now: dt.datetime, window_h: float = 6):
     return slot, slot - dt.timedelta(hours=window_h)
 
 
-def decide(at: str, job: str, window_h: float = 6) -> tuple[bool, str]:
+DAILY_LOOKBACK_H = 0.25   # daily-slot mode: how far before the slot a run still counts
+
+
+def decide(at: str, job: str, window_h: float | None = None, now: dt.datetime | None = None) -> tuple[bool, str]:
     repo = os.environ["GITHUB_REPOSITORY"]
     me = int(os.environ["GITHUB_RUN_ID"])
-    now = dt.datetime.now(dt.timezone.utc)
-    slot, start = slot_window(at, now, window_h)
+    now = now or dt.datetime.now(dt.timezone.utc)
+    daily = window_h is None
+    slot, start = slot_window(at, now, 6 if daily else window_h)
+    if daily:
+        start = slot - dt.timedelta(hours=DAILY_LOOKBACK_H)
+        if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and now < start:
+            return False, f"cron run at {now:%H:%M}Z is too early for slot {slot:%F %H:%M}Z (ticker owns it)"
     wid = gh(f"/repos/{repo}/actions/runs/{me}")["workflow_id"]
     since = start.strftime("%Y-%m-%dT%H:%M:%SZ")
     runs = gh(f"/repos/{repo}/actions/workflows/{wid}/runs?per_page=50&created=%3E%3D{since}")["workflow_runs"]
@@ -60,7 +74,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--at", required=True, help="scheduled time HH:MM UTC")
     ap.add_argument("--job", required=True, help="name of the job that does the real work")
-    ap.add_argument("--window-hours", type=float, default=6, help="how far before the slot a run still counts (use 1 for workflows with several slots a day)")
+    ap.add_argument("--window-hours", type=float, default=None, help="how far before the slot a run still counts (use 1 for workflows with several slots a day); omit for a once-a-day slot")
     a = ap.parse_args()
     if os.environ.get("P2U_GATE_BYPASS", "").lower() in ("1", "true"):
         ok, why = True, "bypass (manual force / dry run)"

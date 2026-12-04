@@ -53,6 +53,8 @@ MIN_ALT = 1.15
 O25_GPG, O15_GPG = 2.8, 2.5
 O25_TEAM, O15_TEAM = 0.60, 0.80
 # Stronger code first. Unknown origins rank last; ties go to the lower geometric-mean leg price.
+# 80% Form, Match Over 2.5, AH -1 Favourite and High-Scoring (hs15, 21:30) are pool sources (HANDOFF 5.13):
+# day_slips reads their committed strategy-codes records as well as high_odds.json.
 STRENGTH = ["sure80", "nt", "nysm-conservative", "nysm-main", "nysm-ts2", "gg", "rev-u45",
             "rev-u45-draw", "ttw", "form80", "mo25", "ah1", "hs15", "master", "sb-morning-master", "ho-master", "code-hub"]
 ALTERNATIVES = {
@@ -301,8 +303,11 @@ def day_slips(repo: Path, day: str) -> list[dict]:
         booked = rec.get("booked")
         rows = booked if isinstance(booked, list) else [booked] if isinstance(booked, dict) else []
         for b in rows:
-            if b and b.get("code") and b.get("legs"):
-                slips.append({"code": b["code"], "origin": f"strategy-{path.parent.name}", "legs": b["legs"]})
+            # sure80-family records keep the booked legs at the top level (one flat list for all their codes);
+            # GG / High-Scoring / NT keep them on each booked row. Either way the code is a pool source.
+            legs = b.get("legs") if isinstance(b, dict) and b.get("legs") else rec.get("legs")
+            if isinstance(b, dict) and b.get("code") and isinstance(legs, list) and legs:
+                slips.append({"code": b["code"], "origin": f"strategy-{path.parent.name}", "legs": legs})
     seen, out = set(), []
     for s in slips:
         if s.get("code") and s["code"] not in seen:
