@@ -1,0 +1,104 @@
+{
+ "strategy": "nysm-v2",
+ "date": "2026-12-05",
+ "events": 130,
+ "tableUnchecked": 36,
+ "treePicks": 9,
+ "relaxed": false,
+ "qualifying": [
+  {
+   "eventId": "sr:match:76161584",
+   "marketId": "11",
+   "specifier": null,
+   "outcomeId": "4",
+   "market": "Draw no bet",
+   "selection": "Home",
+   "odds": 1.22,
+   "match": "NK Celik Zenica v FK Zeljeznicar Sarajevo",
+   "league": "Bosnia and Herzegovina - Premijer Liga",
+   "date": "2026-12-05",
+   "ko": "15:00",
+   "kickoff": "2026-12-05T15:00:00Z",
+   "result": "pending",
+   "matchStatus": "Not start",
+   "branch": "2 Weaker attack very poor",
+   "tableChecked": true,
+   "strategy": "nysm-main"
+  },
+  {
+   "eventId": "sr:match:72346448",
+   "marketId": "1",
+   "specifier": null,
+   "outcomeId": "1",
+   "market": "1X2",
+   "selection": "Home",
+   "odds": 1.59,
+   "match": "Cliftonville FC v Bangor FC",
+   "league": "Northern Ireland - Premiership",
+   "date": "2026-12-05",
+   "ko": "15:00",
+   "kickoff": "2026-12-05T15:00:00Z",
+   "result": "pending",
+   "matchStatus": "Not start",
+   "branch": "2 Weaker attack very poor",
+   "tableChecked": true,
+   "strategy": "nysm-main"
+  },
+  {
+   "eventId": "sr:match:75174762",
+   "marketId": "18",
+   "specifier": "total=1.5",
+   "outcomeId": "12",
+   "market": "Over/Under",
+   "selection": "Over 1.5",
+   "odds": 1.16,
+   "match": "Al Dhafra SSC v Baniyas Club",
+   "league": "United Arab Emirates - Arabian Gulf League",
+   "date": "2026-12-05",
+   "ko": "15:25",
+   "kickoff": "2026-12-05T15:25:00Z",
+   "result": "pending",
+   "matchStatus": "Not start",
+   "branch": "5 Fallback TierA O1.5",
+   "tableChecked": true,
+   "strategy": "nysm-conservative"
+  }
+ ],
+ "slips": {
+  "nysm-main": {
+   "id": "nysm-main",
+   "candidates": 2,
+   "reason": "product 1.9398 under 25",
+   "n": 0,
+   "total": 0,
+   "relaxed": false,
+   "legs": []
+  },
+  "nysm-conservative": {
+   "id": "nysm-conservative",
+   "candidates": 1,
+   "reason": "product 1.1600 under 25",
+   "n": 0,
+   "total": 0,
+   "relaxed": false,
+   "legs": []
+  },
+  "nysm-ts2": {
+   "id": "nysm-ts2",
+   "candidates": 0,
+   "reason": "no legs",
+   "n": 0,
+   "total": 0,
+   "relaxed": false,
+   "legs": []
+  }
+ },
+ "conflicts": [
+  "Tree Win/DNB is not limited to goals markets, so obscure leagues can carry a result pick. Published with strategySpec so prune keeps the card; flagged against the goals-only rule.",
+  "Win is allowed up to 1.60 and DNB can be shorter or longer. The 1.60 extreme-stats cap and the 1.30 Over 1.5 / Under 3.5 cap are not applied.",
+  "3–5 legs at the preferred <=1.39 prices cannot reach 25. The full qualifying set is booked, or nothing is. No padding.",
+  "Bottom-3 v bottom-3 is not skipped on Main/Conservative (the tree only skips top-5). TS2+ does skip bottom-5.",
+  "SportyBet GH only. Under 25 books nothing rather than combining.",
+  "GG and leaky branches stay off the accumulators, so they are not booked."
+ ]
+}
