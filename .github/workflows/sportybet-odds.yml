@@ -29,6 +29,6 @@ jobs:
           B=https://www.sportybet.com/api/gh/factsCenter
           echo "ip: $(curl -s https://api.ipify.org)"
           for u in "$B/pcUpcomingEvents?sportId=sr%3Asport%3A1&marketId=1&pageSize=20&pageNum=1&timeline=192" "$B/pcUpcomingEvents?sportId=sr%3Asport%3A1&marketId=1,10,11,18,19,20,29,60000,60010,60011,60012&pageSize=100&pageNum=1&timeline=192" "$B/event?eventId=sr:match:72221462&productId=3" "https://www.sportybet.com/api/ng/factsCenter/pcUpcomingEvents?sportId=sr%3Asport%3A1&marketId=1&pageSize=20&pageNum=1&timeline=192"; do
-            echo "== $u"; curl -s -m 20 -D- $H "$u" | head -c 500; echo; sleep 5
+            echo "== $u"; curl -s -m 20 $H "$u" | head -c 250; echo; sleep 5
           done
           echo "== relay"; curl -s -m 60 https://p2u-relay-c0mn.onrender.com/health
