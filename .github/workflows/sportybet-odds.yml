@@ -23,39 +23,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: Collect SportyBet markets and odds
-        env:
-          SPORTYBET_COUNTRY: "gh"
-          SPORTYBET_TIMELINE: "192"
-          APP_TIMEZONE: "Africa/Accra"
-        run: node enrich-sportybet-odds.js
-      - name: Hydrate current fixtures from SportyBet
-        run: node hydrate-fixtures-from-sportybet.js
-      - name: Attach team-profile rates so picks can publish
-        run: node enrich-fixtures-from-profiles.js
-      - name: Rebuild compact public data bundle
-        run: node build-public-data.js
-      - name: Refuse to publish an empty live window
-        run: node assert-matches-present.js
-      - name: Commit SportyBet overlay
-        shell: bash
+      - name: probe
         run: |
-          set -euo pipefail
-          git config user.name "Predict2U SportyBet Bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add -f -- sportybet-odds.js sportybet-odds-coverage.json fixtures.js current-data.js data-meta.json
-          if git diff --cached --quiet; then
-            echo "SportyBet overlay already matches the repository."
-            exit 0
-          fi
-          git commit -m "Refresh SportyBet markets, odds and live fixtures"
-          git pull --rebase --autostash -X theirs origin "${GITHUB_REF_NAME}"
-          node hydrate-fixtures-from-sportybet.js
-          node enrich-fixtures-from-profiles.js
-          node build-public-data.js
-          node assert-matches-present.js
-          git add -f -- sportybet-odds.js sportybet-odds-coverage.json fixtures.js current-data.js data-meta.json
-          if ! git diff --cached --quiet; then
-            git commit --amend --no-edit
-          fi
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+          H='-H Clientid:web -H Platform:web -H User-Agent:Mozilla/5.0(Windows)Chrome/126'
+          B=https://www.sportybet.com/api/gh/factsCenter
+          echo "ip: $(curl -s https://api.ipify.org)"
+          for u in "$B/pcUpcomingEvents?sportId=sr%3Asport%3A1&marketId=1&pageSize=20&pageNum=1&timeline=192" "$B/pcUpcomingEvents?sportId=sr%3Asport%3A1&marketId=1,10,11,18,19,20,29,60000,60010,60011,60012&pageSize=100&pageNum=1&timeline=192" "$B/event?eventId=sr:match:72221462&productId=3" "https://www.sportybet.com/api/ng/factsCenter/pcUpcomingEvents?sportId=sr%3Asport%3A1&marketId=1&pageSize=20&pageNum=1&timeline=192"; do
+            echo "== $u"; curl -s -m 20 -D- $H "$u" | head -c 500; echo; sleep 5
+          done
+          echo "== relay"; curl -s -m 60 https://p2u-relay-c0mn.onrender.com/health
