@@ -16,8 +16,8 @@ const TIMELINE = Math.max(12, Number(process.env.SPORTYBET_TIMELINE || 168));
 const ZONE = process.env.APP_TIMEZONE || 'Africa/Accra';
 const TIMEOUT = Number(process.env.SPORTYBET_TIMEOUT_MS || 20000);
 const RETRIES = Number(process.env.SPORTYBET_RETRIES || 3);
-const PAGE_PAUSE = Number(process.env.SPORTYBET_PAGE_PAUSE_MS || 2500)
-const LIMIT_RETRIES = Number(process.env.SPORTYBET_LIMIT_RETRIES || 4);;
+const PAGE_PAUSE = Number(process.env.SPORTYBET_PAGE_PAUSE_MS || 8000)
+const LIMIT_RETRIES = Number(process.env.SPORTYBET_LIMIT_RETRIES || 3);;
 
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 
@@ -90,7 +90,7 @@ async function call(path, params = {}) {
   let body = await fetchJson(url);
   // SportyBet answers HTTP 200 + bizCode 19411 when an IP pages too fast; back off and retry.
   for (let n = 0; n < LIMIT_RETRIES && (body?.bizCode === 19411 || /rate limit/i.test(String(body?.innerMsg || ''))); n += 1) {
-    const delay = 15000 * (2 ** n) + Math.floor(Math.random() * 3000);
+    const delay = 30000 * (2 ** n) + Math.floor(Math.random() * 3000);
     console.warn(`SportyBet rate limit on ${path}; retry ${n + 1}/${LIMIT_RETRIES} in ${delay}ms`);
     await sleep(delay);
     body = await fetchJson(url);
