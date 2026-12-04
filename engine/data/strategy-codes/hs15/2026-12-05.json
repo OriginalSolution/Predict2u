@@ -1,0 +1,499 @@
+{
+ "strategy": "hs15",
+ "name": "High-Scoring O1.5/O2.5",
+ "date": "2026-12-05",
+ "seen": 126,
+ "qualifying": 6,
+ "removed": {
+  "Over 1.5 under 1.20, no Over 2.5 under 1.55": 14,
+  "already on 2 codes": 27,
+  "Over 1.5 above 1.30": 25,
+  "no Over 1.5 price": 2,
+  "team averages under 1.5": 52
+ },
+ "rules": {
+  "min_scored": 1.5,
+  "min_conceded": 1.5,
+  "combine": "mean",
+  "min_season_games": 3,
+  "min_last_games": 5,
+  "last_n": 10,
+  "o15_min": 1.2,
+  "o15_max": 1.3,
+  "o25_max": 1.55,
+  "max_legs": 25,
+  "min_legs_per_code": 2
+ },
+ "booked": [
+  {
+   "id": "hs15-o15",
+   "label": "High-Scoring O1.5/O2.5 · Over 1.5",
+   "code": "CZQ6Q4",
+   "total": 1.56,
+   "reason": null,
+   "link": "https://www.sportybet.com/gh/?shareCode=CZQ6Q4",
+   "legs": [
+    {
+     "eventId": "sr:match:76511428",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.23,
+     "match": "Rochdale AFC v Newport County",
+     "home": "Rochdale AFC",
+     "away": "Newport County",
+     "league": "England - FA Cup",
+     "country": "England",
+     "date": "2026-12-05",
+     "ko": "15:00",
+     "kickoff": "2026-12-05T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.5,
+       "conceded": 2.5,
+       "seasonGames": null,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.9,
+       "conceded": 1.5,
+       "seasonGames": null,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72942590",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.27,
+     "match": "Sisaket United FC v Lamphun Warriors FC",
+     "home": "Sisaket United FC",
+     "away": "Lamphun Warriors FC",
+     "league": "Thailand - Thai League 1",
+     "country": "Thailand",
+     "date": "2026-12-05",
+     "ko": "11:30",
+     "kickoff": "2026-12-05T11:30:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.62,
+       "conceded": 1.84,
+       "seasonGames": 9,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.5,
+       "conceded": 1.5,
+       "seasonGames": 10,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    }
+   ]
+  },
+  {
+   "id": "hs15-master",
+   "label": "High-Scoring O1.5/O2.5 · Master",
+   "code": "C12NUT",
+   "total": 5.49,
+   "reason": null,
+   "link": "https://www.sportybet.com/gh/?shareCode=C12NUT",
+   "legs": [
+    {
+     "eventId": "sr:match:72796148",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.22,
+     "match": "SK Sigma Olomouc v SK Artis Brno",
+     "home": "SK Sigma Olomouc",
+     "away": "SK Artis Brno",
+     "league": "Czechia - 1. Liga",
+     "country": "Czechia",
+     "date": "2026-12-05",
+     "ko": "14:00",
+     "kickoff": "2026-12-05T14:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.55,
+       "conceded": 1.93,
+       "seasonGames": 16,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.69,
+       "conceded": 1.59,
+       "seasonGames": 16,
+       "lastGames": 10
+      }
+     },
+     "free": 1
+    },
+    {
+     "eventId": "sr:match:76511428",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.23,
+     "match": "Rochdale AFC v Newport County",
+     "home": "Rochdale AFC",
+     "away": "Newport County",
+     "league": "England - FA Cup",
+     "country": "England",
+     "date": "2026-12-05",
+     "ko": "15:00",
+     "kickoff": "2026-12-05T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.5,
+       "conceded": 2.5,
+       "seasonGames": null,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.9,
+       "conceded": 1.5,
+       "seasonGames": null,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72942590",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.27,
+     "match": "Sisaket United FC v Lamphun Warriors FC",
+     "home": "Sisaket United FC",
+     "away": "Lamphun Warriors FC",
+     "league": "Thailand - Thai League 1",
+     "country": "Thailand",
+     "date": "2026-12-05",
+     "ko": "11:30",
+     "kickoff": "2026-12-05T11:30:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.62,
+       "conceded": 1.84,
+       "seasonGames": 9,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.5,
+       "conceded": 1.5,
+       "seasonGames": 10,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72478764",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.4,
+     "match": "Villarreal v Real Sociedad",
+     "home": "Villarreal",
+     "away": "Real Sociedad",
+     "league": "Spain - LaLiga",
+     "country": "Spain",
+     "date": "2026-12-05",
+     "ko": "17:30",
+     "kickoff": "2026-12-05T17:30:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.7,
+       "conceded": 1.53,
+       "seasonGames": 14,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.88,
+       "conceded": 1.98,
+       "seasonGames": 15,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72513354",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.42,
+     "match": "Eintracht Frankfurt v Werder Bremen",
+     "home": "Eintracht Frankfurt",
+     "away": "Werder Bremen",
+     "league": "Germany - Bundesliga",
+     "country": "Germany",
+     "date": "2026-12-05",
+     "ko": "17:30",
+     "kickoff": "2026-12-05T17:30:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.77,
+       "conceded": 1.85,
+       "seasonGames": 11,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.19,
+       "conceded": 1.62,
+       "seasonGames": 11,
+       "lastGames": 10
+      }
+     },
+     "free": 1
+    },
+    {
+     "eventId": "sr:match:72041296",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.45,
+     "match": "Sparta Rotterdam v NEC Nijmegen",
+     "home": "Sparta Rotterdam",
+     "away": "NEC Nijmegen",
+     "league": "Netherlands - Eredivisie",
+     "country": "Netherlands",
+     "date": "2026-12-05",
+     "ko": "17:45",
+     "kickoff": "2026-12-05T17:45:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.81,
+       "conceded": 2.89,
+       "seasonGames": 14,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.7,
+       "conceded": 1.78,
+       "seasonGames": 14,
+       "lastGames": 10
+      }
+     },
+     "free": 1
+    }
+   ]
+  }
+ ],
+ "bankersSlips": [
+  {
+   "codes": {
+    "sportybet": "CZQ6Q4"
+   },
+   "legs": [
+    {
+     "date": "2026-12-05",
+     "kickoff": "2026-12-05T11:30:00Z",
+     "league": "Thailand - Thai League 1",
+     "match": "Sisaket United FC v Lamphun Warriors FC",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.27,
+     "score": 0.748,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-05",
+     "kickoff": "2026-12-05T15:00:00Z",
+     "league": "England - FA Cup",
+     "match": "Rochdale AFC v Newport County",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.23,
+     "score": 0.772,
+     "result": "pending"
+    }
+   ],
+   "house": true,
+   "name": "High-Scoring O1.5/O2.5 · Over 1.5",
+   "strategy": "High-Scoring O1.5/O2.5",
+   "hsId": "hs15-o15",
+   "floorExempt": true,
+   "dates": [
+    "2026-12-05"
+   ],
+   "date": "2026-12-05",
+   "firstKickoff": "2026-12-05T11:30:00Z",
+   "totalOdds": 1.56,
+   "combined": 0.5775,
+   "rating": 0.627,
+   "grade": "A",
+   "picks": 2,
+   "links": {
+    "sportybet": "https://www.sportybet.com/gh/?shareCode=CZQ6Q4"
+   },
+   "label": "High-Scoring O1.5/O2.5 · Over 1.5",
+   "code": "CZQ6Q4",
+   "link": "https://www.sportybet.com/gh/?shareCode=CZQ6Q4"
+  },
+  {
+   "codes": {
+    "sportybet": "C12NUT"
+   },
+   "legs": [
+    {
+     "date": "2026-12-05",
+     "kickoff": "2026-12-05T11:30:00Z",
+     "league": "Thailand - Thai League 1",
+     "match": "Sisaket United FC v Lamphun Warriors FC",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.27,
+     "score": 0.748,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-05",
+     "kickoff": "2026-12-05T14:00:00Z",
+     "league": "Czechia - 1. Liga",
+     "match": "SK Sigma Olomouc v SK Artis Brno",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.22,
+     "score": 0.779,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-05",
+     "kickoff": "2026-12-05T15:00:00Z",
+     "league": "England - FA Cup",
+     "match": "Rochdale AFC v Newport County",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.23,
+     "score": 0.772,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-05",
+     "kickoff": "2026-12-05T17:30:00Z",
+     "league": "Spain - LaLiga",
+     "match": "Villarreal v Real Sociedad",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.4,
+     "score": 0.679,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-05",
+     "kickoff": "2026-12-05T17:30:00Z",
+     "league": "Germany - Bundesliga",
+     "match": "Eintracht Frankfurt v Werder Bremen",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.42,
+     "score": 0.669,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-05",
+     "kickoff": "2026-12-05T17:45:00Z",
+     "league": "Netherlands - Eredivisie",
+     "match": "Sparta Rotterdam v NEC Nijmegen",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.45,
+     "score": 0.655,
+     "result": "pending"
+    }
+   ],
+   "house": true,
+   "name": "High-Scoring O1.5/O2.5 · Master",
+   "strategy": "High-Scoring O1.5/O2.5",
+   "hsId": "hs15-master",
+   "floorExempt": true,
+   "dates": [
+    "2026-12-05"
+   ],
+   "date": "2026-12-05",
+   "firstKickoff": "2026-12-05T11:30:00Z",
+   "totalOdds": 5.49,
+   "combined": 0.1338,
+   "rating": 0.333,
+   "grade": "C",
+   "picks": 6,
+   "links": {
+    "sportybet": "https://www.sportybet.com/gh/?shareCode=C12NUT"
+   },
+   "label": "High-Scoring O1.5/O2.5 · Master",
+   "code": "C12NUT",
+   "link": "https://www.sportybet.com/gh/?shareCode=C12NUT"
+  }
+ ]
+}
