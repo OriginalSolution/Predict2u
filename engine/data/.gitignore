@@ -20,3 +20,12 @@ code-ledger.json
 # Morning markets reports must be tracked.
 !sb-morning/
 !sb-morning/*.json
+
+# Nightly strategy records and the shared 2-codes-per-match usage must be tracked.
+# `????-??-??.json` above matches them at any depth, which silently kept every one out of git
+# (the jobs' `git add` of the directory skipped ignored files). HANDOFF 5.13.
+!strategy-codes/
+!strategy-codes/*/
+!strategy-codes/*/????-??-??.json
+!strategy-usage/
+!strategy-usage/????-??-??.json

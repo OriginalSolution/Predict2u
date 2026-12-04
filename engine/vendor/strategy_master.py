@@ -5,6 +5,11 @@ NG is never kept: if another qualifying selection exists for the match it is
 used instead. An NG leg is never rewritten into GG. DC 12 is dropped.
 Combined price under 25 publishes nothing and nothing is padded.
 The card is Code of the Day, on Hot Picks and on High Odds, marked HIGH RISK.
+
+Sources, in master priority order (HANDOFF 5.13; the same order as master_pipeline.STRENGTH):
+NerdyTips, NYSM, GG, then 80% Form, Match Over 2.5, AH -1 Favourite and High-Scoring. On a clash
+the earlier source's selection wins. The 2-codes-per-match cap, the 25-odds floor and the
+Over 1.5 / Under 3.5 1.39 rule (leg_guard, run last by pack_slip / book_confirmed) all still apply.
 """
 from __future__ import annotations
 
@@ -19,7 +24,7 @@ HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE), str(HERE.parent)]
 import strategy_lib as lib
 
-SOURCES = ("gg", "nysm", "nt")
+SOURCES = ("nt", "nysm", "gg", "form80", "mo25", "ah1", "hs15")
 
 
 def load_completed(repo: Path, day: str) -> list[tuple[str, dict]]:
@@ -45,12 +50,18 @@ def completed_legs(repo: Path, day: str) -> list[dict]:
                 if slip.get("code"):
                     rows.extend(slip.get("legs") or [])
             continue
-        if kind == "gg":
-            parts = payload.get("booked") or []
-            if isinstance(parts, list) and any(part.get("code") for part in parts):
-                rows.extend(payload.get("legs") or [])
-            continue
         booked = payload.get("booked") or {}
+        if isinstance(booked, list):
+            codes = [part for part in booked if isinstance(part, dict) and part.get("code")]
+            if not codes:
+                continue
+            if any(part.get("legs") for part in codes):
+                # High-Scoring keeps each code's legs on its own row (its master code repeats the others)
+                for part in codes:
+                    rows.extend(part.get("legs") or [])
+            else:
+                rows.extend(payload.get("legs") or [])   # GG / sure80-family: booked legs are flattened
+            continue
         if isinstance(booked, dict) and booked.get("code"):
             rows.extend(payload.get("legs") or [])
     return rows
@@ -103,7 +114,9 @@ def qualifying_legs(repo: Path, day: str) -> list[dict]:
     """Booked legs plus the short lists each strategy saved for a thin day."""
     rows = []
     for _kind, payload in load_completed(repo, day):
-        rows.extend(payload.get("qualifying") or [])
+        qualifying = payload.get("qualifying")
+        if isinstance(qualifying, list):      # sure80-family / High-Scoring records store a count here
+            rows.extend(qualifying)
     rows.extend(completed_legs(repo, day))
     return rows
 

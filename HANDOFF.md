@@ -117,9 +117,11 @@ workflow at its slot (`SCHEDULE` list in that file, 15-minute grace), and then d
 - Its own cron `7,37 * * * *` only restarts the chain if it breaks. The watchdog also restarts it.
 - Each booking workflow still has its own GitHub cron as a late fallback.
 
-**Run-once gates** — `.github/scripts/p2u_gate.py --at HH:MM --job <job>`: a run is skipped when, inside the slot
-window (6h before to 18h after), an older run is still in flight or its real job already **succeeded**. A failed
-run never blocks a retry. Manual `workflow_dispatch` with `force: true` (or `dry_run: true`) bypasses the gate.
+**Run-once gates** — `.github/scripts/p2u_gate.py --at HH:MM --job <job>`: a run is skipped when, from 15 minutes
+before the slot onward, an older run is still in flight or its real job already **succeeded**. A cron `schedule` run
+that starts more than 15 minutes before the slot is skipped (the ticker owns the slot). A failed run never blocks a
+retry. Manual `workflow_dispatch` with `force: true` (or `dry_run: true`) bypasses the gate. `--window-hours N`
+(engine-health, several slots a day) keeps the old "N hours before to 18h after" window. Why: §5.13.
 
 **Push** — `.github/scripts/p2u_push.sh main`: 5 attempts of fetch, `rebase --autostash` and push, with backoff.
 After a rebase, `home-picks.json` is re-merged section by section (`p2u_merge_live.py`) so one job's stale copy
@@ -398,6 +400,36 @@ On a busy day the 22:00 job's late strategies were booking nothing: the busy-day
 - **Switches:** `P2U_BUSY_CAP_RELIEF=0` disables the relief (everyone stays at cap 2). `P2U_BUSY_MATCH_CAP=<n>` overrides the relieved cap. `P2U_BUSY_FILTER=0` still only disables the league filter; it does not turn off cap relief.
 - **Tests:** `engine/tests/test_busy_day_cap.py` (busy cap 3 for the three, quiet cap 2, other strategies stay at 2, env disable, run order, select/booking first claim). Dry run: `python engine/vendor/sure80_reverse.py --dry-run [--date D]`.
 - **Records:** each strategy record now also stores `candidates` (qualifying eventId/odds/selection, including legs later dropped by the cap) and `rules.matchCap`, so a later busy day can be replayed without relying on the job log alone.
+
+
+### 5.13 Strategy records are committed; run-once gate; Code of the Day / master sources (4 Dec 2026)
+Found while checking the first run after PR #70 (3 Dec 22:00 GMT): **nothing booked at all**, and `engine/data/strategy-codes/`
+and `engine/data/strategy-usage/` had never existed on main. Three causes, all fixed:
+1. **Records were gitignored.** `engine/data/.gitignore` has `????-??-??.json` (no slash, so it matches at any depth), which ignored every
+   `strategy-codes/<kind>/<day>.json` and `strategy-usage/<day>.json`; `git add <dir>` skips ignored files without an error. Only `daily-master/`
+   and `sb-morning/` had exceptions. Fix: `!strategy-codes/*/????-??-??.json` and `!strategy-usage/????-??-??.json` in that file.
+   Effects of the old state: no records for the strategy master (06:00 Code of the Day reads them, so it had no sources and never published),
+   the settle grader, the master pipeline's record source, High-Scoring's already-booked guard, or the shared 2-codes usage across jobs.
+2. **`git add -- A B C || true` is all-or-nothing.** One missing path (a strategy that wrote no record) aborts the whole add with exit 128 and
+   stages nothing, and `|| true` hid it. New `.github/scripts/p2u_stage.sh PATH...` adds each existing path on its own (`-f` for
+   `strategy-codes` / `strategy-usage`) and never fails. All seven strategy workflows (sure80, gg, nysm, nt-tomorrow, hs-goals, strategy-master,
+   master-pipeline) use it. The push is still `p2u_push.sh` (5 attempts: fetch, rebase `-X theirs`, push, back-off); after a rebase
+   `p2u_merge_live.py` now also **union-merges** `engine/data/strategy-usage/<day>.json`, so two jobs racing cannot drop each other's codes.
+3. **The run-once gate skipped the real slot.** The old window counted any successful run from 6h before the slot. GitHub cron runs that fired
+   at 17:13 (2 Dec) and 21:19 / 21:50 (3 Dec) succeeded (the 21:19 one saw no fixtures, `seen: 0`) and the on-time 22:00 sure80 and 22:45 master
+   runs were skipped as "slot already done". Fix: the 15-minute look-back and the early-cron skip described under "Run-once gates" above.
+- **Guard:** `engine/check_rules.py` fails CI unless every strategy workflow stages its records with `p2u_stage.sh` (and `strategy-usage`), pushes with
+  `p2u_push.sh`, and `engine/data/.gitignore` un-ignores the records. `engine/tests/test_records_and_master.py` checks the ignore rules with
+  `git check-ignore`, the helper in a scratch repo, the workflows, the usage merge and the gate.
+- **Code of the Day (06:00, `strategy_master.py`)** sources, in master priority order: NerdyTips, NYSM, GG, **80% Form, Match Over 2.5, AH -1 Favourite,
+  High-Scoring (`hs15`)**. On a clash the earlier source wins (this changes the old gg, nysm, nt order to the documented priority). Unchanged:
+  one selection per match, 2-codes-per-match cap, no NG / DC 12, 25-odds floor (nothing padded), Over 1.5 / Under 3.5 1.39 rule last (`leg_guard`).
+  80% Sure, Team To Win and the Reverse pair are still not CotD sources.
+- **Master pipeline (22:45, `master_pipeline.py`):** `STRENGTH` already ranked sure80, nt, nysm, gg, rev-u45, rev-u45-draw, ttw, form80, mo25, ah1, hs15.
+  The pool now also reads sure80-family records (booked legs kept at the top level of the record) and High-Scoring records, which is where its codes live
+  (they are published to Hot / Bankers, not `high_odds.json`). Rules unchanged (1.42 split, 1.45 swap, league-fit, U4.5 overs, leg_guard last).
+- **Left:** GG (23:10), NYSM (23:30) and NerdyTips (23:50) still run after the 22:45 master, so they feed the 06:00 Code of the Day, not the master pipeline.
+  Moving the master later is a schedule change (ticker, gate, watchdog) and was not done.
 
 
 ## 6. Services and accounts

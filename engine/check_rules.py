@@ -64,6 +64,22 @@ def main() -> int:
     if cfg["bookmakers"] != ["sportybet", "footballcom", "msport", "betika", "betpawa"]:
         fail("config.json bookmakers drifted")
 
+    # Strategy records + shared usage must be committed by every booking workflow (HANDOFF 5.13).
+    stage = ROOT / ".github" / "scripts" / "p2u_stage.sh"
+    if not stage.exists():
+        fail("missing .github/scripts/p2u_stage.sh (stages strategy records one path at a time)")
+    for wf in ("sure80", "gg", "nysm", "nt-tomorrow", "hs-goals", "strategy-master", "master-pipeline"):
+        text = (ROOT / ".github" / "workflows" / f"engine-{wf}.yml").read_text()
+        if "p2u_stage.sh" not in text or "engine/data/strategy-codes/" not in text:
+            fail(f"engine-{wf}.yml must stage engine/data/strategy-codes with p2u_stage.sh")
+        if wf != "master-pipeline" and "engine/data/strategy-usage" not in text:
+            fail(f"engine-{wf}.yml must stage engine/data/strategy-usage")
+        if "p2u_push.sh" not in text:
+            fail(f"engine-{wf}.yml must push with p2u_push.sh (retries on a push race)")
+    ig = (ENGINE / "data" / ".gitignore").read_text()
+    if "!strategy-codes/*/????-??-??.json" not in ig or "!strategy-usage/????-??-??.json" not in ig:
+        fail("engine/data/.gitignore must un-ignore strategy-codes/*/<date>.json and strategy-usage/<date>.json")
+
     if "smagpf" not in inbox.lower():
         fail("inbox.py must ignore SMAGPF")
 
