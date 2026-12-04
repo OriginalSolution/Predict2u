@@ -697,6 +697,7 @@ def run(repo: Path, dry_run: bool = False, day: dt.date | None = None) -> dict:
         "listed": len(listed),
         "details": len(details),
         "fixtures": len(fixtures),
+        "seen": len(fixtures),
         "pooled": len(pooled),
         "skipped": dict(skipped),
         "agree": len(agree),
@@ -718,7 +719,7 @@ def run(repo: Path, dry_run: bool = False, day: dt.date | None = None) -> dict:
     if not dry_run:
         lib.write_record(repo, CODE_ID, target.isoformat(), payload)
     print(json.dumps({
-        "nt": target.isoformat(), "listed": len(listed), "pooled": len(pooled),
+        "nt": target.isoformat(), "seen": len(fixtures), "listed": len(listed), "pooled": len(pooled),
         "verdicts": dict(Counter(row.get("verdict") for row in verdicts)),
         "skips": dict(Counter(row.get("skipwhy") for row in verdicts if row.get("skipwhy"))),
         "agree": len(agree), "chosen": chosen_count, "booked": result.get("code") or result.get("reason"), "dry": dry_run,
@@ -734,7 +735,8 @@ def main(argv=None) -> int:
     args = parser.parse_args(argv)
     repo = Path(args.repo) if args.repo else lib.repo_root()
     day = dt.date.fromisoformat(args.date) if args.date else None
-    run(repo, dry_run=args.dry_run, day=day)
+    result = run(repo, dry_run=args.dry_run, day=day)
+    lib.require_fixtures(result.get("seen"), day or result.get("date"), "nt", dry_run=args.dry_run)
     return 0
 
 

@@ -81,6 +81,24 @@ def nightly_target(now: dt.datetime | None = None, explicit: str | None = None) 
     return now.date()
 
 
+EMPTY_FEED = 2
+
+
+def require_fixtures(seen, day, job: str, *, dry_run: bool = False) -> None:
+    """A booking run that saw no fixtures must not count as success.
+
+    The run-once gate treats a failed job as not-done, so the watchdog or the
+    next on-time slot can retry. Dry runs and health checks skip this. HANDOFF 5.14.
+    """
+    if dry_run:
+        return
+    if int(seen or 0) > 0:
+        return
+    day_s = day.isoformat() if hasattr(day, "isoformat") else str(day)
+    print(f"{job}: no fixtures for {day_s} (seen: 0); failing so the slot can retry", file=sys.stderr)
+    raise SystemExit(EMPTY_FEED)
+
+
 def product(odds) -> float:
     total = 1.0
     for odd in odds:

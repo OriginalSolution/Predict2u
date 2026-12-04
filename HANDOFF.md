@@ -432,6 +432,11 @@ and `engine/data/strategy-usage/` had never existed on main. Three causes, all f
   Moving the master later is a schedule change (ticker, gate, watchdog) and was not done.
 
 
+### 5.14 Empty feed is not a successful slot (4 Dec 2026)
+A strategy run that sees no fixtures (`seen: 0`) now exits 2, so the run-once gate does not treat the slot as done and the watchdog can retry. That was the 21:19 cron on 3 Dec: the feed was empty, the job "succeeded", and the on-time 22:00 run was skipped (the look-back window is fixed in §5.13; this stops the same thing if the on-time run itself gets an empty feed).
+Applies to sure80, GG, NYSM, NerdyTips, High-Scoring and the master pipeline. Dry runs and the health check do not fail. Code of the Day is unchanged (it reads booked records, not the fixture feed). `strategy_lib.require_fixtures` is the shared check. Tests: `engine/tests/test_empty_feed_gate.py`.
+
+
 ## 6. Services and accounts
 
 | Service | What | Account / login | Notes |
