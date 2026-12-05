@@ -1,0 +1,22 @@
+{
+ "strategy": "master",
+ "date": "2026-12-05",
+ "sourceLegs": 66,
+ "chosen": 1,
+ "reason": "product 5.6186 under 25",
+ "code": null,
+ "total": 0,
+ "legs": [],
+ "relaxed": false,
+ "conflicts": [
+  "One selection per match taken from the strategy codes that actually booked.",
+  "NG is dropped or replaced by a different qualifying selection. It is never rewritten as GG.",
+  "DC 12 is dropped.",
+  "Under 25 publishes nothing. The standing rule would combine short slips; this master does not pad.",
+  "SportyBet GH only.",
+  "Code of the Day is the documented gateExempt exception, so an obscure-league result leg that survived the strategy spec stays on the card.",
+  "1X/X2 above 1.35 can remain when a strategy code contained it. The card is strategySpec. Flagged against the 1.35 cap.",
+  "The 1.30 and 1.60 single-leg caps are not re-applied."
+ ],
+ "published": false
+}
