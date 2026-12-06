@@ -1,0 +1,627 @@
+{
+ "strategy": "nt",
+ "date": "2026-12-07",
+ "anonymous": "Fetched the public Tomorrow board and public match pages with no account. tz_offset_v2=0 is a timezone cookie so kickoffs stay on GMT, not a login. A match page with no /10 confidence is skipped. No password or session cookie is stored. If NerdyTips starts hiding confidence, xG or form behind a signed-in account, this job books nothing.",
+ "listed": 93,
+ "details": 93,
+ "fixtures": 102,
+ "seen": 102,
+ "pooled": 57,
+ "skipped": {
+  "NT trust below 5.0": 22,
+  "no SportyBet match": 5,
+  "youth/reserve": 9
+ },
+ "agree": 0,
+ "chosen": 0,
+ "relaxed": false,
+ "qualifying": [
+  {
+   "eventId": "sr:match:73836124",
+   "marketId": "29",
+   "specifier": null,
+   "outcomeId": "74",
+   "market": "GG (BTTS Yes)",
+   "selection": "Yes",
+   "odds": 1.66,
+   "match": "Al Hilal SFC v Al Ain FC",
+   "league": "AFC Champions League Elite",
+   "date": "2026-12-07",
+   "ko": "18:15",
+   "kickoff": "2026-12-07T18:15:00Z",
+   "result": "pending",
+   "matchStatus": "Not start",
+   "tableChecked": false,
+   "trust": 5.5,
+   "strategy": "nt",
+   "converted": true
+  }
+ ],
+ "booked": {
+  "code": null,
+  "reason": "product 1.6600 under 25",
+  "n": 0,
+  "total": 0
+ },
+ "legs": [],
+ "verdicts": [
+  {
+   "m": "Prachuap FC v BG Pathum United",
+   "trust": 6.9,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "middle",
+   "skipwhy": "rule: Under 3.5 not allowed in middle game",
+   "key": null
+  },
+  {
+   "m": "Merida AD v Zamora CF",
+   "trust": 8.0,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "middle",
+   "skipwhy": "rule: Under 3.5 not allowed in middle game",
+   "key": null
+  },
+  {
+   "m": "Al Qadsiah v Al-Shamal",
+   "trust": 8.0,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "middle",
+   "skipwhy": "rule: Over 1.5 not allowed in middle game",
+   "key": null
+  },
+  {
+   "m": "Viborg FF v SonderjyskE",
+   "trust": 5.5,
+   "verdict": "Agree",
+   "tip": "Over 1.5",
+   "od": 1.14,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "18|total=1.5|Over 1.5"
+  },
+  {
+   "m": "Al Hilal SFC v Al Ain FC",
+   "trust": 5.5,
+   "verdict": "Lean",
+   "tip": "GG (BTTS Yes)",
+   "od": 1.66,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "Alverca Futebol v Moreirense FC",
+   "trust": 6.8,
+   "verdict": "Agree",
+   "tip": "Under 3.5",
+   "od": 1.3,
+   "cls": "even",
+   "skipwhy": null,
+   "key": "18|total=3.5|Under 3.5"
+  },
+  {
+   "m": "Fiorentina v Cagliari",
+   "trust": 6.8,
+   "verdict": "Disagree",
+   "tip": "GG (BTTS Yes)",
+   "od": 1.75,
+   "cls": "middle",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "Sevilla v Malaga CF",
+   "trust": 7.0,
+   "verdict": "Lean",
+   "tip": "Over 1.5",
+   "od": 1.25,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "18|total=1.5|Over 1.5"
+  },
+  {
+   "m": "FK Vora v Af Elbasani",
+   "trust": 6.1,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "middle",
+   "skipwhy": "rule: Under 3.5 not allowed in middle game",
+   "key": null
+  },
+  {
+   "m": "Skenderbeu Korce v KF Teuta",
+   "trust": 6.2,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "middle",
+   "skipwhy": "both teams in league top 5",
+   "key": null
+  },
+  {
+   "m": "Araz Nakhchivan PFK v Qarabag",
+   "trust": 8.8,
+   "verdict": "Lean",
+   "tip": "Over 1.5",
+   "od": 1.16,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "18|total=1.5|Over 1.5"
+  },
+  {
+   "m": "Safa v Neftchi Baku PFC",
+   "trust": 10.0,
+   "verdict": "Agree",
+   "tip": "Over 1.5",
+   "od": 1.19,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "18|total=1.5|Over 1.5"
+  },
+  {
+   "m": "Independiente Petrolero v The Strongest",
+   "trust": 6.9,
+   "verdict": "Agree",
+   "tip": "GG (BTTS Yes)",
+   "od": 1.41,
+   "cls": "middle",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "CA Nacional Potosi v San Antonio Bulo Bulo",
+   "trust": 8.9,
+   "verdict": "Agree",
+   "tip": "Over 1.5",
+   "od": 1.06,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "18|total=1.5|Over 1.5"
+  },
+  {
+   "m": "Ludogorets v PFC Cherno More Varna",
+   "trust": 10.0,
+   "verdict": "Lean",
+   "tip": "Over 1.5",
+   "od": 1.27,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "18|total=1.5|Over 1.5"
+  },
+  {
+   "m": "HNK Rijeka v NK Lokomotiva Zagreb",
+   "trust": 8.8,
+   "verdict": "Lean",
+   "tip": "GG (BTTS Yes)",
+   "od": 1.84,
+   "cls": "middle",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "Omonia Aradippou v Aris Limassol",
+   "trust": 5.1,
+   "verdict": "Agree",
+   "tip": "Over 1.5",
+   "od": 1.22,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "18|total=1.5|Over 1.5"
+  },
+  {
+   "m": "Anorthosis Famagusta v AEK Larnaca",
+   "trust": 5.6,
+   "verdict": "Disagree",
+   "tip": "GG (BTTS Yes)",
+   "od": 1.81,
+   "cls": "middle",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "Als Omonia v AC Omonia Nicosia",
+   "trust": 8.8,
+   "verdict": "Agree",
+   "tip": "GG (BTTS Yes)",
+   "od": 1.96,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "Chelmsford City v Hemel Hempstead Town",
+   "trust": 5.6,
+   "verdict": "Lean",
+   "tip": "Over 1.5",
+   "od": 1.18,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "18|total=1.5|Over 1.5"
+  },
+  {
+   "m": "Panaitolikos Agrinio v Atromitos Athinon",
+   "trust": 8.0,
+   "verdict": "Disagree",
+   "tip": "GG (BTTS Yes)",
+   "od": 1.88,
+   "cls": "even",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "Nestos Chrysoupoli FC v Apollon Kalamarias",
+   "trust": 6.8,
+   "verdict": "Disagree",
+   "tip": "GG (BTTS Yes)",
+   "od": 2.0,
+   "cls": "middle",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "Pas Pyrgos v Kallithea FC",
+   "trust": 8.0,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "middle",
+   "skipwhy": "rule: Under 3.5 not allowed in middle game",
+   "key": null
+  },
+  {
+   "m": "Rans Nusantara v Barito Putera",
+   "trust": 5.0,
+   "verdict": "Disagree",
+   "tip": null,
+   "od": null,
+   "cls": null,
+   "skipwhy": null,
+   "key": null
+  },
+  {
+   "m": "Bnei Yehuda Tel Aviv FC v Maccabi Kabilio Jaffa",
+   "trust": 8.0,
+   "verdict": "Agree",
+   "tip": "Over 1.5",
+   "od": 1.11,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "18|total=1.5|Over 1.5"
+  },
+  {
+   "m": "FC Kafr Qasim v Maccabi Bney Reine",
+   "trust": 7.3,
+   "verdict": "Agree",
+   "tip": "GG (BTTS Yes)",
+   "od": 1.64,
+   "cls": "middle",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "Maccabi Herzliya v Hapoel Rishon Lezion FC",
+   "trust": 6.0,
+   "verdict": "Disagree",
+   "tip": "GG (BTTS Yes)",
+   "od": 1.56,
+   "cls": "middle",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "Maccabi Ironi Kiryat Gat v Hapoel Kfar Shalem FC",
+   "trust": 7.9,
+   "verdict": "Disagree",
+   "tip": "GG (BTTS Yes)",
+   "od": 1.49,
+   "cls": "middle",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "Maccabi Netanya FC v Maccabi Petah Tikva FC",
+   "trust": 5.5,
+   "verdict": "Agree",
+   "tip": "GG (BTTS Yes)",
+   "od": 1.5,
+   "cls": "middle",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "Bnei Sakhnin FC v Hapoel Tel Aviv FC",
+   "trust": 7.0,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "mismatch",
+   "skipwhy": "rule: Under 3.5 not allowed in mismatch game",
+   "key": null
+  },
+  {
+   "m": "Molynes v Humble Lions FC",
+   "trust": 7.9,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "middle",
+   "skipwhy": "both teams in league bottom 3",
+   "key": null
+  },
+  {
+   "m": "FC Drita v KF Dukagjini",
+   "trust": 8.5,
+   "verdict": "Disagree",
+   "tip": "GG (BTTS Yes)",
+   "od": 1.88,
+   "cls": "middle",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "FC Prishtina v SC Gjilani",
+   "trust": 6.1,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "middle",
+   "skipwhy": "both teams in league top 5",
+   "key": null
+  },
+  {
+   "m": "KF Shkendija Haracine v FK Vardar Skopje",
+   "trust": 6.5,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "mismatch",
+   "skipwhy": "rule: Under 3.5 not allowed in mismatch game",
+   "key": null
+  },
+  {
+   "m": "GFK Tikvesh 1930 v FK Sileks Kratovo",
+   "trust": 6.9,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "even",
+   "skipwhy": "both teams in league top 5",
+   "key": null
+  },
+  {
+   "m": "Wisla Plock v WKS Slask Wroclaw",
+   "trust": 5.3,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "even",
+   "skipwhy": "rule: Over 1.5 not allowed in even game",
+   "key": null
+  },
+  {
+   "m": "Polonia Bytom v Bruk-Bet Termalica Nieciecza",
+   "trust": 5.7,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "even",
+   "skipwhy": "rule: Over 1.5 not allowed in even game",
+   "key": null
+  },
+  {
+   "m": "UD Leiria v GD Chaves",
+   "trust": 8.0,
+   "verdict": "Disagree",
+   "tip": "GG (BTTS Yes)",
+   "od": 1.68,
+   "cls": "middle",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "ACS Sepsi OSK Sfantu Gheorghe v FC Corvinul Hunedoara 1921",
+   "trust": 5.4,
+   "verdict": "Disagree",
+   "tip": "GG (BTTS Yes)",
+   "od": 1.75,
+   "cls": "middle",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "Abha Club v Al-Kholood",
+   "trust": 7.1,
+   "verdict": "Disagree",
+   "tip": "GG (BTTS Yes)",
+   "od": 1.71,
+   "cls": "middle",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "Hajer FC v Al-Wehda FC",
+   "trust": 5.5,
+   "verdict": "Agree",
+   "tip": "Over 1.5",
+   "od": 1.18,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "18|total=1.5|Over 1.5"
+  },
+  {
+   "m": "Hibernian FC v Rangers",
+   "trust": 5.5,
+   "verdict": "Agree",
+   "tip": "Over 1.5",
+   "od": 1.2,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "18|total=1.5|Over 1.5"
+  },
+  {
+   "m": "FK Radnicki Nis v FK IMT Novi Beograd",
+   "trust": 6.2,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "middle",
+   "skipwhy": "rule: Under 3.5 not allowed in middle game",
+   "key": null
+  },
+  {
+   "m": "FK Napredak Krusevac v FK Javor Ivanjica",
+   "trust": 5.6,
+   "verdict": "Disagree",
+   "tip": null,
+   "od": null,
+   "cls": "middle",
+   "skipwhy": "no market on SportyBet",
+   "key": null
+  },
+  {
+   "m": "Burgos CF v Cadiz",
+   "trust": 7.0,
+   "verdict": "Agree",
+   "tip": "GG (BTTS Yes)",
+   "od": 1.9,
+   "cls": "middle",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "CD Mirandes v CD Extremadura",
+   "trust": 8.0,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "middle",
+   "skipwhy": "rule: Over 1.5 not allowed in middle game",
+   "key": null
+  },
+  {
+   "m": "Real Zaragoza v Aguilas FC",
+   "trust": 8.0,
+   "verdict": "Agree",
+   "tip": "Over 1.5",
+   "od": 1.27,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "18|total=1.5|Over 1.5"
+  },
+  {
+   "m": "OC Kerkennah v AS Soliman",
+   "trust": 5.0,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "middle",
+   "skipwhy": "rule: Under 3.5 not allowed in middle game",
+   "key": null
+  },
+  {
+   "m": "CS Msaken v AS Megrine",
+   "trust": 5.0,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "even",
+   "skipwhy": "both teams in league top 5",
+   "key": null
+  },
+  {
+   "m": "Igdir FK v Sivasspor",
+   "trust": 6.0,
+   "verdict": "Lean",
+   "tip": "Over 1.5",
+   "od": 1.2,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "18|total=1.5|Over 1.5"
+  },
+  {
+   "m": "Esenler Erokspor v Pendikspor",
+   "trust": 7.4,
+   "verdict": "Agree",
+   "tip": "Over 1.5",
+   "od": 1.2,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "18|total=1.5|Over 1.5"
+  },
+  {
+   "m": "Fatih Karagumruk Istanbul v Van Spor FK",
+   "trust": 5.0,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "middle",
+   "skipwhy": "rule: Over 1.5 not allowed in middle game",
+   "key": null
+  },
+  {
+   "m": "Veres Rivne v FC Livyi Bereh Kyiv",
+   "trust": 5.7,
+   "verdict": "Disagree",
+   "tip": "GG (BTTS Yes)",
+   "od": 1.91,
+   "cls": "middle",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "FC Zorya Luhansk v FK Kudrivka",
+   "trust": 7.2,
+   "verdict": "Agree",
+   "tip": "GG (BTTS Yes)",
+   "od": 1.76,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "SHB Da Nang v The Cong - Viettel FC",
+   "trust": 6.6,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "middle",
+   "skipwhy": "rule: Under 3.5 not allowed in middle game",
+   "key": null
+  },
+  {
+   "m": "Al Sadd SC v Al Quwa Al Jawiya",
+   "trust": 6.5,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "middle",
+   "skipwhy": "rule: Over 1.5 not allowed in middle game",
+   "key": null
+  },
+  {
+   "m": "Esteghlal FC Tehran v FK Neftchi Fargona",
+   "trust": 6.5,
+   "verdict": "Disagree",
+   "tip": "GG (BTTS Yes)",
+   "od": 1.89,
+   "cls": "middle",
+   "skipwhy": null,
+   "key": "29||Yes"
+  }
+ ],
+ "conflicts": [
+  "1X2 picks become GG or Over 1.5. That follows this strategy. It can ignore a straight win the site would book in a major league.",
+  "1X/X2 is allowed by the verdict table at whatever price SportyBet shows, including above 1.35. Flagged. The card is marked strategySpec so prune does not delete it for that cap.",
+  "Over 1.5 / Under 3.5 are not held to the 1.30 cap, and GG is capped by this strategy at 1.50 rather than the site 1.60 cap.",
+  "Obscure leagues are not forced to goals-only beyond the mismatch/middle/even market list. 1X/X2 in an obscure league is a non-goals leg. Flagged.",
+  "SportyBet GH only. Under 25 books nothing (this strategy already refused a short ticket; the site would combine it).",
+  "At most 30 Agree legs, matching the source booker, not the site 50-leg split onto every bookmaker."
+ ]
+}
