@@ -1,0 +1,88 @@
+{
+ "strategy": "pipeline",
+ "date": "2026-12-07",
+ "seen": 0,
+ "simulated": false,
+ "log": {
+  "codes": 16,
+  "legs_in": 111,
+  "clashes": 25,
+  "dupes": 1,
+  "banned": 4,
+  "started_or_gone": 81,
+  "league_fit_dropped": [],
+  "o15_u35_rule": [],
+  "u45_to_overs": 0,
+  "swapped_over_145": 0,
+  "dropped_over_145": 0,
+  "final": 0
+ },
+ "codes": [],
+ "skipped": [
+  {
+   "id": "mp-early",
+   "label": "Master Early",
+   "n": 0,
+   "reason": "no legs"
+  },
+  {
+   "id": "mp-late",
+   "label": "Master Late",
+   "n": 0,
+   "reason": "no legs"
+  },
+  {
+   "id": "mp-low",
+   "label": "Low Odds",
+   "n": 0,
+   "reason": "no legs"
+  },
+  {
+   "id": "mp-high",
+   "label": "High Odds",
+   "n": 0,
+   "reason": "no legs"
+  },
+  {
+   "id": "mp-master",
+   "label": "Master <=1.42",
+   "n": 0,
+   "reason": "no legs"
+  },
+  {
+   "id": "mp-above",
+   "label": "Above 1.42",
+   "n": 0,
+   "reason": "no legs"
+  }
+ ],
+ "booked": [],
+ "legs": [],
+ "rules": {
+  "leagueFitRatio": 1.08,
+  "strength": [
+   "sure80",
+   "nt",
+   "nysm-conservative",
+   "nysm-main",
+   "nysm-ts2",
+   "gg",
+   "rev-u45",
+   "rev-u45-draw",
+   "ttw",
+   "form80",
+   "mo25",
+   "ah1",
+   "hs15",
+   "master",
+   "sb-morning-master",
+   "ho-master",
+   "code-hub"
+  ],
+  "halfCap": 35,
+  "slipCap": 50,
+  "groupCap": 25,
+  "split": 1.42,
+  "swapMax": 1.45
+ }
+}
