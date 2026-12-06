@@ -1,5 +1,5 @@
 {
- "DATA_UPDATED": "2026-12-06T04:16:16Z",
+ "DATA_UPDATED": "2026-12-06T06:15:58Z",
  "stakeCurrency": "GHS",
  "flatStake": 10.0,
  "note": "Figures use only settled booking codes from our published slips. Pending codes are excluded. ROI assumes a flat GH₵10 stake on every settled code (no cash-out). The same slip booked on several sites is counted once in the headline, and once per site in the by-site table.",
@@ -13,7 +13,7 @@
   "returned": 21783.9,
   "profit": 12363.9,
   "roi": 131.3,
-  "pending": 840,
+  "pending": 841,
   "codesSettled": 2877,
   "codesWon": 652,
   "codesLost": 2225
@@ -753,8 +753,8 @@
   }
  ],
  "picks": {
-  "settled": 7113,
-  "won": 5280,
+  "settled": 7109,
+  "won": 5276,
   "lost": 1833,
   "winRate": 74.2
  },
@@ -2160,7 +2160,7 @@
    "kind": "slip",
    "odds": 1457.16,
    "status": "lost",
-   "hit": 3,
+   "hit": 0,
    "total": 38,
    "profit": -10.0,
    "legs": [
@@ -2343,7 +2343,7 @@
      "match": "Lusail SC v Al Rayyan SC",
      "selection": "Over 1.5",
      "odds": 1.14,
-     "result": "won",
+     "result": "pending",
      "score": "1:2"
     },
     {
@@ -2364,7 +2364,7 @@
      "match": "Sparta Prague v FK Mlada Boleslav",
      "selection": "Over 1.5",
      "odds": 1.03,
-     "result": "won",
+     "result": "pending",
      "score": "2:2"
     },
     {
@@ -2392,7 +2392,7 @@
      "match": "Santa Clara Azores v Porto",
      "selection": "Over 1.5",
      "odds": 2.15,
-     "result": "won",
+     "result": "pending",
      "score": "2:2"
     },
     {
@@ -2440,7 +2440,7 @@
    "kind": "high-odds",
    "odds": 1846289.3,
    "status": "lost",
-   "hit": 2,
+   "hit": 0,
    "total": 20,
    "profit": -10.0,
    "legs": [
@@ -2546,7 +2546,7 @@
      "match": "Portsmouth FC v West Bromwich",
      "selection": "West Bromwich",
      "odds": 1.02,
-     "result": "won",
+     "result": "pending",
      "score": "0:2"
     },
     {
@@ -2574,7 +2574,7 @@
      "match": "Stoke v Queens Park Rangers",
      "selection": "Stoke",
      "odds": 1.01,
-     "result": "won",
+     "result": "pending",
      "score": "1:0"
     },
     {
@@ -2714,7 +2714,7 @@
      "match": "K Beerschot VA v Genk",
      "selection": "K Beerschot VA",
      "odds": 33.0,
-     "result": "pending",
+     "result": "lost",
      "score": "0:4"
     },
     {
@@ -2952,7 +2952,7 @@
      "match": "Santa Clara Azores v Porto",
      "selection": "Porto",
      "odds": 1.46,
-     "result": "lost",
+     "result": "pending",
      "score": "2:2"
     },
     {
@@ -2965,7 +2965,7 @@
     {
      "match": "Juventus v Udinese",
      "selection": "Juventus",
-     "odds": 1.44,
+     "odds": 1.47,
      "result": "pending",
      "score": null
     },
@@ -3070,7 +3070,7 @@
     {
      "match": "Troyes v Lyon",
      "selection": "Lyon",
-     "odds": 1.48,
+     "odds": 1.49,
      "result": "pending",
      "score": null
     },
@@ -3098,14 +3098,14 @@
     {
      "match": "SV 07 Elversberg v Stuttgart",
      "selection": "Stuttgart",
-     "odds": 1.36,
+     "odds": 1.37,
      "result": "pending",
      "score": null
     },
     {
      "match": "Rennes v Brest",
      "selection": "Over 1.5",
-     "odds": 1.2,
+     "odds": 1.19,
      "result": "pending",
      "score": null
     },
@@ -3127,13 +3127,13 @@
      "match": "Union Berlin v Hamburg",
      "selection": "Under 2.5",
      "odds": 1.15,
-     "result": "pending",
+     "result": "lost",
      "score": "1:2"
     },
     {
      "match": "Ajax v FC Utrecht",
      "selection": "Ajax",
-     "odds": 1.29,
+     "odds": 1.28,
      "result": "pending",
      "score": null
     },
@@ -3161,7 +3161,7 @@
     {
      "match": "Marseille v Nice",
      "selection": "Over 1.5",
-     "odds": 1.16,
+     "odds": 1.19,
      "result": "pending",
      "score": null
     },
@@ -3203,7 +3203,7 @@
     {
      "match": "Everton v Fulham",
      "selection": "Over 1.5",
-     "odds": 1.29,
+     "odds": 1.3,
      "result": "pending",
      "score": null
     },
@@ -3401,7 +3401,7 @@
      "selection": "Porto",
      "odds": 1.26,
      "result": "lost",
-     "score": "2:2"
+     "score": null
     },
     {
      "match": "RB Leipzig v Mainz",
@@ -3575,8 +3575,8 @@
      "match": "Union Berlin v Hamburg",
      "selection": "Under 2.5",
      "odds": 1.12,
-     "result": "pending",
-     "score": null
+     "result": "lost",
+     "score": "1:2"
     },
     {
      "match": "Ajax v FC Utrecht",
@@ -3849,7 +3849,7 @@
      "selection": "Porto",
      "odds": 1.46,
      "result": "lost",
-     "score": "2:2"
+     "score": null
     },
     {
      "match": "RB Leipzig v Mainz",
@@ -4023,8 +4023,8 @@
      "match": "Union Berlin v Hamburg",
      "selection": "Under 2.5",
      "odds": 1.15,
-     "result": "pending",
-     "score": null
+     "result": "lost",
+     "score": "1:2"
     },
     {
      "match": "Ajax v FC Utrecht",
@@ -4176,7 +4176,7 @@
     {
      "match": "ESTAC Troyes v Lyon",
      "selection": "Lyon",
-     "odds": 1.48,
+     "odds": 1.49,
      "result": "pending",
      "score": null
     },
@@ -4204,14 +4204,14 @@
     {
      "match": "SV 07 Elversberg v Stuttgart",
      "selection": "Stuttgart",
-     "odds": 1.36,
+     "odds": 1.37,
      "result": "pending",
      "score": null
     },
     {
      "match": "Rennes v Stade Brest 29",
      "selection": "Over 1.5",
-     "odds": 1.2,
+     "odds": 1.19,
      "result": "pending",
      "score": null
     },
@@ -4233,13 +4233,13 @@
      "match": "Union Berlin v Hamburger SV",
      "selection": "Under 2.5",
      "odds": 1.14,
-     "result": "pending",
+     "result": "lost",
      "score": "1:2"
     },
     {
      "match": "Ajax Amsterdam v FC Utrecht",
      "selection": "Ajax Amsterdam",
-     "odds": 1.29,
+     "odds": 1.28,
      "result": "pending",
      "score": null
     },
@@ -4267,7 +4267,7 @@
     {
      "match": "Olympique Marseille v Nice",
      "selection": "Over 1.5",
-     "odds": 1.16,
+     "odds": 1.19,
      "result": "pending",
      "score": null
     },
@@ -4309,7 +4309,7 @@
     {
      "match": "Everton v Fulham",
      "selection": "Over 1.5",
-     "odds": 1.29,
+     "odds": 1.3,
      "result": "pending",
      "score": null
     },
@@ -4493,7 +4493,7 @@
      "selection": "Porto",
      "odds": 1.26,
      "result": "lost",
-     "score": "2:2"
+     "score": null
     },
     {
      "match": "RB Leipzig v Mainz",
@@ -4667,8 +4667,8 @@
      "match": "Union Berlin v Hamburg",
      "selection": "Under 2.5",
      "odds": 1.12,
-     "result": "pending",
-     "score": null
+     "result": "lost",
+     "score": "1:2"
     },
     {
      "match": "Ajax v FC Utrecht",
@@ -4822,7 +4822,7 @@
      "selection": "Porto",
      "odds": 1.45,
      "result": "lost",
-     "score": "2:2"
+     "score": null
     },
     {
      "match": "Willem II Tilburg v Feyenoord",
@@ -4871,7 +4871,7 @@
      "selection": "Porto",
      "odds": 1.56,
      "result": "lost",
-     "score": "2:2"
+     "score": null
     },
     {
      "match": "Willem II Tilburg v Feyenoord",
@@ -4920,7 +4920,7 @@
      "selection": "Porto",
      "odds": 1.45,
      "result": "lost",
-     "score": "2:2"
+     "score": null
     },
     {
      "match": "Willem II Tilburg v Feyenoord",
