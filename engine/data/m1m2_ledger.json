@@ -3396,6 +3396,70 @@
     }
    ],
    "mixed": "built"
+  },
+  "2026-12-07": {
+   "built": "2026-12-07 21:46 GMT",
+   "slips": {
+    "M1": {
+     "name": "M1 Team or Over 2.5",
+     "codes": {
+      "sportybet": "DBP6U4",
+      "footballcom": "DBP6U4",
+      "msport": "B3U44KX"
+     },
+     "total": 1.05,
+     "legs": 1,
+     "meetsFloor": false,
+     "result": "pending"
+    },
+    "M2": {
+     "name": "M2 Double Chance & Over 1.5",
+     "codes": {
+      "sportybet": "AKAVXX",
+      "footballcom": "AKAVXX",
+      "msport": "B3U44LK",
+      "betika": "pVXeU2"
+     },
+     "total": 1.09,
+     "legs": 1,
+     "meetsFloor": false,
+     "result": "pending"
+    },
+    "MIXED": {
+     "name": "M1/M2 team 2+",
+     "codes": {
+      "sportybet": "ENJU5Q",
+      "footballcom": "ENJU5Q",
+      "msport": "B3U44LS",
+      "betpawa": "ADURXSH"
+     },
+     "total": 1.14,
+     "legs": 1,
+     "meetsFloor": false,
+     "result": "pending"
+    }
+   },
+   "dropped": [
+    {
+     "match": "Villarreal v Sabah Masazir",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "Home Team or Over 2.5 not allowed in a middle game (fav @1.19, table 28 v 31/36)"
+    },
+    {
+     "match": "Villarreal v Sabah Masazir",
+     "rule": "M2",
+     "selection": "Home/Draw & Over 1.5",
+     "reason": "Home/Draw & Over 1.5 not allowed in a middle game (fav @1.19, table 28 v 31/36)"
+    },
+    {
+     "match": "Villarreal v Sabah Masazir",
+     "rule": "T2",
+     "selection": "Home over 1.5 goals",
+     "reason": "Home over 1.5 goals not allowed in a middle game (fav @1.19, table 28 v 31/36)"
+    }
+   ],
+   "mixed": "built"
   }
  }
 }
