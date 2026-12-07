@@ -1,28 +1,28 @@
 {
- "DATA_UPDATED": "2026-12-07T08:16:14Z",
+ "DATA_UPDATED": "2026-12-07T10:16:07Z",
  "stakeCurrency": "GHS",
  "flatStake": 10.0,
  "note": "Figures use only settled booking codes from our published slips. Pending codes are excluded. ROI assumes a flat GH₵10 stake on every settled code (no cash-out). The same slip booked on several sites is counted once in the headline, and once per site in the by-site table.",
  "overall": {
-  "n": 993,
+  "n": 994,
   "won": 163,
-  "lost": 830,
+  "lost": 831,
   "winRate": 16.4,
   "stake": 10.0,
-  "staked": 9930.0,
+  "staked": 9940.0,
   "returned": 21807.7,
-  "profit": 11877.7,
-  "roi": 119.6,
-  "pending": 817,
-  "codesSettled": 3031,
+  "profit": 11867.7,
+  "roi": 119.4,
+  "pending": 816,
+  "codesSettled": 3032,
   "codesWon": 662,
-  "codesLost": 2369
+  "codesLost": 2370
  },
  "streak": {
   "current": "lost",
-  "currentLen": 72,
+  "currentLen": 73,
   "bestWin": 4,
-  "bestLoss": 72
+  "bestLoss": 73
  },
  "byType": [
   {
@@ -38,15 +38,15 @@
    "key": "hot"
   },
   {
-   "n": 338,
+   "n": 339,
    "won": 10,
-   "lost": 328,
-   "winRate": 3.0,
+   "lost": 329,
+   "winRate": 2.9,
    "stake": 10.0,
-   "staked": 3380.0,
+   "staked": 3390.0,
    "returned": 855.8,
-   "profit": -2524.2,
-   "roi": -74.7,
+   "profit": -2534.2,
+   "roi": -74.8,
    "key": "high-odds"
   },
   {
@@ -124,15 +124,15 @@
  ],
  "bySite": [
   {
-   "n": 998,
+   "n": 999,
    "won": 144,
-   "lost": 854,
+   "lost": 855,
    "winRate": 14.4,
    "stake": 10.0,
-   "staked": 9980.0,
+   "staked": 9990.0,
    "returned": 16515.6,
-   "profit": 6535.6,
-   "roi": 65.5,
+   "profit": 6525.6,
+   "roi": 65.3,
    "key": "sportybet"
   },
   {
@@ -198,15 +198,15 @@
    "key": "Over 1.5"
   },
   {
-   "n": 679,
+   "n": 680,
    "won": 304,
-   "lost": 375,
-   "winRate": 44.8,
+   "lost": 376,
+   "winRate": 44.7,
    "stake": 10.0,
-   "staked": 6790.0,
+   "staked": 6800.0,
    "returned": 62519.6,
-   "profit": 55729.6,
-   "roi": 820.8,
+   "profit": 55719.6,
+   "roi": 819.4,
    "key": "Over 0.5"
   },
   {
@@ -380,14 +380,14 @@
    "key": "2026-12-07"
   },
   {
-   "n": 15,
+   "n": 16,
    "won": 0,
-   "lost": 15,
+   "lost": 16,
    "winRate": 0.0,
    "stake": 10.0,
-   "staked": 150.0,
+   "staked": 160.0,
    "returned": 0,
-   "profit": -150.0,
+   "profit": -160.0,
    "roi": -100.0,
    "key": "2026-12-06"
   },
@@ -789,9 +789,9 @@
   }
  ],
  "picks": {
-  "settled": 7217,
-  "won": 5363,
-  "lost": 1854,
+  "settled": 7230,
+  "won": 5373,
+  "lost": 1857,
   "winRate": 74.3
  },
  "recent": [
@@ -992,7 +992,7 @@
    "kind": "slip",
    "odds": 1828.86,
    "status": "lost",
-   "hit": 0,
+   "hit": 3,
    "total": 38,
    "profit": -10.0,
    "legs": [
@@ -1000,7 +1000,7 @@
      "match": "SC Heerenveen v SC Cambuur",
      "selection": "Yes",
      "odds": 2.3,
-     "result": "pending",
+     "result": "won",
      "score": "2:1"
     },
     {
@@ -1063,7 +1063,7 @@
      "match": "Besiktas Istanbul v Samsunspor",
      "selection": "Over 1.5",
      "odds": 1.1,
-     "result": "pending",
+     "result": "won",
      "score": "6:2"
     },
     {
@@ -1175,7 +1175,7 @@
      "match": "Trabzonspor v Corum FK",
      "selection": "Over 1.5",
      "odds": 1.04,
-     "result": "pending",
+     "result": "won",
      "score": "3:0"
     },
     {
@@ -1272,7 +1272,7 @@
    "kind": "high-odds",
    "odds": 58142.21,
    "status": "lost",
-   "hit": 0,
+   "hit": 2,
    "total": 21,
    "profit": -10.0,
    "legs": [
@@ -1301,7 +1301,7 @@
      "match": "Trabzonspor v Corum FK",
      "selection": "Trabzonspor",
      "odds": 1.01,
-     "result": "pending",
+     "result": "won",
      "score": "3:0"
     },
     {
@@ -1322,7 +1322,7 @@
      "match": "Besiktas Istanbul v Samsunspor",
      "selection": "Besiktas Istanbul",
      "odds": 1.01,
-     "result": "pending",
+     "result": "won",
      "score": "6:2"
     },
     {
@@ -1574,7 +1574,7 @@
      "match": "AD Ceuta v Albacete Balompie",
      "selection": "Albacete Balompie",
      "odds": 23.0,
-     "result": "pending",
+     "result": "lost",
      "score": "0:0"
     },
     {
@@ -1797,7 +1797,7 @@
    "kind": "high-odds",
    "odds": 341.32,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 13,
    "profit": -10.0,
    "legs": [
@@ -1875,7 +1875,7 @@
      "match": "SC Heerenveen v SC Cambuur",
      "selection": "Over 2.5",
      "odds": 2.05,
-     "result": "pending",
+     "result": "won",
      "score": "2:1"
     },
     {
@@ -1902,7 +1902,7 @@
    "kind": "high-odds",
    "odds": 520.73,
    "status": "lost",
-   "hit": 0,
+   "hit": 2,
    "total": 29,
    "profit": -10.0,
    "legs": [
@@ -1931,7 +1931,7 @@
      "match": "SC Heerenveen v SC Cambuur",
      "selection": "Over 2.5",
      "odds": 2.05,
-     "result": "pending",
+     "result": "won",
      "score": "2:1"
     },
     {
@@ -2022,7 +2022,7 @@
      "match": "Besiktas Istanbul v Samsunspor",
      "selection": "Besiktas Istanbul",
      "odds": 1.01,
-     "result": "pending",
+     "result": "won",
      "score": "6:2"
     },
     {
@@ -2119,7 +2119,7 @@
    "kind": "high-odds",
    "odds": 485.72,
    "status": "lost",
-   "hit": 0,
+   "hit": 2,
    "total": 28,
    "profit": -10.0,
    "legs": [
@@ -2288,7 +2288,7 @@
      "match": "SC Heerenveen v SC Cambuur",
      "selection": "Over 2.5",
      "odds": 2.05,
-     "result": "pending",
+     "result": "won",
      "score": "2:1"
     },
     {
@@ -2316,7 +2316,7 @@
      "match": "Trabzonspor v Corum FK",
      "selection": "Trabzonspor",
      "odds": 1.01,
-     "result": "pending",
+     "result": "won",
      "score": "3:0"
     }
    ]
@@ -2329,7 +2329,7 @@
    "kind": "high-odds",
    "odds": 103.22,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 29,
    "profit": -10.0,
    "legs": [
@@ -2358,7 +2358,7 @@
      "match": "Besiktas Istanbul v Samsunspor",
      "selection": "Besiktas Istanbul",
      "odds": 1.01,
-     "result": "pending",
+     "result": "won",
      "score": "6:2"
     },
     {
@@ -2567,7 +2567,7 @@
     {
      "match": "Hibernian FC v Rangers",
      "selection": "Under 3.5",
-     "odds": 1.14,
+     "odds": 1.15,
      "result": "pending",
      "score": null
     },
@@ -2602,7 +2602,7 @@
     {
      "match": "Viborg FF v SonderjyskE",
      "selection": "Under 3.5",
-     "odds": 1.21,
+     "odds": 1.24,
      "result": "pending",
      "score": null
     }
@@ -2646,7 +2646,7 @@
      "selection": "Under 3.5",
      "odds": 1.26,
      "result": "pending",
-     "score": null
+     "score": "0:1"
     },
     {
      "match": "AFC Fylde v Luton",
@@ -2716,7 +2716,7 @@
      "selection": "Under 3.5",
      "odds": 1.01,
      "result": "pending",
-     "score": null
+     "score": "0:1"
     },
     {
      "match": "AFC Fylde v Luton",
@@ -2777,7 +2777,7 @@
     {
      "match": "Hibernian FC v Glasgow Rangers",
      "selection": "Under 3.5",
-     "odds": 1.14,
+     "odds": 1.15,
      "result": "pending",
      "score": null
     },
@@ -2812,7 +2812,7 @@
     {
      "match": "Viborg FF v Soenderjyske",
      "selection": "Under 3.5",
-     "odds": 1.21,
+     "odds": 1.23,
      "result": "pending",
      "score": null
     }
@@ -2856,7 +2856,7 @@
      "selection": "Under 3.5",
      "odds": 1.26,
      "result": "pending",
-     "score": null
+     "score": "0:1"
     },
     {
      "match": "AFC Fylde v Luton",
@@ -2932,7 +2932,7 @@
      "match": "FC Shirak Gyumri v FC Van Charentsavan",
      "selection": "Yes",
      "odds": 11.0,
-     "result": "lost",
+     "result": "pending",
      "score": "0:0"
     },
     {
@@ -2953,7 +2953,7 @@
      "match": "AD Ceuta v Albacete Balompie",
      "selection": "Albacete Balompie",
      "odds": 23.0,
-     "result": "pending",
+     "result": "lost",
      "score": "0:0"
     },
     {
@@ -2962,6 +2962,104 @@
      "odds": 1.12,
      "result": "pending",
      "score": "0:3"
+    }
+   ]
+  },
+  {
+   "code": "95UQ7J",
+   "book": "sportybet",
+   "date": "2026-12-06",
+   "name": "SportyBet Stats · Master · HIGH RISK",
+   "kind": "high-odds",
+   "odds": 144.67,
+   "status": "lost",
+   "hit": 1,
+   "total": 12,
+   "profit": -10.0,
+   "legs": [
+    {
+     "match": "Kayserispor v Bodrum FK",
+     "selection": "Over 0.5",
+     "odds": 1.56,
+     "result": "pending",
+     "score": "2:4"
+    },
+    {
+     "match": "Batman Petrolspor v Ankara Keciorengucu",
+     "selection": "Over 2.5",
+     "odds": 3.9,
+     "result": "pending",
+     "score": "2:0"
+    },
+    {
+     "match": "SC Heerenveen v SC Cambuur",
+     "selection": "Under 4.5",
+     "odds": 1.01,
+     "result": "won",
+     "score": "2:1"
+    },
+    {
+     "match": "Ratchaburi FC v Uthai Thani FC",
+     "selection": "Over 0.5",
+     "odds": 1.1,
+     "result": "pending",
+     "score": "2:2"
+    },
+    {
+     "match": "Genoa v Torino",
+     "selection": "Over 0.5",
+     "odds": 1.8,
+     "result": "pending",
+     "score": "2:2"
+    },
+    {
+     "match": "FC St. Pauli v Heidenheim",
+     "selection": "Under 2.5",
+     "odds": 1.01,
+     "result": "pending",
+     "score": "2:1"
+    },
+    {
+     "match": "Osasuna v Elche CF",
+     "selection": "Over 0.5",
+     "odds": 12.5,
+     "result": "pending",
+     "score": "2:0"
+    },
+    {
+     "match": "Besiktas Istanbul v Samsunspor",
+     "selection": "Under 3.5",
+     "odds": 1.62,
+     "result": "lost",
+     "score": "6:2"
+    },
+    {
+     "match": "Muglaspor v Antalyaspor",
+     "selection": "Over 0.5",
+     "odds": 5.75,
+     "result": "pending",
+     "score": "1:1"
+    },
+    {
+     "match": "Nordsjaelland v Lyngby BK",
+     "selection": "Under 4.5",
+     "odds": 1.01,
+     "result": "pending",
+     "score": "0:0"
+    },
+    {
+     "match": "Go Ahead Eagles v FC Twente Enschede",
+     "selection": "Over 0.5",
+     "odds": 1.75,
+     "result": "pending",
+     "score": "3:2"
+    },
+    {
+     "match": "Ajax v FC Utrecht",
+     "selection": "Over 0.5",
+     "odds": 9.0,
+     "result": "pending",
+     "score": "4:0"
     }
    ]
   },
@@ -4366,7 +4464,7 @@
    "kind": "slip",
    "odds": 1457.16,
    "status": "lost",
-   "hit": 1,
+   "hit": 0,
    "total": 38,
    "profit": -10.0,
    "legs": [
@@ -4500,7 +4598,7 @@
      "match": "Man Utd v Coventry City",
      "selection": "Over 1.5",
      "odds": 1.03,
-     "result": "won",
+     "result": "pending",
      "score": "3:1"
     },
     {
@@ -4646,7 +4744,7 @@
    "kind": "high-odds",
    "odds": 1846289.3,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 20,
    "profit": -10.0,
    "legs": [
@@ -4696,7 +4794,7 @@
      "match": "Rayo Vallecano v Levante",
      "selection": "Rayo Vallecano",
      "odds": 1.01,
-     "result": "pending",
+     "result": "won",
      "score": "2:1"
     },
     {
@@ -4717,7 +4815,7 @@
      "match": "Charlton Athletic v Birmingham City",
      "selection": "Birmingham City",
      "odds": 100.0,
-     "result": "pending",
+     "result": "lost",
      "score": "2:1"
     },
     {
@@ -4850,7 +4948,7 @@
      "match": "Freiburg v Hoffenheim",
      "selection": "Freiburg",
      "odds": 1.7,
-     "result": "lost",
+     "result": "pending",
      "score": "1:1"
     },
     {
@@ -5101,7 +5199,7 @@
     {
      "match": "Roma v Sporting",
      "selection": "Roma",
-     "odds": 1.23,
+     "odds": 1.24,
      "result": "pending",
      "score": null
     },
@@ -5846,90 +5944,6 @@
      "odds": 1.13,
      "result": "pending",
      "score": null
-    }
-   ]
-  },
-  {
-   "code": "8YNHZS",
-   "book": "sportybet",
-   "date": "2026-12-05",
-   "name": "Top 10 hot picks",
-   "kind": "hot",
-   "odds": 7.65,
-   "status": "lost",
-   "hit": 0,
-   "total": 10,
-   "profit": -10.0,
-   "legs": [
-    {
-     "match": "Man Utd v RB Leipzig",
-     "selection": "Over 0.5",
-     "odds": 1.2,
-     "result": "pending",
-     "score": null
-    },
-    {
-     "match": "Nottingham Forest v Brighton",
-     "selection": "Over 0.5",
-     "odds": 6.25,
-     "result": "pending",
-     "score": "0:0"
-    },
-    {
-     "match": "CFR Cluj v Rapid Bucuresti 1923",
-     "selection": "Over 0.5",
-     "odds": 1.29,
-     "result": "pending",
-     "score": "0:1"
-    },
-    {
-     "match": "USL Dunkerque v Red Star FC",
-     "selection": "Over 0.5",
-     "odds": 1.36,
-     "result": "pending",
-     "score": "3:2"
-    },
-    {
-     "match": "AC Horsens v Copenhagen",
-     "selection": "Over 0.5",
-     "odds": 1.22,
-     "result": "pending",
-     "score": "2:2"
-    },
-    {
-     "match": "Barcelona v Man City",
-     "selection": "Barcelona",
-     "odds": 1.38,
-     "result": "pending",
-     "score": null
-    },
-    {
-     "match": "Barcelona v Celta",
-     "selection": "Barcelona",
-     "odds": 1.01,
-     "result": "pending",
-     "score": "4:1"
-    },
-    {
-     "match": "Bayern Munich v Slavia Prague",
-     "selection": "Bayern Munich",
-     "odds": 1.17,
-     "result": "pending",
-     "score": null
-    },
-    {
-     "match": "AC Milan v Parma Calcio",
-     "selection": "AC Milan",
-     "odds": 1.02,
-     "result": "pending",
-     "score": "1:0"
-    },
-    {
-     "match": "Bayer Leverkusen v Borussia M´gladbach",
-     "selection": "Bayer Leverkusen",
-     "odds": 1.01,
-     "result": "pending",
-     "score": "3:1"
     }
    ]
   }
