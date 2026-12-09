@@ -1,5 +1,5 @@
 {
- "DATA_UPDATED": "2026-12-09T13:37:24Z",
+ "DATA_UPDATED": "2026-12-09T14:16:03Z",
  "stakeCurrency": "GHS",
  "flatStake": 10.0,
  "note": "Figures use only settled booking codes from our published slips. Pending codes are excluded. ROI assumes a flat GH₵10 stake on every settled code (no cash-out). The same slip booked on several sites is counted once in the headline, and once per site in the by-site table.",
@@ -825,9 +825,9 @@
   }
  ],
  "picks": {
-  "settled": 7609,
-  "won": 5657,
-  "lost": 1952,
+  "settled": 7614,
+  "won": 5661,
+  "lost": 1953,
   "winRate": 74.3
  },
  "recent": [
@@ -839,7 +839,7 @@
    "kind": "high-odds",
    "odds": 2392033.62,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 25,
    "profit": -10.0,
    "legs": [
@@ -869,7 +869,7 @@
      "selection": "Home",
      "odds": 1.41,
      "result": "pending",
-     "score": "0:0"
+     "score": "0:1"
     },
     {
      "match": "St. Mochtas v Montpelier FC",
@@ -938,8 +938,8 @@
      "match": "Nairea v AL Batin",
      "selection": "Home",
      "odds": 1.96,
-     "result": "pending",
-     "score": "1:1"
+     "result": "won",
+     "score": "2:1"
     },
     {
      "match": "Granada v Tenerife CD",
@@ -1113,7 +1113,7 @@
      "match": "Bhayangkara Presisi Indonesia FC v Garuda Yaksa",
      "selection": "Over 2.5",
      "odds": 1.63,
-     "result": "pending",
+     "result": "lost",
      "score": "2:0"
     },
     {
