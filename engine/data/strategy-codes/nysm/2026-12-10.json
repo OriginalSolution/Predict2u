@@ -1,0 +1,123 @@
+{
+ "strategy": "nysm-v2",
+ "date": "2026-12-10",
+ "events": 84,
+ "tableUnchecked": 32,
+ "treePicks": 7,
+ "relaxed": false,
+ "qualifying": [
+  {
+   "eventId": "sr:match:77357430",
+   "marketId": "1",
+   "specifier": null,
+   "outcomeId": "1",
+   "market": "1X2",
+   "selection": "Home",
+   "odds": 1.49,
+   "match": "FK Borac Cacak v Gfk Dubocica",
+   "league": "Serbia - Prva Liga",
+   "date": "2026-12-10",
+   "ko": "12:00",
+   "kickoff": "2026-12-10T12:00:00Z",
+   "result": "pending",
+   "matchStatus": "Not start",
+   "branch": "2A Elite home Win",
+   "tableChecked": true,
+   "strategy": "nysm-main"
+  },
+  {
+   "eventId": "sr:match:74289576",
+   "marketId": "11",
+   "specifier": null,
+   "outcomeId": "5",
+   "market": "Draw no bet",
+   "selection": "Away",
+   "odds": 1.26,
+   "match": "Etihad AL Gharafa v AL Rayyan Nextgen",
+   "league": "Qatar - 2. Division",
+   "date": "2026-12-10",
+   "ko": "13:00",
+   "kickoff": "2026-12-10T13:00:00Z",
+   "result": "pending",
+   "matchStatus": "Not start",
+   "branch": "2 Weaker attack very poor",
+   "tableChecked": true,
+   "strategy": "nysm-main"
+  },
+  {
+   "eventId": "sr:match:74289578",
+   "marketId": "1",
+   "specifier": null,
+   "outcomeId": "1",
+   "market": "1X2",
+   "selection": "Home",
+   "odds": 1.55,
+   "match": "Qatar v AL Shamal Future",
+   "league": "Qatar - 2. Division",
+   "date": "2026-12-10",
+   "ko": "15:30",
+   "kickoff": "2026-12-10T15:30:00Z",
+   "result": "pending",
+   "matchStatus": "Not start",
+   "branch": "2 Weaker attack very poor",
+   "tableChecked": true,
+   "strategy": "nysm-main"
+  },
+  {
+   "eventId": "sr:match:73463752",
+   "marketId": "18",
+   "specifier": "total=3.5",
+   "outcomeId": "13",
+   "market": "Over/Under",
+   "selection": "Under 3.5",
+   "odds": 1.11,
+   "match": "Abo Qair Semads v Smouha SC",
+   "league": "Egypt - Premier League",
+   "date": "2026-12-10",
+   "ko": "18:00",
+   "kickoff": "2026-12-10T18:00:00Z",
+   "result": "pending",
+   "matchStatus": "Not start",
+   "branch": "5 Fallback TierA U3.5",
+   "tableChecked": true,
+   "strategy": "nysm-conservative"
+  }
+ ],
+ "slips": {
+  "nysm-main": {
+   "id": "nysm-main",
+   "candidates": 3,
+   "reason": "product 2.9100 under 25",
+   "n": 0,
+   "total": 0,
+   "relaxed": false,
+   "legs": []
+  },
+  "nysm-conservative": {
+   "id": "nysm-conservative",
+   "candidates": 1,
+   "reason": "product 1.1100 under 25",
+   "n": 0,
+   "total": 0,
+   "relaxed": false,
+   "legs": []
+  },
+  "nysm-ts2": {
+   "id": "nysm-ts2",
+   "candidates": 0,
+   "reason": "no legs",
+   "n": 0,
+   "total": 0,
+   "relaxed": false,
+   "legs": []
+  }
+ },
+ "conflicts": [
+  "Tree Win/DNB is not limited to goals markets, so obscure leagues can carry a result pick. Published with strategySpec so prune keeps the card; flagged against the goals-only rule.",
+  "Win is allowed up to 1.60 and DNB can be shorter or longer. The 1.60 extreme-stats cap and the 1.30 Over 1.5 / Under 3.5 cap are not applied.",
+  "3–5 legs at the preferred <=1.39 prices cannot reach 25. The full qualifying set is booked, or nothing is. No padding.",
+  "Bottom-3 v bottom-3 is not skipped on Main/Conservative (the tree only skips top-5). TS2+ does skip bottom-5.",
+  "SportyBet GH only. Under 25 books nothing rather than combining.",
+  "GG and leaky branches stay off the accumulators, so they are not booked."
+ ]
+}
