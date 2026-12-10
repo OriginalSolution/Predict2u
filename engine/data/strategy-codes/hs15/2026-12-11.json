@@ -1,0 +1,586 @@
+{
+ "strategy": "hs15",
+ "name": "High-Scoring O1.5/O2.5",
+ "date": "2026-12-11",
+ "seen": 153,
+ "qualifying": 5,
+ "removed": {
+  "Over 1.5 above 1.30": 48,
+  "Over 1.5 under 1.20, no Over 2.5 under 1.55": 19,
+  "no Over 1.5 price": 16,
+  "team averages under 1.5": 61,
+  "no stats": 4
+ },
+ "rules": {
+  "min_scored": 1.5,
+  "min_conceded": 1.5,
+  "combine": "mean",
+  "min_season_games": 3,
+  "min_last_games": 5,
+  "last_n": 10,
+  "o15_min": 1.2,
+  "o15_max": 1.3,
+  "o25_max": 1.55,
+  "max_legs": 25,
+  "min_legs_per_code": 2
+ },
+ "booked": [
+  {
+   "id": "hs15-o15",
+   "label": "High-Scoring O1.5/O2.5 · Over 1.5",
+   "code": "9CXKYU",
+   "total": 1.54,
+   "reason": null,
+   "link": "https://www.sportybet.com/gh/?shareCode=9CXKYU",
+   "legs": [
+    {
+     "eventId": "sr:match:72037492",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.22,
+     "match": "Stade Lavallois MFC v USL Dunkerque",
+     "home": "Stade Lavallois MFC",
+     "away": "USL Dunkerque",
+     "league": "France - Ligue 2",
+     "country": "France",
+     "date": "2026-12-11",
+     "ko": "19:00",
+     "kickoff": "2026-12-11T19:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.54,
+       "conceded": 1.93,
+       "seasonGames": 14,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.57,
+       "conceded": 1.5,
+       "seasonGames": 14,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:77511436",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.26,
+     "match": "Preston Lions FC v South Melbourne FC",
+     "home": "Preston Lions FC",
+     "away": "South Melbourne FC",
+     "league": "Australia - Australian Championship",
+     "country": "Australia",
+     "date": "2026-12-11",
+     "ko": "08:30",
+     "kickoff": "2026-12-11T08:30:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.3,
+       "conceded": 1.5,
+       "seasonGames": null,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 3.9,
+       "conceded": 2.4,
+       "seasonGames": null,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    }
+   ]
+  },
+  {
+   "id": "hs15-o25",
+   "label": "High-Scoring O1.5/O2.5 · Over 2.5",
+   "code": "D39308",
+   "total": 1.96,
+   "reason": null,
+   "link": "https://www.sportybet.com/gh/?shareCode=D39308",
+   "legs": [
+    {
+     "eventId": "sr:match:72044890",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.36,
+     "match": "Almere City FC v VVV Venlo",
+     "home": "Almere City FC",
+     "away": "VVV Venlo",
+     "league": "Netherlands - Eerste Divisie",
+     "country": "Netherlands",
+     "date": "2026-12-11",
+     "ko": "19:00",
+     "kickoff": "2026-12-11T19:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.11,
+       "conceded": 1.52,
+       "seasonGames": 18,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.04,
+       "conceded": 1.73,
+       "seasonGames": 18,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72044904",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.44,
+     "match": "Roda JC Kerkrade v FC Den Bosch",
+     "home": "Roda JC Kerkrade",
+     "away": "FC Den Bosch",
+     "league": "Netherlands - Eerste Divisie",
+     "country": "Netherlands",
+     "date": "2026-12-11",
+     "ko": "19:00",
+     "kickoff": "2026-12-11T19:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.56,
+       "conceded": 1.66,
+       "seasonGames": 18,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.91,
+       "conceded": 2.14,
+       "seasonGames": 18,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    }
+   ]
+  },
+  {
+   "id": "hs15-master",
+   "label": "High-Scoring O1.5/O2.5 · Master",
+   "code": "AA32A4",
+   "total": 3.73,
+   "reason": null,
+   "link": "https://www.sportybet.com/gh/?shareCode=AA32A4",
+   "legs": [
+    {
+     "eventId": "sr:match:72037492",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.22,
+     "match": "Stade Lavallois MFC v USL Dunkerque",
+     "home": "Stade Lavallois MFC",
+     "away": "USL Dunkerque",
+     "league": "France - Ligue 2",
+     "country": "France",
+     "date": "2026-12-11",
+     "ko": "19:00",
+     "kickoff": "2026-12-11T19:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.54,
+       "conceded": 1.93,
+       "seasonGames": 14,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.57,
+       "conceded": 1.5,
+       "seasonGames": 14,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:77468472",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.24,
+     "match": "The Strongest v Guabira Montero",
+     "home": "The Strongest",
+     "away": "Guabira Montero",
+     "league": "Bolivia - Division Profesional",
+     "country": "Bolivia",
+     "date": "2026-12-11",
+     "ko": "22:30",
+     "kickoff": "2026-12-11T22:30:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.05,
+       "conceded": 1.52,
+       "seasonGames": 29,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.53,
+       "conceded": 1.6,
+       "seasonGames": 29,
+       "lastGames": 10
+      }
+     },
+     "free": 1
+    },
+    {
+     "eventId": "sr:match:77511436",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.26,
+     "match": "Preston Lions FC v South Melbourne FC",
+     "home": "Preston Lions FC",
+     "away": "South Melbourne FC",
+     "league": "Australia - Australian Championship",
+     "country": "Australia",
+     "date": "2026-12-11",
+     "ko": "08:30",
+     "kickoff": "2026-12-11T08:30:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.3,
+       "conceded": 1.5,
+       "seasonGames": null,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 3.9,
+       "conceded": 2.4,
+       "seasonGames": null,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72044890",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.36,
+     "match": "Almere City FC v VVV Venlo",
+     "home": "Almere City FC",
+     "away": "VVV Venlo",
+     "league": "Netherlands - Eerste Divisie",
+     "country": "Netherlands",
+     "date": "2026-12-11",
+     "ko": "19:00",
+     "kickoff": "2026-12-11T19:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.11,
+       "conceded": 1.52,
+       "seasonGames": 18,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.04,
+       "conceded": 1.73,
+       "seasonGames": 18,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72044904",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.44,
+     "match": "Roda JC Kerkrade v FC Den Bosch",
+     "home": "Roda JC Kerkrade",
+     "away": "FC Den Bosch",
+     "league": "Netherlands - Eerste Divisie",
+     "country": "Netherlands",
+     "date": "2026-12-11",
+     "ko": "19:00",
+     "kickoff": "2026-12-11T19:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.56,
+       "conceded": 1.66,
+       "seasonGames": 18,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.91,
+       "conceded": 2.14,
+       "seasonGames": 18,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    }
+   ]
+  }
+ ],
+ "bankersSlips": [
+  {
+   "codes": {
+    "sportybet": "9CXKYU"
+   },
+   "legs": [
+    {
+     "date": "2026-12-11",
+     "kickoff": "2026-12-11T08:30:00Z",
+     "league": "Australia - Australian Championship",
+     "match": "Preston Lions FC v South Melbourne FC",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.26,
+     "score": 0.754,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-11",
+     "kickoff": "2026-12-11T19:00:00Z",
+     "league": "France - Ligue 2",
+     "match": "Stade Lavallois MFC v USL Dunkerque",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.22,
+     "score": 0.779,
+     "result": "pending"
+    }
+   ],
+   "house": true,
+   "name": "High-Scoring O1.5/O2.5 · Over 1.5",
+   "strategy": "High-Scoring O1.5/O2.5",
+   "hsId": "hs15-o15",
+   "floorExempt": true,
+   "dates": [
+    "2026-12-11"
+   ],
+   "date": "2026-12-11",
+   "firstKickoff": "2026-12-11T08:30:00Z",
+   "totalOdds": 1.54,
+   "combined": 0.5874,
+   "rating": 0.634,
+   "grade": "A",
+   "picks": 2,
+   "links": {
+    "sportybet": "https://www.sportybet.com/gh/?shareCode=9CXKYU"
+   },
+   "label": "High-Scoring O1.5/O2.5 · Over 1.5",
+   "code": "9CXKYU",
+   "link": "https://www.sportybet.com/gh/?shareCode=9CXKYU"
+  },
+  {
+   "codes": {
+    "sportybet": "D39308"
+   },
+   "legs": [
+    {
+     "date": "2026-12-11",
+     "kickoff": "2026-12-11T19:00:00Z",
+     "league": "Netherlands - Eerste Divisie",
+     "match": "Almere City FC v VVV Venlo",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.36,
+     "score": 0.699,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-11",
+     "kickoff": "2026-12-11T19:00:00Z",
+     "league": "Netherlands - Eerste Divisie",
+     "match": "Roda JC Kerkrade v FC Den Bosch",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.44,
+     "score": 0.66,
+     "result": "pending"
+    }
+   ],
+   "house": true,
+   "name": "High-Scoring O1.5/O2.5 · Over 2.5",
+   "strategy": "High-Scoring O1.5/O2.5",
+   "hsId": "hs15-o25",
+   "floorExempt": true,
+   "dates": [
+    "2026-12-11"
+   ],
+   "date": "2026-12-11",
+   "firstKickoff": "2026-12-11T19:00:00Z",
+   "totalOdds": 1.96,
+   "combined": 0.4613,
+   "rating": 0.537,
+   "grade": "B",
+   "picks": 2,
+   "links": {
+    "sportybet": "https://www.sportybet.com/gh/?shareCode=D39308"
+   },
+   "label": "High-Scoring O1.5/O2.5 · Over 2.5",
+   "code": "D39308",
+   "link": "https://www.sportybet.com/gh/?shareCode=D39308"
+  },
+  {
+   "codes": {
+    "sportybet": "AA32A4"
+   },
+   "legs": [
+    {
+     "date": "2026-12-11",
+     "kickoff": "2026-12-11T08:30:00Z",
+     "league": "Australia - Australian Championship",
+     "match": "Preston Lions FC v South Melbourne FC",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.26,
+     "score": 0.754,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-11",
+     "kickoff": "2026-12-11T19:00:00Z",
+     "league": "France - Ligue 2",
+     "match": "Stade Lavallois MFC v USL Dunkerque",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.22,
+     "score": 0.779,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-11",
+     "kickoff": "2026-12-11T19:00:00Z",
+     "league": "Netherlands - Eerste Divisie",
+     "match": "Almere City FC v VVV Venlo",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.36,
+     "score": 0.699,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-11",
+     "kickoff": "2026-12-11T19:00:00Z",
+     "league": "Netherlands - Eerste Divisie",
+     "match": "Roda JC Kerkrade v FC Den Bosch",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.44,
+     "score": 0.66,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-11",
+     "kickoff": "2026-12-11T22:30:00Z",
+     "league": "Bolivia - Division Profesional",
+     "match": "The Strongest v Guabira Montero",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.24,
+     "score": 0.766,
+     "result": "pending"
+    }
+   ],
+   "house": true,
+   "name": "High-Scoring O1.5/O2.5 · Master",
+   "strategy": "High-Scoring O1.5/O2.5",
+   "hsId": "hs15-master",
+   "floorExempt": true,
+   "dates": [
+    "2026-12-11"
+   ],
+   "date": "2026-12-11",
+   "firstKickoff": "2026-12-11T08:30:00Z",
+   "totalOdds": 3.73,
+   "combined": 0.2076,
+   "rating": 0.385,
+   "grade": "B",
+   "picks": 5,
+   "links": {
+    "sportybet": "https://www.sportybet.com/gh/?shareCode=AA32A4"
+   },
+   "label": "High-Scoring O1.5/O2.5 · Master",
+   "code": "AA32A4",
+   "link": "https://www.sportybet.com/gh/?shareCode=AA32A4"
+  }
+ ]
+}
