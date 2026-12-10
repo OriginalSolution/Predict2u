@@ -1,0 +1,114 @@
+{
+ "key": "t5b3-screens",
+ "name": "Top5 v Bottom3 screens",
+ "date": "2026-12-10",
+ "riskLabel": "HIGH RISK",
+ "waived": false,
+ "meetsFloor": false,
+ "verification": "Bets For The Day. Normal Predict2u gates applied. HIGH RISK, no guarantees.",
+ "parts": [
+  {
+   "name": "Top5 v Bottom3 screens · set",
+   "legs": 2,
+   "events": [
+    "sr:match:72478778",
+    "sr:match:72478766"
+   ],
+   "totalOdds": 1.72,
+   "codes": {
+    "sportybet": [
+     {
+      "code": "FLXJY4",
+      "totalOdds": 1.72,
+      "legs": 2,
+      "link": "https://www.sportybet.com/gh/?shareCode=FLXJY4",
+      "matches": [
+       "sr:match:72478766",
+       "sr:match:72478778"
+      ],
+      "hit": 0,
+      "status": "pending"
+     }
+    ],
+    "footballcom": [
+     {
+      "code": "FLXJY4",
+      "totalOdds": 1.72,
+      "legs": 2,
+      "link": "https://www.football.com/gh/?shareCode=FLXJY4",
+      "matches": [
+       "sr:match:72478766",
+       "sr:match:72478778"
+      ],
+      "hit": 0,
+      "status": "pending"
+     }
+    ]
+   },
+   "missing": {
+    "msport": "not booked",
+    "betika": "not booked",
+    "betpawa": "not booked"
+   },
+   "label": "Top5 v Bottom3 screens · set · HIGH RISK",
+   "source": "t5b3-screens",
+   "meetsFloor": false,
+   "status": "pending"
+  }
+ ],
+ "legList": [
+  {
+   "eventId": "sr:match:72478778",
+   "marketId": "16",
+   "specifier": "hcp=1",
+   "outcomeId": "1715",
+   "date": "2026-12-12",
+   "ko": "17:30",
+   "kickoff": "2026-12-12T17:30:00Z",
+   "league": "Spain - LaLiga",
+   "match": "Malaga CF v Barcelona",
+   "market": "Asian Handicap 1",
+   "selection": "Away (-1.0)",
+   "odds": 1.15,
+   "liveOdds": 1.15,
+   "result": "pending",
+   "matchStatus": "Not start",
+   "score": null,
+   "played": null,
+   "table": "20 v 1/20",
+   "x12": "20.20/11.28/1.13",
+   "case": "stronger AH-1 @1.15 (top5 v bottom3)",
+   "leagueFavRate": null,
+   "rate": null
+  },
+  {
+   "eventId": "sr:match:72478766",
+   "marketId": "16",
+   "specifier": "hcp=-1",
+   "outcomeId": "1714",
+   "date": "2026-12-13",
+   "ko": "13:00",
+   "kickoff": "2026-12-13T13:00:00Z",
+   "league": "Spain - LaLiga",
+   "match": "Atletico Madrid v Valencia",
+   "market": "Asian Handicap -1",
+   "selection": "Home (-1.0)",
+   "odds": 1.5,
+   "liveOdds": 1.5,
+   "result": "pending",
+   "matchStatus": "Not start",
+   "score": null,
+   "played": null,
+   "table": "2 v 19/20",
+   "x12": "1.35/5.53/9.10",
+   "case": "stronger AH-1 @1.5 (top5 v bottom3)",
+   "leagueFavRate": null,
+   "rate": null
+  }
+ ],
+ "legs": 2,
+ "totalOdds": 1.72,
+ "hit": 0,
+ "total": 2,
+ "status": "pending"
+}
