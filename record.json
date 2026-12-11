@@ -1,28 +1,28 @@
 {
- "DATA_UPDATED": "2026-12-11T16:16:14Z",
+ "DATA_UPDATED": "2026-12-11T17:08:30Z",
  "stakeCurrency": "GHS",
  "flatStake": 10.0,
  "note": "Figures use only settled booking codes from our published slips. Pending codes are excluded. ROI assumes a flat GH₵10 stake on every settled code (no cash-out). The same slip booked on several sites is counted once in the headline, and once per site in the by-site table.",
  "overall": {
-  "n": 1132,
+  "n": 1133,
   "won": 171,
-  "lost": 961,
+  "lost": 962,
   "winRate": 15.1,
   "stake": 10.0,
-  "staked": 11320.0,
+  "staked": 11330.0,
   "returned": 22006.3,
-  "profit": 10686.3,
-  "roi": 94.4,
-  "pending": 1030,
-  "codesSettled": 3357,
+  "profit": 10676.3,
+  "roi": 94.2,
+  "pending": 1029,
+  "codesSettled": 3358,
   "codesWon": 678,
-  "codesLost": 2679
+  "codesLost": 2680
  },
  "streak": {
   "current": "lost",
-  "currentLen": 57,
+  "currentLen": 58,
   "bestWin": 4,
-  "bestLoss": 57
+  "bestLoss": 58
  },
  "byType": [
   {
@@ -38,14 +38,14 @@
    "key": "hot"
   },
   {
-   "n": 401,
+   "n": 402,
    "won": 13,
-   "lost": 388,
+   "lost": 389,
    "winRate": 3.2,
    "stake": 10.0,
-   "staked": 4010.0,
+   "staked": 4020.0,
    "returned": 972.4,
-   "profit": -3037.6,
+   "profit": -3047.6,
    "roi": -75.8,
    "key": "high-odds"
   },
@@ -124,15 +124,15 @@
  ],
  "bySite": [
   {
-   "n": 1124,
+   "n": 1125,
    "won": 148,
-   "lost": 976,
+   "lost": 977,
    "winRate": 13.2,
    "stake": 10.0,
-   "staked": 11240.0,
+   "staked": 11250.0,
    "returned": 16646.3,
-   "profit": 5406.3,
-   "roi": 48.1,
+   "profit": 5396.3,
+   "roi": 48.0,
    "key": "sportybet"
   },
   {
@@ -198,14 +198,14 @@
    "key": "Over 1.5"
   },
   {
-   "n": 753,
+   "n": 754,
    "won": 88,
-   "lost": 665,
+   "lost": 666,
    "winRate": 11.7,
    "stake": 10.0,
-   "staked": 7530.0,
+   "staked": 7540.0,
    "returned": 2794.5,
-   "profit": -4735.5,
+   "profit": -4745.5,
    "roi": -62.9,
    "key": "Match result / other"
   },
@@ -380,14 +380,14 @@
  ],
  "byDay": [
   {
-   "n": 7,
+   "n": 8,
    "won": 0,
-   "lost": 7,
+   "lost": 8,
    "winRate": 0.0,
    "stake": 10.0,
-   "staked": 70.0,
+   "staked": 80.0,
    "returned": 0,
-   "profit": -70.0,
+   "profit": -80.0,
    "roi": -100.0,
    "key": "2026-12-11"
   },
@@ -849,9 +849,9 @@
   }
  ],
  "picks": {
-  "settled": 7841,
-  "won": 5812,
-  "lost": 2029,
+  "settled": 7857,
+  "won": 5821,
+  "lost": 2036,
   "winRate": 74.1
  },
  "recent": [
@@ -863,7 +863,7 @@
    "kind": "high-odds",
    "odds": 19198.79,
    "status": "lost",
-   "hit": 6,
+   "hit": 8,
    "total": 35,
    "profit": -10.0,
    "legs": [
@@ -920,7 +920,7 @@
      "match": "Stade Renard v Canon Sportif Yaounde",
      "selection": "Over 0.5",
      "odds": 1.42,
-     "result": "pending",
+     "result": "lost",
      "score": "1:0"
     },
     {
@@ -934,7 +934,7 @@
      "match": "Al-Najma Manama v Al Ittifaq BHR",
      "selection": "Away",
      "odds": 1.39,
-     "result": "pending",
+     "result": "won",
      "score": "0:1"
     },
     {
@@ -990,8 +990,8 @@
      "match": "Aali v Al-Ahli SC Manama",
      "selection": "Over 1.5",
      "odds": 1.33,
-     "result": "pending",
-     "score": "1:0"
+     "result": "won",
+     "score": "1:2"
     },
     {
      "match": "Acad Viitorul Cluj v FCM Baia Mare",
@@ -1026,7 +1026,7 @@
      "selection": "Over 1.5",
      "odds": 1.27,
      "result": "pending",
-     "score": null
+     "score": "0:0"
     },
     {
      "match": "AL Ula v AL Jeel",
@@ -1122,7 +1122,7 @@
    "kind": "high-odds",
    "odds": 2188.93,
    "status": "lost",
-   "hit": 18,
+   "hit": 20,
    "total": 35,
    "profit": -10.0,
    "legs": [
@@ -1312,36 +1312,36 @@
      "match": "Stade Renard v Canon Sportif Yaounde",
      "selection": "Over 0.5",
      "odds": 1.42,
-     "result": "pending",
+     "result": "lost",
      "score": "1:0"
     },
     {
      "match": "Al-Kholood v Al Hilal SFC",
      "selection": "Away",
      "odds": 1.2,
-     "result": "pending",
-     "score": "1:0"
+     "result": "lost",
+     "score": "2:2"
     },
     {
      "match": "CS Dinamo Bucuresti v FC Cetate Suceava",
      "selection": "Away",
      "odds": 1.06,
-     "result": "pending",
-     "score": "0:0"
+     "result": "void",
+     "score": "2:2"
     },
     {
      "match": "Al-Najma Manama v Al Ittifaq BHR",
      "selection": "Away",
      "odds": 1.39,
-     "result": "pending",
+     "result": "won",
      "score": "0:1"
     },
     {
      "match": "Aali v Al-Ahli SC Manama",
      "selection": "Over 1.5",
      "odds": 1.33,
-     "result": "pending",
-     "score": "1:0"
+     "result": "won",
+     "score": "1:2"
     },
     {
      "match": "Al Wehdat v AL Salt",
@@ -1355,14 +1355,14 @@
      "selection": "Over 0.5",
      "odds": 1.2,
      "result": "pending",
-     "score": null
+     "score": "0:0"
     },
     {
      "match": "Antalyaspor v Manisa Futbol Kulubu",
      "selection": "Over 1.5",
      "odds": 1.27,
      "result": "pending",
-     "score": null
+     "score": "0:0"
     },
     {
      "match": "SKU Amstetten v Kapfenberger SV",
@@ -1381,7 +1381,7 @@
    "kind": "high-odds",
    "odds": 639.72,
    "status": "lost",
-   "hit": 9,
+   "hit": 11,
    "total": 33,
    "profit": -10.0,
    "legs": [
@@ -1403,8 +1403,8 @@
      "match": "CS Dinamo Bucuresti v FC Cetate Suceava",
      "selection": "Away",
      "odds": 1.06,
-     "result": "pending",
-     "score": "0:0"
+     "result": "void",
+     "score": "2:2"
     },
     {
      "match": "CS Drobeta Turnu Severin v ACS Oltul Curtisoara",
@@ -1480,8 +1480,8 @@
      "match": "Al-Kholood v Al Hilal SFC",
      "selection": "Away",
      "odds": 1.2,
-     "result": "pending",
-     "score": "1:0"
+     "result": "lost",
+     "score": "2:2"
     },
     {
      "match": "Adelaide United FC v Macarthur FC",
@@ -1558,7 +1558,7 @@
      "selection": "Over 1.5",
      "odds": 1.27,
      "result": "pending",
-     "score": null
+     "score": "0:0"
     },
     {
      "match": "Royal Excelsior Virton v RFC Liege",
@@ -1585,8 +1585,8 @@
      "match": "Aali v Al-Ahli SC Manama",
      "selection": "Over 1.5",
      "odds": 1.33,
-     "result": "pending",
-     "score": "1:0"
+     "result": "won",
+     "score": "1:2"
     },
     {
      "match": "FC Vlasim v Dukla Prague",
@@ -1606,14 +1606,14 @@
      "match": "Al-Najma Manama v Al Ittifaq BHR",
      "selection": "Away",
      "odds": 1.39,
-     "result": "pending",
+     "result": "won",
      "score": "0:1"
     },
     {
      "match": "Stade Renard v Canon Sportif Yaounde",
      "selection": "Over 0.5",
      "odds": 1.42,
-     "result": "pending",
+     "result": "lost",
      "score": "1:0"
     }
    ]
@@ -1712,7 +1712,7 @@
      "selection": "Over 0.5",
      "odds": 1.2,
      "result": "pending",
-     "score": null
+     "score": "0:0"
     },
     {
      "match": "Csm FC Vaslui v AFC Viitorul Onesti",
@@ -1857,6 +1857,265 @@
    ]
   },
   {
+   "code": "B4X31P",
+   "book": "sportybet",
+   "date": "2026-12-11",
+   "name": "Low Odds · HIGH RISK",
+   "kind": "high-odds",
+   "odds": 155.66,
+   "status": "lost",
+   "hit": 12,
+   "total": 35,
+   "profit": -10.0,
+   "legs": [
+    {
+     "match": "PSIS Semarang v Persiku Kudus",
+     "selection": "Home",
+     "odds": 1.01,
+     "result": "won",
+     "score": "4:2"
+    },
+    {
+     "match": "Cardiff Metropolitan University FC v Trefelin BGC",
+     "selection": "Home",
+     "odds": 1.03,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Bayern Munich W v 1. FC Nuremberg",
+     "selection": "Home",
+     "odds": 1.04,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Montrose FC v Hibernian LFC",
+     "selection": "Away",
+     "odds": 1.05,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "CS Dinamo Bucuresti v FC Cetate Suceava",
+     "selection": "Away",
+     "odds": 1.06,
+     "result": "void",
+     "score": "2:2"
+    },
+    {
+     "match": "Tottenham Hotspur FC v Charlton Athletic",
+     "selection": "Home",
+     "odds": 1.08,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "CS Drobeta Turnu Severin v ACS Oltul Curtisoara",
+     "selection": "Home",
+     "odds": 1.08,
+     "result": "won",
+     "score": "3:1"
+    },
+    {
+     "match": "Al Qadsiah v Al-Fateh SC",
+     "selection": "Home",
+     "odds": 1.08,
+     "result": "won",
+     "score": "2:1"
+    },
+    {
+     "match": "Heracles Almelo v FC Volendam",
+     "selection": "Home",
+     "odds": 1.1,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "De Graafschap v FC Dordrecht",
+     "selection": "Over 1.5",
+     "odds": 1.15,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "MS Football Hapoel Kiryat Yam v Maccabi Kabilio Jaffa",
+     "selection": "Over 1.5",
+     "odds": 1.16,
+     "result": "won",
+     "score": "4:3"
+    },
+    {
+     "match": "Genk v Oud-Heverlee Leuven",
+     "selection": "Over 1.5",
+     "odds": 1.16,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "SV Drochtersen/Assel v Hamburger SV II",
+     "selection": "Home",
+     "odds": 1.16,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Hapoel Kfar Saba FC v Hapoel Rishon Lezion FC",
+     "selection": "Over 1.5",
+     "odds": 1.17,
+     "result": "won",
+     "score": "3:0"
+    },
+    {
+     "match": "Newry City AFC v Moyola Park FC",
+     "selection": "Over 1.5",
+     "odds": 1.17,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "First Vienna FC 1894 v Rapid Wien II",
+     "selection": "Home",
+     "odds": 1.17,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Legia Warszawa v Pogon Szczecin",
+     "selection": "Over 0.5",
+     "odds": 1.18,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Stade Lausanne Ouchy v FC Aarau",
+     "selection": "Over 1.5",
+     "odds": 1.18,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "FC Universitatea Cluj v CFR Cluj",
+     "selection": "Home",
+     "odds": 1.18,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "MKS Arka Gdynia v Odra Opole",
+     "selection": "Over 0.5",
+     "odds": 1.19,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Terengganu FC v Kelantan Red Warrior FC",
+     "selection": "Home",
+     "odds": 1.19,
+     "result": "won",
+     "score": "4:2"
+    },
+    {
+     "match": "Bangladesh Police FC v Brothers Union",
+     "selection": "Home",
+     "odds": 1.19,
+     "result": "won",
+     "score": "2:0"
+    },
+    {
+     "match": "Guingamp v Dijon",
+     "selection": "Over 0.5",
+     "odds": 1.2,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Podbeskidzie Bielsko-Biała v Miedz Legnica",
+     "selection": "Over 0.5",
+     "odds": 1.2,
+     "result": "pending",
+     "score": "0:0"
+    },
+    {
+     "match": "FC Kafr Qasim v Hapoel Kfar Shalem FC",
+     "selection": "Over 1.5",
+     "odds": 1.2,
+     "result": "won",
+     "score": "1:1"
+    },
+    {
+     "match": "Csm FC Vaslui v AFC Viitorul Onesti",
+     "selection": "Home",
+     "odds": 1.2,
+     "result": "won",
+     "score": "2:0"
+    },
+    {
+     "match": "Al-Kholood v Al Hilal SFC",
+     "selection": "Away",
+     "odds": 1.2,
+     "result": "lost",
+     "score": "2:2"
+    },
+    {
+     "match": "Arbroath FC v Partick Thistle FC",
+     "selection": "Away",
+     "odds": 1.21,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Adelaide United FC v Macarthur FC",
+     "selection": "Over 0.5",
+     "odds": 1.21,
+     "result": "won",
+     "score": "0:1"
+    },
+    {
+     "match": "Everton FC Women v Arsenal WFC",
+     "selection": "Under 4.5",
+     "odds": 1.21,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "AL Jazira AL Hamra v Dibba Al-Hisn SC",
+     "selection": "Under 4.5",
+     "odds": 1.21,
+     "result": "won",
+     "score": "1:2"
+    },
+    {
+     "match": "AL Arabi (UAE) v Al-Hamriyah",
+     "selection": "Over 1.5",
+     "odds": 1.21,
+     "result": "won",
+     "score": "3:0"
+    },
+    {
+     "match": "Stade Lavallois MFC v USL Dunkerque",
+     "selection": "Over 1.5",
+     "odds": 1.22,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Nantes v FC Annecy",
+     "selection": "Home",
+     "odds": 1.22,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Jong AZ Alkmaar v NAC Breda",
+     "selection": "Away",
+     "odds": 1.22,
+     "result": "pending",
+     "score": null
+    }
+   ]
+  },
+  {
    "code": "9A3GL8",
    "book": "sportybet",
    "date": "2026-12-11",
@@ -1878,7 +2137,7 @@
     {
      "match": "Tottenham Hotspur FC v Charlton Athletic",
      "selection": "Tottenham Hotspur FC",
-     "odds": 1.07,
+     "odds": 1.05,
      "result": "pending",
      "score": null
     },
@@ -1920,7 +2179,7 @@
     {
      "match": "GD Interclube v FC Cabinda",
      "selection": "GD Interclube",
-     "odds": 1.52,
+     "odds": 1.7,
      "result": "pending",
      "score": "0:0"
     },
@@ -1934,23 +2193,23 @@
     {
      "match": "NA Hussein Dey v MC Saida",
      "selection": "NA Hussein Dey",
-     "odds": 12.5,
+     "odds": 55.0,
      "result": "pending",
-     "score": "1:2"
+     "score": "2:2"
     },
     {
      "match": "Aali v Al-Ahli SC Manama",
      "selection": "Al-Ahli SC Manama",
-     "odds": 2.0,
+     "odds": 11.0,
      "result": "pending",
-     "score": "0:0"
+     "score": "1:0"
     },
     {
      "match": "Binga FC v AS Bakaridjan",
      "selection": "Binga FC",
-     "odds": 2.0,
+     "odds": 1.9,
      "result": "pending",
-     "score": null
+     "score": "0:0"
     },
     {
      "match": "MKS Arka Gdynia v Odra Opole",
@@ -2011,7 +2270,7 @@
     {
      "match": "SV Drochtersen/Assel v Hamburger SV II",
      "selection": "Over 2.5",
-     "odds": 1.34,
+     "odds": 1.33,
      "result": "pending",
      "score": null
     },
@@ -2032,21 +2291,21 @@
     {
      "match": "SKU Amstetten v Kapfenberger SV",
      "selection": "Over 2.5",
-     "odds": 1.38,
+     "odds": 1.37,
      "result": "pending",
      "score": null
     },
     {
      "match": "Club Aurora v Blooming Santa Cruz",
      "selection": "Over 2.5",
-     "odds": 1.25,
+     "odds": 1.27,
      "result": "pending",
      "score": null
     },
     {
      "match": "Institute FC v Rathfriland Rangers",
      "selection": "Over 2.5",
-     "odds": 1.43,
+     "odds": 1.47,
      "result": "pending",
      "score": null
     },
@@ -2060,7 +2319,7 @@
     {
      "match": "ASK Voitsberg v Blau-Weiss Linz",
      "selection": "Over 2.5",
-     "odds": 1.54,
+     "odds": 1.5,
      "result": "pending",
      "score": null
     },
@@ -2074,7 +2333,7 @@
     {
      "match": "First Vienna FC 1894 v Rapid Wien II",
      "selection": "Over 2.5",
-     "odds": 1.55,
+     "odds": 1.54,
      "result": "pending",
      "score": null
     },
@@ -2172,14 +2431,14 @@
     {
      "match": "Hajer FC v Al-Orobah",
      "selection": "Al-Orobah",
-     "odds": 1.74,
+     "odds": 1.01,
      "result": "pending",
-     "score": "0:0"
+     "score": "0:1"
     },
     {
      "match": "Corum FK v Amed Sportif Faaliyetler",
      "selection": "Amed Sportif Faaliyetler",
-     "odds": 1.98,
+     "odds": 2.0,
      "result": "pending",
      "score": null
     },
@@ -2193,7 +2452,7 @@
     {
      "match": "Wisla Plock v Rakow Czestochowa",
      "selection": "Over 2.5",
-     "odds": 1.64,
+     "odds": 1.61,
      "result": "pending",
      "score": null
     },
@@ -2376,7 +2635,7 @@
      "match": "Hapoel Nof Hagalil FC v Hapoel Ironi Arraba",
      "selection": "Hapoel Nof Hagalil FC",
      "odds": 1.02,
-     "result": "pending",
+     "result": "won",
      "score": "4:0"
     },
     {
@@ -2495,7 +2754,7 @@
      "match": "FK Jezero Plav v FK Mornar Bar",
      "selection": "FK Mornar Bar",
      "odds": 5.5,
-     "result": "pending",
+     "result": "lost",
      "score": "1:1"
     },
     {
@@ -2515,7 +2774,7 @@
    "kind": "high-odds",
    "odds": 1738.28,
    "status": "lost",
-   "hit": 1,
+   "hit": 0,
    "total": 16,
    "profit": -10.0,
    "legs": [
@@ -2530,7 +2789,7 @@
      "match": "Suez Petrojet v Pyramids FC",
      "selection": "Pyramids FC",
      "odds": 1.01,
-     "result": "won",
+     "result": "pending",
      "score": "0:2"
     },
     {
@@ -2781,14 +3040,14 @@
    "kind": "hot",
    "odds": 32.1,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 16,
    "profit": -10.0,
    "legs": [
     {
      "match": "Elche CF v Sevilla",
      "selection": "Over 0.5",
-     "odds": 1.22,
+     "odds": 1.21,
      "result": "pending",
      "score": null
     },
@@ -2838,7 +3097,7 @@
      "match": "Hapoel Be`er Sheva FC v Juventus",
      "selection": "Juventus",
      "odds": 1.01,
-     "result": "pending",
+     "result": "won",
      "score": "1:5"
     },
     {
@@ -2851,7 +3110,7 @@
     {
      "match": "Liverpool v Leeds United",
      "selection": "Over 1.5",
-     "odds": 1.23,
+     "odds": 1.22,
      "result": "pending",
      "score": null
     },
@@ -2907,7 +3166,7 @@
    "kind": "hot",
    "odds": 24.76,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 16,
    "profit": -10.0,
    "legs": [
@@ -2964,8 +3223,8 @@
      "match": "Hapoel Be`er Sheva FC v Juventus",
      "selection": "Juventus",
      "odds": 1.29,
-     "result": "pending",
-     "score": null
+     "result": "won",
+     "score": "1:5"
     },
     {
      "match": "Atletico Madrid v Valencia",
@@ -3033,7 +3292,7 @@
    "kind": "hot",
    "odds": 24.78,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 16,
    "profit": -10.0,
    "legs": [
@@ -3090,8 +3349,8 @@
      "match": "Hapoel Be`er Sheva FC v Juventus",
      "selection": "Juventus",
      "odds": 1.01,
-     "result": "pending",
-     "score": null
+     "result": "won",
+     "score": "1:5"
     },
     {
      "match": "Atletico Madrid v Valencia",
@@ -3159,14 +3418,14 @@
    "kind": "hot",
    "odds": 32.59,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 16,
    "profit": -10.0,
    "legs": [
     {
      "match": "Elche CF v Sevilla",
      "selection": "Over 0.5",
-     "odds": 1.22,
+     "odds": 1.21,
      "result": "pending",
      "score": null
     },
@@ -3216,7 +3475,7 @@
      "match": "Hapoel Be`er Sheva FC v Juventus",
      "selection": "Juventus",
      "odds": 1.01,
-     "result": "pending",
+     "result": "won",
      "score": "1:5"
     },
     {
@@ -3229,7 +3488,7 @@
     {
      "match": "Liverpool v Leeds United",
      "selection": "Over 1.5",
-     "odds": 1.23,
+     "odds": 1.22,
      "result": "pending",
      "score": null
     },
@@ -3285,7 +3544,7 @@
    "kind": "hot",
    "odds": 27.82,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 16,
    "profit": -10.0,
    "legs": [
@@ -3342,8 +3601,8 @@
      "match": "Hapoel Be`er Sheva FC v Juventus",
      "selection": "Juventus",
      "odds": 1.29,
-     "result": "pending",
-     "score": null
+     "result": "won",
+     "score": "1:5"
     },
     {
      "match": "Atletico Madrid v Valencia",
@@ -3411,14 +3670,14 @@
    "kind": "hot",
    "odds": 760.58,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 30,
    "profit": -10.0,
    "legs": [
     {
      "match": "Elche CF v Sevilla",
      "selection": "Over 0.5",
-     "odds": 1.22,
+     "odds": 1.21,
      "result": "pending",
      "score": null
     },
@@ -3468,7 +3727,7 @@
      "match": "Hapoel Be`er Sheva FC v Juventus",
      "selection": "Juventus",
      "odds": 1.01,
-     "result": "pending",
+     "result": "won",
      "score": "1:5"
     },
     {
@@ -3481,7 +3740,7 @@
     {
      "match": "Liverpool v Leeds United",
      "selection": "Over 1.5",
-     "odds": 1.23,
+     "odds": 1.22,
      "result": "pending",
      "score": null
     },
@@ -3649,7 +3908,7 @@
     {
      "match": "Cologne v RB Leipzig",
      "selection": "RB Leipzig",
-     "odds": 1.37,
+     "odds": 1.36,
      "result": "pending",
      "score": null
     },
@@ -3691,7 +3950,7 @@
     {
      "match": "PSV Eindhoven v SC Telstar",
      "selection": "PSV Eindhoven",
-     "odds": 1.14,
+     "odds": 1.12,
      "result": "pending",
      "score": null
     },
@@ -3734,7 +3993,7 @@
      "match": "AGF Aarhus v FC Twente Enschede",
      "selection": "Over 1.5",
      "odds": 8.0,
-     "result": "pending",
+     "result": "lost",
      "score": "1:0"
     },
     {
@@ -3859,7 +4118,7 @@
    "kind": "hot",
    "odds": 379.17,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 30,
    "profit": -10.0,
    "legs": [
@@ -3916,8 +4175,8 @@
      "match": "Hapoel Be`er Sheva FC v Juventus",
      "selection": "Juventus",
      "odds": 1.29,
-     "result": "pending",
-     "score": null
+     "result": "won",
+     "score": "1:5"
     },
     {
      "match": "Atletico Madrid v Valencia",
@@ -4183,7 +4442,7 @@
      "selection": "Over 1.5",
      "odds": 1.17,
      "result": "lost",
-     "score": null
+     "score": "1:0"
     },
     {
      "match": "Freiburg v Panathinaikos",
@@ -4307,7 +4566,7 @@
    "kind": "hot",
    "odds": 358.86,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 30,
    "profit": -10.0,
    "legs": [
@@ -4364,8 +4623,8 @@
      "match": "Hapoel Be`er Sheva FC v Juventus",
      "selection": "Juventus",
      "odds": 1.01,
-     "result": "pending",
-     "score": null
+     "result": "won",
+     "score": "1:5"
     },
     {
      "match": "Atletico Madrid v Valencia",
@@ -4631,7 +4890,7 @@
      "selection": "Over 1.5",
      "odds": 4.15,
      "result": "lost",
-     "score": null
+     "score": "1:0"
     },
     {
      "match": "Freiburg v Panathinaikos",
@@ -4755,14 +5014,14 @@
    "kind": "hot",
    "odds": 772.26,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 30,
    "profit": -10.0,
    "legs": [
     {
      "match": "Elche CF v Sevilla",
      "selection": "Over 0.5",
-     "odds": 1.22,
+     "odds": 1.21,
      "result": "pending",
      "score": null
     },
@@ -4812,7 +5071,7 @@
      "match": "Hapoel Be`er Sheva FC v Juventus",
      "selection": "Juventus",
      "odds": 1.01,
-     "result": "pending",
+     "result": "won",
      "score": "1:5"
     },
     {
@@ -4825,7 +5084,7 @@
     {
      "match": "Liverpool v Leeds United",
      "selection": "Over 1.5",
-     "odds": 1.23,
+     "odds": 1.22,
      "result": "pending",
      "score": null
     },
@@ -4993,7 +5252,7 @@
     {
      "match": "Cologne v RB Leipzig",
      "selection": "RB Leipzig",
-     "odds": 1.37,
+     "odds": 1.36,
      "result": "pending",
      "score": null
     },
@@ -5035,7 +5294,7 @@
     {
      "match": "PSV Eindhoven v SC Telstar",
      "selection": "PSV Eindhoven",
-     "odds": 1.14,
+     "odds": 1.12,
      "result": "pending",
      "score": null
     },
@@ -5078,7 +5337,7 @@
      "match": "AGF Aarhus v FC Twente Enschede",
      "selection": "Over 1.5",
      "odds": 6.75,
-     "result": "pending",
+     "result": "lost",
      "score": "1:0"
     },
     {
@@ -5203,7 +5462,7 @@
    "kind": "hot",
    "odds": 453.81,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 30,
    "profit": -10.0,
    "legs": [
@@ -5260,8 +5519,8 @@
      "match": "Hapoel Be`er Sheva FC v Juventus",
      "selection": "Juventus",
      "odds": 1.29,
-     "result": "pending",
-     "score": null
+     "result": "won",
+     "score": "1:5"
     },
     {
      "match": "Atletico Madrid v Valencia",
@@ -5527,7 +5786,7 @@
      "selection": "Over 1.5",
      "odds": 1.17,
      "result": "lost",
-     "score": null
+     "score": "1:0"
     },
     {
      "match": "Freiburg v Panathinaikos",
@@ -5735,7 +5994,7 @@
     {
      "match": "PSV Eindhoven v SC Telstar",
      "selection": "PSV Eindhoven",
-     "odds": 1.14,
+     "odds": 1.12,
      "result": "pending",
      "score": null
     },
@@ -6134,7 +6393,7 @@
     {
      "match": "PSV Eindhoven v SC Telstar",
      "selection": "PSV Eindhoven",
-     "odds": 1.14,
+     "odds": 1.12,
      "result": "pending",
      "score": null
     },
@@ -6330,7 +6589,7 @@
     {
      "match": "Liverpool v Leeds United",
      "selection": "Over 1.5",
-     "odds": 1.23,
+     "odds": 1.22,
      "result": "pending",
      "score": null
     },
@@ -6485,7 +6744,7 @@
      "match": "AGF Aarhus v FC Twente Enschede",
      "selection": "Over 1.5",
      "odds": 8.0,
-     "result": "pending",
+     "result": "lost",
      "score": "1:0"
     },
     {
@@ -6710,7 +6969,7 @@
      "selection": "Over 1.5",
      "odds": 1.17,
      "result": "lost",
-     "score": null
+     "score": "1:0"
     },
     {
      "match": "Freiburg v Panathinaikos",
@@ -6934,7 +7193,7 @@
      "selection": "Over 1.5",
      "odds": 4.15,
      "result": "lost",
-     "score": null
+     "score": "1:0"
     },
     {
      "match": "Freiburg v Panathinaikos",
@@ -7002,7 +7261,7 @@
     {
      "match": "Liverpool v Leeds United",
      "selection": "Over 1.5",
-     "odds": 1.23,
+     "odds": 1.22,
      "result": "pending",
      "score": null
     },
@@ -7157,7 +7416,7 @@
      "match": "AGF Aarhus v FC Twente Enschede",
      "selection": "Over 1.5",
      "odds": 6.75,
-     "result": "pending",
+     "result": "lost",
      "score": "1:0"
     },
     {
@@ -7382,7 +7641,7 @@
      "selection": "Over 1.5",
      "odds": 1.17,
      "result": "lost",
-     "score": null
+     "score": "1:0"
     },
     {
      "match": "Freiburg v Panathinaikos",
@@ -7831,111 +8090,6 @@
      "odds": 3.1,
      "result": "lost",
      "score": "1:0"
-    }
-   ]
-  },
-  {
-   "code": "FBYBB4",
-   "book": "sportybet",
-   "date": "2026-12-09",
-   "name": "Match Over 2.5 · HIGH RISK",
-   "kind": "high-odds",
-   "odds": 158.43,
-   "status": "lost",
-   "hit": 6,
-   "total": 13,
-   "profit": -10.0,
-   "legs": [
-    {
-     "match": "HB KOEGE W v FC Copenhagen",
-     "selection": "Over 2.5",
-     "odds": 1.22,
-     "result": "lost",
-     "score": "2:0"
-    },
-    {
-     "match": "West Ham U21 v KRC Genk",
-     "selection": "Over 2.5",
-     "odds": 1.3,
-     "result": "won",
-     "score": "4:1"
-    },
-    {
-     "match": "Scunthorpe United v AFC Fylde",
-     "selection": "Over 2.5",
-     "odds": 1.34,
-     "result": "won",
-     "score": "4:5"
-    },
-    {
-     "match": "FC Felgueiras 1932 U23 v FC Penafiel",
-     "selection": "Over 2.5",
-     "odds": 1.4,
-     "result": "won",
-     "score": "4:0"
-    },
-    {
-     "match": "Borussia Dortmund v Inter",
-     "selection": "Over 2.5",
-     "odds": 1.44,
-     "result": "won",
-     "score": "2:1"
-    },
-    {
-     "match": "Estoril Praia v Estrela Amadora",
-     "selection": "Over 2.5",
-     "odds": 1.46,
-     "result": "won",
-     "score": "3:2"
-    },
-    {
-     "match": "Plymouth Argyle v Peterborough United",
-     "selection": "Over 2.5",
-     "odds": 1.54,
-     "result": "pending",
-     "score": "5:7"
-    },
-    {
-     "match": "Yeovil Town v Wealdstone FC",
-     "selection": "Over 2.5",
-     "odds": 1.55,
-     "result": "lost",
-     "score": "1:1"
-    },
-    {
-     "match": "FC Bengaluru United v Shillong Lajong FC",
-     "selection": "Over 2.5",
-     "odds": 1.57,
-     "result": "lost",
-     "score": "1:0"
-    },
-    {
-     "match": "Gateshead FC v FC Halifax Town",
-     "selection": "Over 2.5",
-     "odds": 1.59,
-     "result": "lost",
-     "score": "1:1"
-    },
-    {
-     "match": "Siarka Tarnobrzeg v ZKS Stal Rzeszow",
-     "selection": "Over 2.5",
-     "odds": 1.59,
-     "result": "won",
-     "score": "3:0"
-    },
-    {
-     "match": "Bhayangkara Presisi Indonesia FC v Garuda Yaksa",
-     "selection": "Over 2.5",
-     "odds": 1.63,
-     "result": "lost",
-     "score": "2:0"
-    },
-    {
-     "match": "Pistoiese FC v Tropical Coriano",
-     "selection": "Over 2.5",
-     "odds": 1.64,
-     "result": "lost",
-     "score": "0:0"
     }
    ]
   }
