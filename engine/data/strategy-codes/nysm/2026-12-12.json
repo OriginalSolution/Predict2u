@@ -1,0 +1,66 @@
+{
+ "strategy": "nysm-v2",
+ "date": "2026-12-12",
+ "events": 112,
+ "tableUnchecked": 2,
+ "treePicks": 6,
+ "relaxed": false,
+ "qualifying": [
+  {
+   "eventId": "sr:match:76161600",
+   "marketId": "18",
+   "specifier": "total=3.5",
+   "outcomeId": "13",
+   "market": "Over/Under",
+   "selection": "Under 3.5",
+   "odds": 1.17,
+   "match": "NK Siroki Brijeg v FK Velez Mostar",
+   "league": "Bosnia and Herzegovina - Premijer Liga",
+   "date": "2026-12-12",
+   "ko": "15:00",
+   "kickoff": "2026-12-12T15:00:00Z",
+   "result": "pending",
+   "matchStatus": "Not start",
+   "branch": "5 Fallback TierA U3.5",
+   "tableChecked": true,
+   "strategy": "nysm-conservative"
+  }
+ ],
+ "slips": {
+  "nysm-main": {
+   "id": "nysm-main",
+   "candidates": 0,
+   "reason": "no legs",
+   "n": 0,
+   "total": 0,
+   "relaxed": false,
+   "legs": []
+  },
+  "nysm-conservative": {
+   "id": "nysm-conservative",
+   "candidates": 1,
+   "reason": "product 1.1700 under 25",
+   "n": 0,
+   "total": 0,
+   "relaxed": false,
+   "legs": []
+  },
+  "nysm-ts2": {
+   "id": "nysm-ts2",
+   "candidates": 0,
+   "reason": "no legs",
+   "n": 0,
+   "total": 0,
+   "relaxed": false,
+   "legs": []
+  }
+ },
+ "conflicts": [
+  "Tree Win/DNB is not limited to goals markets, so obscure leagues can carry a result pick. Published with strategySpec so prune keeps the card; flagged against the goals-only rule.",
+  "Win is allowed up to 1.60 and DNB can be shorter or longer. The 1.60 extreme-stats cap and the 1.30 Over 1.5 / Under 3.5 cap are not applied.",
+  "3–5 legs at the preferred <=1.39 prices cannot reach 25. The full qualifying set is booked, or nothing is. No padding.",
+  "Bottom-3 v bottom-3 is not skipped on Main/Conservative (the tree only skips top-5). TS2+ does skip bottom-5.",
+  "SportyBet GH only. Under 25 books nothing rather than combining.",
+  "GG and leaky branches stay off the accumulators, so they are not booked."
+ ]
+}
