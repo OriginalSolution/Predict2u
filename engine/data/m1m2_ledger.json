@@ -3661,6 +3661,71 @@
     }
    ],
    "mixed": "built"
+  },
+  "2026-12-12": {
+   "built": "2026-12-12 21:46 GMT",
+   "slips": {
+    "M1": {
+     "name": "M1 Team or Over 2.5",
+     "codes": {
+      "sportybet": "80LM8J",
+      "footballcom": "80LM8J",
+      "msport": "B3W147F"
+     },
+     "total": 1.2,
+     "legs": 3,
+     "meetsFloor": false,
+     "result": "pending"
+    },
+    "M2": {
+     "name": "M2 Double Chance & Over 1.5",
+     "codes": {
+      "sportybet": "EZ662Q",
+      "footballcom": "EZ662Q",
+      "msport": "B3W1481",
+      "betika": "wF7HZ5"
+     },
+     "total": 1.16,
+     "legs": 2,
+     "meetsFloor": false,
+     "result": "pending"
+    },
+    "MIXED": {
+     "name": "M1/M2 team 2+",
+     "codes": {
+      "sportybet": "9PPY0F",
+      "footballcom": "9PPY0F",
+      "msport": "B3W148R",
+      "betika": "xYzTNW",
+      "betpawa": "C23DY46"
+     },
+     "total": 1.63,
+     "legs": 3,
+     "meetsFloor": false,
+     "result": "pending"
+    }
+   },
+   "dropped": [
+    {
+     "match": "Man City v Bradford City FC",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Man City v Bradford City FC",
+     "rule": "M2",
+     "selection": "Home/Draw & Over 1.5",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Man City v Bradford City FC",
+     "rule": "T2",
+     "selection": "Home over 1.5 goals",
+     "reason": "no league table to verify the matchup"
+    }
+   ],
+   "mixed": "built"
   }
  }
 }
