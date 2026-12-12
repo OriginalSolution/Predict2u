@@ -1,8 +1,13 @@
 {
- "checkedAt": "2026-11-28T23:15:29Z",
+ "checkedAt": "2026-12-12T07:30:32Z",
  "mode": "post",
- "ok": true,
- "problems": [],
+ "ok": false,
+ "problems": [
+  {
+   "area": "site",
+   "msg": "live-scores.json is stale: last updated 2026-12-12 00:25 GMT (7h ago, limit 4h)"
+  }
+ ],
  "warnings": [],
  "healed": [],
  "passed": [
@@ -16,7 +21,7 @@
   },
   {
    "area": "code",
-   "msg": "115 engine files compile; 14 engine modules checked for import"
+   "msg": "118 engine files compile; 14 engine modules checked for import"
   },
   {
    "area": "site",
@@ -24,59 +29,55 @@
   },
   {
    "area": "site",
-   "msg": "home-picks.json fresh (1.1h old)"
+   "msg": "home-picks.json fresh (0.5h old)"
   },
   {
    "area": "site",
-   "msg": "picks.json fresh (1.1h old)"
+   "msg": "picks.json fresh (7.8h old)"
   },
   {
    "area": "site",
-   "msg": "high_odds.json fresh (1.0h old)"
+   "msg": "high_odds.json fresh (0.5h old)"
   },
   {
    "area": "site",
-   "msg": "hot-picks.json fresh (1.2h old)"
+   "msg": "hot-picks.json fresh (6.9h old)"
   },
   {
    "area": "site",
-   "msg": "record.json fresh (1.0h old)"
+   "msg": "record.json fresh (1.2h old)"
   },
   {
    "area": "site",
-   "msg": "news-hub.json fresh (0.8h old)"
+   "msg": "news-hub.json fresh (0.1h old)"
   },
   {
    "area": "site",
-   "msg": "live-scores.json fresh (0.8h old)"
+   "msg": "data-meta.json fresh (1.2h old)"
   },
   {
    "area": "site",
-   "msg": "data-meta.json fresh (1.9h old)"
+   "msg": "staked-codes.json fresh (0.1h old)"
   },
   {
    "area": "site",
-   "msg": "staked-codes.json fresh (0.8h old)"
+   "msg": "fixtures.js fresh (1.2h old)"
   },
   {
    "area": "site",
-   "msg": "fixtures.js fresh (1.9h old)"
+   "msg": "sportybet-odds.js fresh (1.2h old)"
   },
   {
    "area": "site",
-   "msg": "sportybet-odds.js fresh (1.9h old)"
-  },
-  {
-   "area": "site",
-   "msg": "current-data.js fresh (1.9h old)"
+   "msg": "current-data.js fresh (1.2h old)"
   },
   {
    "area": "favourites",
-   "msg": "favourites by league: 35 leagues, 112 fixtures on the site"
+   "msg": "favourites by league: 5 leagues, 33 fixtures on the site"
   },
   {
    "area": "codes",
-   "msg": "all 446 published live codes load with matches still to play"
+   "msg": "all 411 published live codes load with matches still to play"
   },
   {
    "area": "actions",
@@ -136,23 +137,23 @@
   },
   {
    "area": "actions",
-   "msg": "engine-settle.yml 22:15 slot succeeded"
+   "msg": "engine-settle.yml 06:15 slot succeeded"
   },
   {
    "area": "actions",
-   "msg": "sportybet-odds.yml 21:19 slot succeeded"
+   "msg": "sportybet-odds.yml 06:19 slot succeeded"
   },
   {
    "area": "actions",
-   "msg": "engine-self-heal.yml 22:15 slot succeeded"
+   "msg": "engine-self-heal.yml 06:15 slot succeeded"
   },
   {
    "area": "actions",
-   "msg": "daymasters-guard.yml 22:40 slot succeeded"
+   "msg": "daymasters-guard.yml 07:10 slot succeeded"
   },
   {
    "area": "actions",
-   "msg": "engine-refresh.yml 22:25 slot succeeded"
+   "msg": "engine-refresh.yml 06:25 slot succeeded"
   },
   {
    "area": "actions",
@@ -172,15 +173,15 @@
   },
   {
    "area": "actions",
-   "msg": "engine-health.yml 18:00 slot succeeded"
+   "msg": "engine-health.yml 23:15 slot succeeded"
   },
   {
    "area": "actions",
-   "msg": "engine-watchdog.yml 22:35 slot succeeded"
+   "msg": "engine-watchdog.yml 07:05 slot succeeded"
   },
   {
    "area": "actions",
-   "msg": "monitor.yml 19:17 slot succeeded"
+   "msg": "monitor.yml 01:17 slot succeeded"
   },
   {
    "area": "registry",
@@ -189,7 +190,7 @@
  ],
  "sections": {
   "codes": {
-   "checked": 446,
+   "checked": 411,
    "dead": [],
    "uncheckable": []
   }
