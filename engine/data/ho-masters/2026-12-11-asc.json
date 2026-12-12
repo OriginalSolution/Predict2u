@@ -39,7 +39,7 @@
        "sr:match:75807060"
       ],
       "hit": 3,
-      "status": "pending"
+      "status": "lost"
      }
     ],
     "footballcom": [
@@ -59,7 +59,7 @@
        "sr:match:75807060"
       ],
       "hit": 3,
-      "status": "pending"
+      "status": "lost"
      }
     ],
     "msport": [
@@ -79,7 +79,7 @@
        "sr:match:75807060"
       ],
       "hit": 3,
-      "status": "pending"
+      "status": "lost"
      }
     ],
     "betika": [
@@ -99,7 +99,7 @@
        "sr:match:75807060"
       ],
       "hit": 3,
-      "status": "pending"
+      "status": "lost"
      }
     ],
     "betpawa": [
@@ -119,7 +119,7 @@
        "sr:match:75807060"
       ],
       "hit": 3,
-      "status": "pending"
+      "status": "lost"
      }
     ]
    },
@@ -127,7 +127,7 @@
    "label": "Ascending odds · set · HIGH RISK",
    "source": "asc",
    "meetsFloor": false,
-   "status": "pending"
+   "status": "lost"
   }
  ],
  "legList": [
@@ -216,11 +216,11 @@
    "market": "Over/Under",
    "selection": "Over 2.5",
    "odds": 1.29,
-   "liveOdds": 1.37,
-   "result": "pending",
-   "matchStatus": "H1",
-   "score": "0:0",
-   "played": "12:07",
+   "liveOdds": 7.5,
+   "result": "lost",
+   "matchStatus": "Ended",
+   "score": "1:1",
+   "played": "90:00",
    "table": "4 v 16/20",
    "x12": "1.51/5.47/5.70",
    "case": "O2.5 3/3: O2.5@1.29, 1HO1.5@1.84, avgG=2.98/n=110",
@@ -264,7 +264,7 @@
    "market": "Draw No Bet",
    "selection": "Home",
    "odds": 1.25,
-   "liveOdds": 1.24,
+   "liveOdds": 1.26,
    "result": "pending",
    "matchStatus": "Not start",
    "score": null,
@@ -328,5 +328,5 @@
  "totalOdds": 5.92,
  "hit": 3,
  "total": 8,
- "status": "pending"
+ "status": "lost"
 }
