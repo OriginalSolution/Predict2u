@@ -1,0 +1,695 @@
+{
+ "strategy": "hs15",
+ "name": "High-Scoring O1.5/O2.5",
+ "date": "2026-12-13",
+ "seen": 103,
+ "qualifying": 7,
+ "removed": {
+  "already on 2 codes": 4,
+  "Over 1.5 above 1.30": 24,
+  "Over 1.5 under 1.20, no Over 2.5 under 1.55": 10,
+  "no Over 1.5 price": 3,
+  "team averages under 1.5": 55
+ },
+ "rules": {
+  "min_scored": 1.5,
+  "min_conceded": 1.5,
+  "combine": "mean",
+  "min_season_games": 3,
+  "min_last_games": 5,
+  "last_n": 10,
+  "o15_min": 1.2,
+  "o15_max": 1.3,
+  "o25_max": 1.55,
+  "max_legs": 25,
+  "min_legs_per_code": 2
+ },
+ "booked": [
+  {
+   "id": "hs15-o25",
+   "label": "High-Scoring O1.5/O2.5 · Over 2.5",
+   "code": "9C0EQP",
+   "total": 4.52,
+   "reason": null,
+   "link": "https://www.sportybet.com/gh/?shareCode=9C0EQP",
+   "legs": [
+    {
+     "eventId": "sr:match:67015528",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.22,
+     "match": "Viking FK v HamKam",
+     "home": "Viking FK",
+     "away": "HamKam",
+     "league": "Norway - Eliteserien",
+     "country": "Norway",
+     "date": "2026-12-13",
+     "ko": "16:00",
+     "kickoff": "2026-12-13T16:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 3.03,
+       "conceded": 1.65,
+       "seasonGames": 29,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.51,
+       "conceded": 1.9,
+       "seasonGames": 29,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:67015524",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.27,
+     "match": "Sandefjord Fotball v Vaalerenga IF",
+     "home": "Sandefjord Fotball",
+     "away": "Vaalerenga IF",
+     "league": "Norway - Eliteserien",
+     "country": "Norway",
+     "date": "2026-12-13",
+     "ko": "16:00",
+     "kickoff": "2026-12-13T16:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.61,
+       "conceded": 1.89,
+       "seasonGames": 29,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.74,
+       "conceded": 2.02,
+       "seasonGames": 29,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72513378",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.37,
+     "match": "Werder Bremen v Bayer Leverkusen",
+     "home": "Werder Bremen",
+     "away": "Bayer Leverkusen",
+     "league": "Germany - Bundesliga",
+     "country": "Germany",
+     "date": "2026-12-13",
+     "ko": "18:30",
+     "kickoff": "2026-12-13T18:30:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.14,
+       "conceded": 1.68,
+       "seasonGames": 12,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.61,
+       "conceded": 1.54,
+       "seasonGames": 12,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72041306",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.45,
+     "match": "FC Groningen v Feyenoord",
+     "home": "FC Groningen",
+     "away": "Feyenoord",
+     "league": "Netherlands - Eredivisie",
+     "country": "Netherlands",
+     "date": "2026-12-13",
+     "ko": "13:30",
+     "kickoff": "2026-12-13T13:30:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.07,
+       "conceded": 2.2,
+       "seasonGames": 15,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.8,
+       "conceded": 1.73,
+       "seasonGames": 15,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72723382",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.47,
+     "match": "Caykur Rizespor v Istanbul BB",
+     "home": "Caykur Rizespor",
+     "away": "Istanbul BB",
+     "league": "Turkiye - Super Lig",
+     "country": "Turkiye",
+     "date": "2026-12-13",
+     "ko": "13:00",
+     "kickoff": "2026-12-13T13:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.56,
+       "conceded": 1.65,
+       "seasonGames": 14,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.27,
+       "conceded": 1.59,
+       "seasonGames": 14,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    }
+   ]
+  },
+  {
+   "id": "hs15-master",
+   "label": "High-Scoring O1.5/O2.5 · Master",
+   "code": "9C9P1A",
+   "total": 7.92,
+   "reason": null,
+   "link": "https://www.sportybet.com/gh/?shareCode=9C9P1A",
+   "legs": [
+    {
+     "eventId": "sr:match:67015528",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.22,
+     "match": "Viking FK v HamKam",
+     "home": "Viking FK",
+     "away": "HamKam",
+     "league": "Norway - Eliteserien",
+     "country": "Norway",
+     "date": "2026-12-13",
+     "ko": "16:00",
+     "kickoff": "2026-12-13T16:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 3.03,
+       "conceded": 1.65,
+       "seasonGames": 29,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.51,
+       "conceded": 1.9,
+       "seasonGames": 29,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:67015516",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.25,
+     "match": "SK Brann v Aalesunds FK",
+     "home": "SK Brann",
+     "away": "Aalesunds FK",
+     "league": "Norway - Eliteserien",
+     "country": "Norway",
+     "date": "2026-12-13",
+     "ko": "16:00",
+     "kickoff": "2026-12-13T16:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.95,
+       "conceded": 1.76,
+       "seasonGames": 29,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.98,
+       "conceded": 2.46,
+       "seasonGames": 29,
+       "lastGames": 10
+      }
+     },
+     "free": 1
+    },
+    {
+     "eventId": "sr:match:67015524",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.27,
+     "match": "Sandefjord Fotball v Vaalerenga IF",
+     "home": "Sandefjord Fotball",
+     "away": "Vaalerenga IF",
+     "league": "Norway - Eliteserien",
+     "country": "Norway",
+     "date": "2026-12-13",
+     "ko": "16:00",
+     "kickoff": "2026-12-13T16:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.61,
+       "conceded": 1.89,
+       "seasonGames": 29,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.74,
+       "conceded": 2.02,
+       "seasonGames": 29,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72513378",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.37,
+     "match": "Werder Bremen v Bayer Leverkusen",
+     "home": "Werder Bremen",
+     "away": "Bayer Leverkusen",
+     "league": "Germany - Bundesliga",
+     "country": "Germany",
+     "date": "2026-12-13",
+     "ko": "18:30",
+     "kickoff": "2026-12-13T18:30:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.14,
+       "conceded": 1.68,
+       "seasonGames": 12,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.61,
+       "conceded": 1.54,
+       "seasonGames": 12,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72302256",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.4,
+     "match": "KSC Lokeren-Temse v Club NXT",
+     "home": "KSC Lokeren-Temse",
+     "away": "Club NXT",
+     "league": "Belgium - Challenger Pro League",
+     "country": "Belgium",
+     "date": "2026-12-13",
+     "ko": "18:15",
+     "kickoff": "2026-12-13T18:15:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.88,
+       "conceded": 1.76,
+       "seasonGames": 12,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.57,
+       "conceded": 2.19,
+       "seasonGames": 11,
+       "lastGames": 10
+      }
+     },
+     "free": 1
+    },
+    {
+     "eventId": "sr:match:72041306",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.45,
+     "match": "FC Groningen v Feyenoord",
+     "home": "FC Groningen",
+     "away": "Feyenoord",
+     "league": "Netherlands - Eredivisie",
+     "country": "Netherlands",
+     "date": "2026-12-13",
+     "ko": "13:30",
+     "kickoff": "2026-12-13T13:30:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.07,
+       "conceded": 2.2,
+       "seasonGames": 15,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.8,
+       "conceded": 1.73,
+       "seasonGames": 15,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72723382",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.47,
+     "match": "Caykur Rizespor v Istanbul BB",
+     "home": "Caykur Rizespor",
+     "away": "Istanbul BB",
+     "league": "Turkiye - Super Lig",
+     "country": "Turkiye",
+     "date": "2026-12-13",
+     "ko": "13:00",
+     "kickoff": "2026-12-13T13:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.56,
+       "conceded": 1.65,
+       "seasonGames": 14,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.27,
+       "conceded": 1.59,
+       "seasonGames": 14,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    }
+   ]
+  }
+ ],
+ "bankersSlips": [
+  {
+   "codes": {
+    "sportybet": "9C0EQP"
+   },
+   "legs": [
+    {
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T13:00:00Z",
+     "league": "Turkiye - Super Lig",
+     "match": "Caykur Rizespor v Istanbul BB",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.47,
+     "score": 0.646,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T13:30:00Z",
+     "league": "Netherlands - Eredivisie",
+     "match": "FC Groningen v Feyenoord",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.45,
+     "score": 0.655,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T16:00:00Z",
+     "league": "Norway - Eliteserien",
+     "match": "Viking FK v HamKam",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.22,
+     "score": 0.779,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T16:00:00Z",
+     "league": "Norway - Eliteserien",
+     "match": "Sandefjord Fotball v Vaalerenga IF",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.27,
+     "score": 0.748,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T18:30:00Z",
+     "league": "Germany - Bundesliga",
+     "match": "Werder Bremen v Bayer Leverkusen",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.37,
+     "score": 0.693,
+     "result": "pending"
+    }
+   ],
+   "house": true,
+   "name": "High-Scoring O1.5/O2.5 · Over 2.5",
+   "strategy": "High-Scoring O1.5/O2.5",
+   "hsId": "hs15-o25",
+   "floorExempt": true,
+   "dates": [
+    "2026-12-13"
+   ],
+   "date": "2026-12-13",
+   "firstKickoff": "2026-12-13T13:00:00Z",
+   "totalOdds": 4.52,
+   "combined": 0.1709,
+   "rating": 0.356,
+   "grade": "B",
+   "picks": 5,
+   "links": {
+    "sportybet": "https://www.sportybet.com/gh/?shareCode=9C0EQP"
+   },
+   "label": "High-Scoring O1.5/O2.5 · Over 2.5",
+   "code": "9C0EQP",
+   "link": "https://www.sportybet.com/gh/?shareCode=9C0EQP"
+  },
+  {
+   "codes": {
+    "sportybet": "9C9P1A"
+   },
+   "legs": [
+    {
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T13:00:00Z",
+     "league": "Turkiye - Super Lig",
+     "match": "Caykur Rizespor v Istanbul BB",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.47,
+     "score": 0.646,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T13:30:00Z",
+     "league": "Netherlands - Eredivisie",
+     "match": "FC Groningen v Feyenoord",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.45,
+     "score": 0.655,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T16:00:00Z",
+     "league": "Norway - Eliteserien",
+     "match": "Viking FK v HamKam",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.22,
+     "score": 0.779,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T16:00:00Z",
+     "league": "Norway - Eliteserien",
+     "match": "SK Brann v Aalesunds FK",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.25,
+     "score": 0.76,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T16:00:00Z",
+     "league": "Norway - Eliteserien",
+     "match": "Sandefjord Fotball v Vaalerenga IF",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.27,
+     "score": 0.748,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T18:15:00Z",
+     "league": "Belgium - Challenger Pro League",
+     "match": "KSC Lokeren-Temse v Club NXT",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.4,
+     "score": 0.679,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-13",
+     "kickoff": "2026-12-13T18:30:00Z",
+     "league": "Germany - Bundesliga",
+     "match": "Werder Bremen v Bayer Leverkusen",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.37,
+     "score": 0.693,
+     "result": "pending"
+    }
+   ],
+   "house": true,
+   "name": "High-Scoring O1.5/O2.5 · Master",
+   "strategy": "High-Scoring O1.5/O2.5",
+   "hsId": "hs15-master",
+   "floorExempt": true,
+   "dates": [
+    "2026-12-13"
+   ],
+   "date": "2026-12-13",
+   "firstKickoff": "2026-12-13T13:00:00Z",
+   "totalOdds": 7.92,
+   "combined": 0.0882,
+   "rating": 0.3,
+   "grade": "C",
+   "picks": 7,
+   "links": {
+    "sportybet": "https://www.sportybet.com/gh/?shareCode=9C9P1A"
+   },
+   "label": "High-Scoring O1.5/O2.5 · Master",
+   "code": "9C9P1A",
+   "link": "https://www.sportybet.com/gh/?shareCode=9C9P1A"
+  }
+ ]
+}
