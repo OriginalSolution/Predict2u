@@ -3726,6 +3726,119 @@
     }
    ],
    "mixed": "built"
+  },
+  "2026-12-13": {
+   "built": "2026-12-13 21:46 GMT",
+   "slips": {
+    "M1": {
+     "name": "M1 Team or Over 2.5",
+     "codes": {
+      "sportybet": "BX1229",
+      "footballcom": "BX1229",
+      "msport": "B3WJSBH"
+     },
+     "total": 1.08,
+     "legs": 1,
+     "meetsFloor": false,
+     "result": "pending"
+    },
+    "M2": {
+     "name": "M2 Double Chance & Over 1.5",
+     "codes": {
+      "sportybet": "EUK4LW",
+      "footballcom": "EUK4LW",
+      "msport": "B3WJSBZ",
+      "betika": "m9Wj3v"
+     },
+     "total": 1.14,
+     "legs": 1,
+     "meetsFloor": false,
+     "result": "pending"
+    },
+    "MIXED": {
+     "name": "M1/M2 team 2+",
+     "codes": {
+      "sportybet": "ADWW1Y",
+      "footballcom": "ADWW1Y",
+      "msport": "B3WJSCH",
+      "betika": "hmsFz2",
+      "betpawa": "VH3ITLC"
+     },
+     "total": 1.22,
+     "legs": 1,
+     "meetsFloor": false,
+     "result": "pending"
+    }
+   },
+   "dropped": [
+    {
+     "match": "Man City v Bradford City FC",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Man City v Bradford City FC",
+     "rule": "M2",
+     "selection": "Home/Draw & Over 1.5",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Man City v Bradford City FC",
+     "rule": "T2",
+     "selection": "Home over 1.5 goals",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "PSG v Mamelodi Sundowns",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — International Clubs - FIFA Intercontinental Cup: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "PSG v Mamelodi Sundowns",
+     "rule": "T2",
+     "selection": "Home over 1.5 goals",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Real Zaragoza v Barcelona",
+     "rule": "M1",
+     "selection": "Away or Over 2.5",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Real Zaragoza v Barcelona",
+     "rule": "M2",
+     "selection": "Draw/Away & Over 1.5",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Atalanta v Mjallby AIF",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "Home Team or Over 2.5 not allowed in a middle game (fav @1.21, table 16 v 9/36)"
+    },
+    {
+     "match": "Atalanta v Mjallby AIF",
+     "rule": "T2",
+     "selection": "Home over 1.5 goals",
+     "reason": "Home over 1.5 goals not allowed in a middle game (fav @1.21, table 16 v 9/36)"
+    },
+    {
+     "match": "Braga v KF Egnatia Rrogozhine",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "Home Team or Over 2.5 not allowed in a middle game (fav @1.22, table 17 v 26/36)"
+    },
+    {
+     "match": "Braga v KF Egnatia Rrogozhine",
+     "rule": "T2",
+     "selection": "Home over 1.5 goals",
+     "reason": "Home over 1.5 goals not allowed in a middle game (fav @1.22, table 17 v 26/36)"
+    }
+   ],
+   "mixed": "built"
   }
  }
 }
