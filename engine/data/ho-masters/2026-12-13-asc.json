@@ -35,7 +35,7 @@
        "sr:match:75807060"
       ],
       "hit": 0,
-      "status": "pending"
+      "status": "lost"
      }
     ],
     "footballcom": [
@@ -53,7 +53,7 @@
        "sr:match:75807060"
       ],
       "hit": 0,
-      "status": "pending"
+      "status": "lost"
      }
     ],
     "msport": [
@@ -71,7 +71,7 @@
        "sr:match:75807060"
       ],
       "hit": 0,
-      "status": "pending"
+      "status": "lost"
      }
     ],
     "betika": [
@@ -89,7 +89,7 @@
        "sr:match:75807060"
       ],
       "hit": 0,
-      "status": "pending"
+      "status": "lost"
      }
     ],
     "betpawa": [
@@ -107,7 +107,7 @@
        "sr:match:75807060"
       ],
       "hit": 0,
-      "status": "pending"
+      "status": "lost"
      }
     ]
    },
@@ -115,7 +115,7 @@
    "label": "Ascending odds · set · HIGH RISK",
    "source": "asc",
    "meetsFloor": false,
-   "status": "pending"
+   "status": "lost"
   }
  ],
  "legList": [
@@ -132,11 +132,11 @@
    "market": "Double Chance",
    "selection": "Home or Draw",
    "odds": 1.1,
-   "liveOdds": 1.1,
-   "result": "pending",
-   "matchStatus": "H1",
-   "score": "0:0",
-   "played": "30:01",
+   "liveOdds": 1.04,
+   "result": "lost",
+   "matchStatus": "Ended",
+   "score": "1:2",
+   "played": "90:00",
    "table": "7 v 18/20",
    "x12": "1.41/5.31/8.30",
    "case": "bottom3/form DC against Away @1.1",
@@ -156,11 +156,11 @@
    "market": "Double Chance",
    "selection": "Draw or Away",
    "odds": 1.23,
-   "liveOdds": 1.58,
-   "result": "pending",
-   "matchStatus": "H1",
-   "score": "1:0",
-   "played": "15:04",
+   "liveOdds": 7.7,
+   "result": "lost",
+   "matchStatus": "Ended",
+   "score": "2:0",
+   "played": "90:00",
    "table": "11 v 9/20",
    "x12": "4.55/3.75/1.87",
    "case": "bottom3/form DC against Home @1.23",
@@ -180,11 +180,11 @@
    "market": "Draw No Bet",
    "selection": "Home",
    "odds": 1.18,
-   "liveOdds": 1.13,
+   "liveOdds": 1.23,
    "result": "pending",
-   "matchStatus": "H1",
-   "score": "0:0",
-   "played": "00:12",
+   "matchStatus": "H2",
+   "score": "2:2",
+   "played": "88:55",
    "table": "2 v 8/18",
    "x12": "1.48/4.98/6.49",
    "case": "top3/form DNB @1.18 (win>1.45)",
@@ -204,7 +204,7 @@
    "market": "Double Chance",
    "selection": "Draw or Away",
    "odds": 1.07,
-   "liveOdds": 1.07,
+   "liveOdds": 1.06,
    "result": "pending",
    "matchStatus": "Not start",
    "score": null,
@@ -268,5 +268,5 @@
  "totalOdds": 2.88,
  "hit": 0,
  "total": 6,
- "status": "pending"
+ "status": "lost"
 }
