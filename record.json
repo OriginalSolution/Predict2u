@@ -1,5 +1,5 @@
 {
- "DATA_UPDATED": "2026-12-14T14:00:37Z",
+ "DATA_UPDATED": "2026-12-14T14:16:14Z",
  "stakeCurrency": "GHS",
  "flatStake": 10.0,
  "note": "Figures use only settled booking codes from our published slips. Pending codes are excluded. ROI assumes a flat GH₵10 stake on every settled code (no cash-out). The same slip booked on several sites is counted once in the headline, and once per site in the by-site table.",
@@ -885,68 +885,12 @@
   }
  ],
  "picks": {
-  "settled": 8274,
-  "won": 6114,
+  "settled": 8278,
+  "won": 6118,
   "lost": 2160,
   "winRate": 73.9
  },
  "recent": [
-  {
-   "code": "AFTLSL",
-   "book": "sportybet",
-   "date": "2026-12-14",
-   "name": "Code of the Day · 2026-12-14 · HIGH RISK",
-   "kind": "high-odds",
-   "odds": 38.83,
-   "status": "lost",
-   "hit": 0,
-   "total": 6,
-   "profit": -10.0,
-   "legs": [
-    {
-     "match": "AL Qala v AL Gottah",
-     "selection": "Home",
-     "odds": 1.56,
-     "result": "pending",
-     "score": "2:1"
-    },
-    {
-     "match": "AL Khaleej Saihat v AL Okhdood U21",
-     "selection": "Over 2.5",
-     "odds": 1.65,
-     "result": "pending",
-     "score": null
-    },
-    {
-     "match": "AL Qadisiya v AL Jabalain FC U21",
-     "selection": "Away",
-     "odds": 2.3,
-     "result": "lost",
-     "score": "4:0"
-    },
-    {
-     "match": "AL Budaiya v Bouri",
-     "selection": "Away",
-     "odds": 2.75,
-     "result": "pending",
-     "score": null
-    },
-    {
-     "match": "Van Spor FK v Esenler Erokspor",
-     "selection": "Away",
-     "odds": 1.51,
-     "result": "pending",
-     "score": null
-    },
-    {
-     "match": "SL Benfica B v FC Vizela",
-     "selection": "Home",
-     "odds": 1.5,
-     "result": "pending",
-     "score": null
-    }
-   ]
-  },
   {
    "code": "9B6UXQ",
    "book": "sportybet",
@@ -1027,7 +971,7 @@
      "selection": "Home",
      "odds": 1.7,
      "result": "pending",
-     "score": "2:3"
+     "score": "3:4"
     },
     {
      "match": "Anagennisi Karditsas 1904 v Nestos Chrysoupoli FC",
@@ -1181,7 +1125,7 @@
      "selection": "Home",
      "odds": 1.56,
      "result": "pending",
-     "score": "2:1"
+     "score": "4:1"
     },
     {
      "match": "Blackburn Rovers U21 v Norwich City U21",
@@ -1265,7 +1209,7 @@
      "selection": "Over 2.5",
      "odds": 1.38,
      "result": "pending",
-     "score": "2:3"
+     "score": "3:4"
     },
     {
      "match": "FC Emmen v Helmond Sport",
@@ -1293,7 +1237,7 @@
      "selection": "Over 2.5",
      "odds": 1.42,
      "result": "pending",
-     "score": "1:0"
+     "score": "1:1"
     },
     {
      "match": "Bnei Yehuda Tel Aviv FC v Maccabi Bney Reine",
@@ -2216,6 +2160,62 @@
      "match": "Al Ittihad v Etehad Alreef",
      "selection": "Home",
      "odds": 1.12,
+     "result": "pending",
+     "score": null
+    }
+   ]
+  },
+  {
+   "code": "AFTLSL",
+   "book": "sportybet",
+   "date": "2026-12-14",
+   "name": "Code of the Day · 2026-12-14 · HIGH RISK",
+   "kind": "high-odds",
+   "odds": 38.83,
+   "status": "lost",
+   "hit": 0,
+   "total": 6,
+   "profit": -10.0,
+   "legs": [
+    {
+     "match": "AL Qala v AL Gottah",
+     "selection": "AL Qala",
+     "odds": 1.8,
+     "result": "pending",
+     "score": "0:0"
+    },
+    {
+     "match": "AL Khaleej Saihat v AL Okhdood U21",
+     "selection": "Over 2.5",
+     "odds": 1.63,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "AL Qadisiya v AL Jabalain FC U21",
+     "selection": "AL Jabalain FC U21",
+     "odds": 13.0,
+     "result": "pending",
+     "score": "3:0"
+    },
+    {
+     "match": "AL Budaiya v Bouri",
+     "selection": "Bouri",
+     "odds": 2.75,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Van Spor FK v Esenler Erokspor",
+     "selection": "Esenler Erokspor",
+     "odds": 1.51,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "SL Benfica B v FC Vizela",
+     "selection": "SL Benfica B",
+     "odds": 1.53,
      "result": "pending",
      "score": null
     }
