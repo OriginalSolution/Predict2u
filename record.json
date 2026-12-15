@@ -1,28 +1,28 @@
 {
- "DATA_UPDATED": "2026-12-15T10:16:12Z",
+ "DATA_UPDATED": "2026-12-15T11:26:24Z",
  "stakeCurrency": "GHS",
  "flatStake": 10.0,
  "note": "Figures use only settled booking codes from our published slips. Pending codes are excluded. ROI assumes a flat GH₵10 stake on every settled code (no cash-out). The same slip booked on several sites is counted once in the headline, and once per site in the by-site table.",
  "overall": {
-  "n": 1260,
+  "n": 1261,
   "won": 178,
-  "lost": 1082,
+  "lost": 1083,
   "winRate": 14.1,
   "stake": 10.0,
-  "staked": 12600.0,
+  "staked": 12610.0,
   "returned": 22144.1,
-  "profit": 9544.1,
-  "roi": 75.7,
-  "pending": 1214,
-  "codesSettled": 3591,
+  "profit": 9534.1,
+  "roi": 75.6,
+  "pending": 1213,
+  "codesSettled": 3592,
   "codesWon": 693,
-  "codesLost": 2898
+  "codesLost": 2899
  },
  "streak": {
   "current": "lost",
-  "currentLen": 74,
+  "currentLen": 75,
   "bestWin": 4,
-  "bestLoss": 74
+  "bestLoss": 75
  },
  "byType": [
   {
@@ -50,15 +50,15 @@
    "key": "high-odds"
   },
   {
-   "n": 232,
+   "n": 233,
    "won": 21,
-   "lost": 211,
-   "winRate": 9.1,
+   "lost": 212,
+   "winRate": 9.0,
    "stake": 10.0,
-   "staked": 2320.0,
+   "staked": 2330.0,
    "returned": 647.2,
-   "profit": -1672.8,
-   "roi": -72.1,
+   "profit": -1682.8,
+   "roi": -72.2,
    "key": "slip"
   },
   {
@@ -124,15 +124,15 @@
  ],
  "bySite": [
   {
-   "n": 1231,
+   "n": 1232,
    "won": 151,
-   "lost": 1080,
+   "lost": 1081,
    "winRate": 12.3,
    "stake": 10.0,
-   "staked": 12310.0,
+   "staked": 12320.0,
    "returned": 16711.4,
-   "profit": 4401.4,
-   "roi": 35.8,
+   "profit": 4391.4,
+   "roi": 35.6,
    "key": "sportybet"
   },
   {
@@ -222,15 +222,15 @@
    "key": "Over 0.5"
   },
   {
-   "n": 398,
+   "n": 399,
    "won": 19,
-   "lost": 379,
+   "lost": 380,
    "winRate": 4.8,
    "stake": 10.0,
-   "staked": 3980.0,
+   "staked": 3990.0,
    "returned": 475.9,
-   "profit": -3504.1,
-   "roi": -88.0,
+   "profit": -3514.1,
+   "roi": -88.1,
    "key": "Over 2.5"
   },
   {
@@ -392,14 +392,14 @@
    "key": "2026-12-14"
   },
   {
-   "n": 41,
+   "n": 42,
    "won": 0,
-   "lost": 41,
+   "lost": 42,
    "winRate": 0.0,
    "stake": 10.0,
-   "staked": 410.0,
+   "staked": 420.0,
    "returned": 0,
-   "profit": -410.0,
+   "profit": -420.0,
    "roi": -100.0,
    "key": "2026-12-13"
   },
@@ -885,10 +885,10 @@
   }
  ],
  "picks": {
-  "settled": 8362,
-  "won": 6185,
+  "settled": 8355,
+  "won": 6178,
   "lost": 2177,
-  "winRate": 74.0
+  "winRate": 73.9
  },
  "recent": [
   {
@@ -2852,7 +2852,7 @@
    "kind": "slip",
    "odds": 258.29,
    "status": "lost",
-   "hit": 1,
+   "hit": 0,
    "total": 26,
    "profit": -10.0,
    "legs": [
@@ -3035,7 +3035,7 @@
      "match": "Benfica v Braga",
      "selection": "Over 1.5",
      "odds": 1.18,
-     "result": "won",
+     "result": "pending",
      "score": "3:2"
     }
    ]
@@ -3126,7 +3126,7 @@
      "match": "FC Emmen v Helmond Sport",
      "selection": "Yes",
      "odds": 1.38,
-     "result": "pending",
+     "result": "won",
      "score": "2:3"
     },
     {
@@ -3140,7 +3140,7 @@
      "match": "Benfica v Braga",
      "selection": "Benfica",
      "odds": 20.0,
-     "result": "won",
+     "result": "pending",
      "score": "3:2"
     },
     {
@@ -3223,7 +3223,7 @@
    "kind": "hot",
    "odds": 26.92,
    "status": "lost",
-   "hit": 1,
+   "hit": 2,
    "total": 14,
    "profit": -10.0,
    "legs": [
@@ -3238,8 +3238,8 @@
      "match": "FC Emmen v Helmond Sport",
      "selection": "Yes",
      "odds": 1.43,
-     "result": "pending",
-     "score": null
+     "result": "won",
+     "score": "2:3"
     },
     {
      "match": "Juventus v Monza",
@@ -3253,7 +3253,7 @@
      "selection": "Benfica",
      "odds": 1.48,
      "result": "won",
-     "score": "3:2"
+     "score": null
     },
     {
      "match": "Ajax v Getafe",
@@ -3335,7 +3335,7 @@
    "kind": "hot",
    "odds": 22.31,
    "status": "lost",
-   "hit": 1,
+   "hit": 2,
    "total": 14,
    "profit": -10.0,
    "legs": [
@@ -3350,8 +3350,8 @@
      "match": "FC Emmen v Helmond Sport",
      "selection": "Yes",
      "odds": 1.38,
-     "result": "pending",
-     "score": null
+     "result": "won",
+     "score": "2:3"
     },
     {
      "match": "Juventus v Monza",
@@ -3365,7 +3365,7 @@
      "selection": "Benfica",
      "odds": 1.71,
      "result": "won",
-     "score": "3:2"
+     "score": null
     },
     {
      "match": "Ajax v Getafe",
@@ -3462,7 +3462,7 @@
      "match": "FC Emmen v Helmond Sport",
      "selection": "Yes",
      "odds": 1.38,
-     "result": "pending",
+     "result": "won",
      "score": "2:3"
     },
     {
@@ -3476,7 +3476,7 @@
      "match": "SL Benfica v SC Braga",
      "selection": "SL Benfica",
      "odds": 20.0,
-     "result": "won",
+     "result": "pending",
      "score": "3:2"
     },
     {
@@ -3559,7 +3559,7 @@
    "kind": "hot",
    "odds": 29.77,
    "status": "lost",
-   "hit": 1,
+   "hit": 2,
    "total": 14,
    "profit": -10.0,
    "legs": [
@@ -3574,8 +3574,8 @@
      "match": "FC Emmen v Helmond Sport",
      "selection": "Yes",
      "odds": 1.43,
-     "result": "pending",
-     "score": null
+     "result": "won",
+     "score": "2:3"
     },
     {
      "match": "Juventus v Monza",
@@ -3589,7 +3589,7 @@
      "selection": "Benfica",
      "odds": 1.48,
      "result": "won",
-     "score": "3:2"
+     "score": null
     },
     {
      "match": "Ajax v Getafe",
@@ -3686,7 +3686,7 @@
      "match": "FC Emmen v Helmond Sport",
      "selection": "Yes",
      "odds": 1.38,
-     "result": "pending",
+     "result": "won",
      "score": "2:3"
     },
     {
@@ -3700,7 +3700,7 @@
      "match": "Benfica v Braga",
      "selection": "Benfica",
      "odds": 20.0,
-     "result": "won",
+     "result": "pending",
      "score": "3:2"
     },
     {
@@ -3839,7 +3839,7 @@
     {
      "match": "Al-Hazm v Al Qadsiah",
      "selection": "Al Qadsiah",
-     "odds": 1.38,
+     "odds": 1.39,
      "result": "pending",
      "score": null
     },
@@ -4056,7 +4056,7 @@
    "kind": "hot",
    "odds": 484.88,
    "status": "lost",
-   "hit": 2,
+   "hit": 3,
    "total": 30,
    "profit": -10.0,
    "legs": [
@@ -4071,8 +4071,8 @@
      "match": "FC Emmen v Helmond Sport",
      "selection": "Yes",
      "odds": 1.43,
-     "result": "pending",
-     "score": null
+     "result": "won",
+     "score": "2:3"
     },
     {
      "match": "Juventus v Monza",
@@ -4086,7 +4086,7 @@
      "selection": "Benfica",
      "odds": 1.48,
      "result": "won",
-     "score": "3:2"
+     "score": null
     },
     {
      "match": "Ajax v Getafe",
@@ -4448,7 +4448,7 @@
    "kind": "hot",
    "odds": 209.63,
    "status": "lost",
-   "hit": 2,
+   "hit": 3,
    "total": 30,
    "profit": -10.0,
    "legs": [
@@ -4463,8 +4463,8 @@
      "match": "FC Emmen v Helmond Sport",
      "selection": "Yes",
      "odds": 1.38,
-     "result": "pending",
-     "score": null
+     "result": "won",
+     "score": "2:3"
     },
     {
      "match": "Juventus v Monza",
@@ -4478,7 +4478,7 @@
      "selection": "Benfica",
      "odds": 1.71,
      "result": "won",
-     "score": "3:2"
+     "score": null
     },
     {
      "match": "Ajax v Getafe",
@@ -4855,7 +4855,7 @@
      "match": "FC Emmen v Helmond Sport",
      "selection": "Yes",
      "odds": 1.38,
-     "result": "pending",
+     "result": "won",
      "score": "2:3"
     },
     {
@@ -4869,7 +4869,7 @@
      "match": "SL Benfica v SC Braga",
      "selection": "SL Benfica",
      "odds": 20.0,
-     "result": "won",
+     "result": "pending",
      "score": "3:2"
     },
     {
@@ -5008,7 +5008,7 @@
     {
      "match": "Al-Hazm v Al Qadsiah",
      "selection": "Al Qadsiah",
-     "odds": 1.38,
+     "odds": 1.39,
      "result": "pending",
      "score": null
     },
@@ -5064,7 +5064,7 @@
    "kind": "hot",
    "odds": 532.35,
    "status": "lost",
-   "hit": 2,
+   "hit": 3,
    "total": 30,
    "profit": -10.0,
    "legs": [
@@ -5079,8 +5079,8 @@
      "match": "FC Emmen v Helmond Sport",
      "selection": "Yes",
      "odds": 1.43,
-     "result": "pending",
-     "score": null
+     "result": "won",
+     "score": "2:3"
     },
     {
      "match": "Juventus v Monza",
@@ -5094,7 +5094,7 @@
      "selection": "Benfica",
      "odds": 1.48,
      "result": "won",
-     "score": "3:2"
+     "score": null
     },
     {
      "match": "Ajax v Getafe",
@@ -5456,7 +5456,7 @@
    "kind": "hot",
    "odds": 301.02,
    "status": "lost",
-   "hit": 1,
+   "hit": 0,
    "total": 30,
    "profit": -10.0,
    "legs": [
@@ -5534,7 +5534,7 @@
      "match": "Benfica v Braga",
      "selection": "Over 1.5",
      "odds": 1.18,
-     "result": "won",
+     "result": "pending",
      "score": "3:2"
     },
     {
@@ -5759,7 +5759,7 @@
      "selection": "Over 1.5",
      "odds": 1.17,
      "result": "won",
-     "score": "3:2"
+     "score": null
     },
     {
      "match": "Turan Tovuz v Araz Nakhchivan PFK",
@@ -5983,7 +5983,7 @@
      "selection": "Over 1.5",
      "odds": 1.18,
      "result": "won",
-     "score": "3:2"
+     "score": null
     },
     {
      "match": "Turan Tovuz v Araz Nakhchivan PFK",
@@ -6128,7 +6128,7 @@
    "kind": "hot",
    "odds": 325.42,
    "status": "lost",
-   "hit": 1,
+   "hit": 0,
    "total": 30,
    "profit": -10.0,
    "legs": [
@@ -6206,7 +6206,7 @@
      "match": "SL Benfica v SC Braga",
      "selection": "Over 1.5",
      "odds": 1.18,
-     "result": "won",
+     "result": "pending",
      "score": "3:2"
     },
     {
@@ -6431,7 +6431,7 @@
      "selection": "Over 1.5",
      "odds": 1.17,
      "result": "won",
-     "score": "3:2"
+     "score": null
     },
     {
      "match": "Turan Tovuz v Araz Nakhchivan PFK",
@@ -6576,7 +6576,7 @@
    "kind": "hot",
    "odds": 33.27,
    "status": "lost",
-   "hit": 1,
+   "hit": 0,
    "total": 9,
    "profit": -10.0,
    "legs": [
@@ -6584,7 +6584,7 @@
      "match": "Benfica v Braga",
      "selection": "Over 2.5",
      "odds": 1.23,
-     "result": "won",
+     "result": "pending",
      "score": "3:2"
     },
     {
@@ -6662,7 +6662,7 @@
      "selection": "Over 2.5",
      "odds": 1.54,
      "result": "won",
-     "score": "3:2"
+     "score": null
     },
     {
      "match": "Atalanta v Mjallby AIF",
@@ -6739,7 +6739,7 @@
      "selection": "Over 2.5",
      "odds": 1.17,
      "result": "won",
-     "score": "3:2"
+     "score": null
     },
     {
      "match": "Atalanta v Mjallby AIF",
@@ -6807,7 +6807,7 @@
    "kind": "hot",
    "odds": 33.08,
    "status": "lost",
-   "hit": 1,
+   "hit": 0,
    "total": 9,
    "profit": -10.0,
    "legs": [
@@ -6815,7 +6815,7 @@
      "match": "SL Benfica v SC Braga",
      "selection": "Over 2.5",
      "odds": 1.24,
-     "result": "won",
+     "result": "pending",
      "score": "3:2"
     },
     {
@@ -6893,7 +6893,7 @@
      "selection": "Over 2.5",
      "odds": 1.54,
      "result": "won",
-     "score": "3:2"
+     "score": null
     },
     {
      "match": "Atalanta v Mjallby AIF",
