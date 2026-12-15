@@ -3948,6 +3948,75 @@
     }
    ],
    "mixed": "not built (no team-2+ leg cleared the gates)"
+  },
+  "2026-12-15": {
+   "built": "2026-12-15 21:46 GMT",
+   "slips": {
+    "M1": {
+     "name": "M1 Team or Over 2.5",
+     "codes": {
+      "sportybet": "C9947B",
+      "footballcom": "C9947B",
+      "msport": "B3X3AUF"
+     },
+     "total": 1.1,
+     "legs": 1,
+     "meetsFloor": false,
+     "result": "pending"
+    },
+    "MIXED": {
+     "name": "M1/M2 team 2+",
+     "codes": {
+      "sportybet": "8R2LV7",
+      "footballcom": "8R2LV7",
+      "msport": "B3X3AUJ",
+      "betika": "4SjFkK"
+     },
+     "total": 1.28,
+     "legs": 1,
+     "meetsFloor": false,
+     "result": "pending"
+    }
+   },
+   "dropped": [
+    {
+     "match": "PSG v Mamelodi Sundowns",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — International Clubs - FIFA Intercontinental Cup: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "PSG v Mamelodi Sundowns",
+     "rule": "M2",
+     "selection": "Home/Draw & Over 1.5",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "PSG v Mamelodi Sundowns",
+     "rule": "T2",
+     "selection": "Home over 1.5 goals",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Barcelona v Real Sociedad",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "both teams in league top 5 (1 v 5/20)"
+    },
+    {
+     "match": "Barcelona v Real Sociedad",
+     "rule": "M2",
+     "selection": "Home/Draw & Over 1.5",
+     "reason": "both teams in league top 5 (1 v 5/20)"
+    },
+    {
+     "match": "Barcelona v Real Sociedad",
+     "rule": "T2",
+     "selection": "Home over 1.5 goals",
+     "reason": "both teams in league top 5 (1 v 5/20)"
+    }
+   ],
+   "mixed": "built"
   }
  }
 }
