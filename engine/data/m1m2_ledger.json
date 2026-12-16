@@ -4017,6 +4017,69 @@
     }
    ],
    "mixed": "built"
+  },
+  "2026-12-16": {
+   "built": "2026-12-16 21:46 GMT",
+   "slips": {
+    "M1": {
+     "name": "M1 Team or Over 2.5",
+     "codes": {
+      "sportybet": "C9947B",
+      "footballcom": "C9947B",
+      "msport": "B3XCEJK"
+     },
+     "total": 1.1,
+     "legs": 1,
+     "meetsFloor": false,
+     "result": "pending"
+    },
+    "MIXED": {
+     "name": "M1/M2 team 2+",
+     "codes": {
+      "sportybet": "8R2LV7",
+      "footballcom": "8R2LV7",
+      "msport": "B3XCEJR",
+      "betika": "FnYM48"
+     },
+     "total": 1.28,
+     "legs": 1,
+     "meetsFloor": false,
+     "result": "pending"
+    }
+   },
+   "dropped": [
+    {
+     "match": "Barcelona v Real Sociedad",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "both teams in league top 5 (1 v 5/20)"
+    },
+    {
+     "match": "Barcelona v Real Sociedad",
+     "rule": "M2",
+     "selection": "Home/Draw & Over 1.5",
+     "reason": "both teams in league top 5 (1 v 5/20)"
+    },
+    {
+     "match": "Barcelona v Real Sociedad",
+     "rule": "T2",
+     "selection": "Home over 1.5 goals",
+     "reason": "both teams in league top 5 (1 v 5/20)"
+    },
+    {
+     "match": "RC Deportivo de A Coruna v Real Madrid",
+     "rule": "M1",
+     "selection": "Away or Over 2.5",
+     "reason": "Away or Over 2.5 not allowed in a middle game (fav @1.26, table 8 v 3/20)"
+    },
+    {
+     "match": "RC Deportivo de A Coruna v Real Madrid",
+     "rule": "T2",
+     "selection": "Away over 1.5 goals",
+     "reason": "Away over 1.5 goals not allowed in a middle game (fav @1.26, table 8 v 3/20)"
+    }
+   ],
+   "mixed": "built"
   }
  }
 }
