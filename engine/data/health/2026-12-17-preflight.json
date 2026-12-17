@@ -1,32 +1,28 @@
 {
- "checkedAt": "2026-12-03T18:00:33Z",
+ "checkedAt": "2026-12-17T18:00:39Z",
  "mode": "preflight",
  "ok": false,
  "problems": [
   {
    "area": "site",
-   "msg": "data-meta.json is stale: last updated 2026-12-02 15:20 GMT (27h ago, limit 8h)"
+   "msg": "data-meta.json is stale: last updated 2026-12-17 03:19 GMT (15h ago, limit 8h)"
   },
   {
    "area": "site",
-   "msg": "fixtures.js is stale: last updated 2026-12-02 15:19 GMT (27h ago, limit 8h)"
+   "msg": "fixtures.js is stale: last updated 2026-12-17 03:19 GMT (15h ago, limit 8h)"
   },
   {
    "area": "site",
-   "msg": "sportybet-odds.js is stale: last updated 2026-12-02 15:19 GMT (27h ago, limit 8h)"
+   "msg": "sportybet-odds.js is stale: last updated 2026-12-17 03:19 GMT (15h ago, limit 8h)"
   },
   {
    "area": "site",
-   "msg": "current-data.js is stale: last updated 2026-12-02 15:20 GMT (27h ago, limit 8h)"
+   "msg": "current-data.js is stale: last updated 2026-12-17 03:19 GMT (15h ago, limit 8h)"
   },
   {
    "area": "actions",
-   "msg": "sportybet-odds.yml failed for its 15:19 GMT slot (https://github.com/OriginalSolution/Predict2u/actions/runs/47137069518)",
+   "msg": "sportybet-odds.yml failed for its 15:19 GMT slot (https://github.com/OriginalSolution/Predict2u/actions/runs/50086675831)",
    "healed": true
-  },
-  {
-   "area": "strategies",
-   "msg": "engine-fav-leagues.yml: python -m engine.pipeline fav --dry-run crashed (exit 1): KeyError: 'data'"
   },
   {
    "area": "strategies",
@@ -36,7 +32,7 @@
  "warnings": [
   {
    "area": "codes",
-   "msg": "2 of 254 published live codes no longer load or have no match left; hidden via dead-codes.json: sportybet FH2WMH (every match has started), footballcom FH2WMH (every match has started)"
+   "msg": "1 of 127 published live codes no longer load or have no match left; hidden via dead-codes.json: betpawa missing (BOOKING_CODE_NOT_FOUND)"
   },
   {
    "area": "strategies",
@@ -65,14 +61,10 @@
   {
    "area": "strategies",
    "msg": "engine-nt-tomorrow.yml: cannot dry-run `engine/vendor/nt_tomorrow.py \"${ARGS[@]}\"` (uses shell variables)"
-  },
-  {
-   "area": "strategies",
-   "msg": "1 picks in 2026-12-04's file kick off before 2026-12-04, i.e. already today (e.g. ['Liverpool v Sunderland AFC (2026-12-03, ah-minus-one.json)'])"
   }
  ],
  "healed": [
-  "hid 2 dead codes on the site (dead-codes.json)",
+  "hid 1 dead codes on the site (dead-codes.json)",
   "re-ran sportybet-odds.yml"
  ],
  "passed": [
@@ -86,7 +78,7 @@
   },
   {
    "area": "code",
-   "msg": "116 engine files compile; 14 engine modules checked for import"
+   "msg": "118 engine files compile; 14 engine modules checked for import"
   },
   {
    "area": "site",
@@ -98,23 +90,23 @@
   },
   {
    "area": "site",
-   "msg": "picks.json fresh (15.8h old)"
+   "msg": "picks.json fresh (19.9h old)"
   },
   {
    "area": "site",
-   "msg": "high_odds.json fresh (1.4h old)"
+   "msg": "high_odds.json fresh (1.7h old)"
   },
   {
    "area": "site",
-   "msg": "hot-picks.json fresh (15.9h old)"
+   "msg": "hot-picks.json fresh (17.9h old)"
   },
   {
    "area": "site",
-   "msg": "record.json fresh (1.4h old)"
+   "msg": "record.json fresh (1.7h old)"
   },
   {
    "area": "site",
-   "msg": "news-hub.json fresh (0.6h old)"
+   "msg": "news-hub.json fresh (0.0h old)"
   },
   {
    "area": "site",
@@ -122,11 +114,11 @@
   },
   {
    "area": "site",
-   "msg": "staked-codes.json fresh (0.6h old)"
+   "msg": "staked-codes.json fresh (0.0h old)"
   },
   {
    "area": "favourites",
-   "msg": "favourites by league: 18 leagues, 32 fixtures on the site"
+   "msg": "favourites by league: 6 leagues, 27 fixtures on the site"
   },
   {
    "area": "actions",
@@ -234,15 +226,19 @@
   },
   {
    "area": "strategies",
-   "msg": "engine-daily.yml: python -m engine.pipeline daily --dry-run ran clean in 68s"
+   "msg": "engine-daily.yml: python -m engine.pipeline daily --dry-run ran clean in 63s"
   },
   {
    "area": "strategies",
-   "msg": "8 favourites picks for 2026-12-04: fields, odds and DC veto all fine"
+   "msg": "15 favourites picks for 2026-12-18: fields, odds and DC veto all fine"
   },
   {
    "area": "strategies",
-   "msg": "engine-morning.yml: python -m engine.pipeline morning --dry-run ran clean in 1s"
+   "msg": "engine-fav-leagues.yml: python -m engine.pipeline fav --dry-run ran clean in 25s"
+  },
+  {
+   "area": "strategies",
+   "msg": "engine-morning.yml: python -m engine.pipeline morning --dry-run ran clean in 13s"
   },
   {
    "area": "strategies",
@@ -266,7 +262,7 @@
   },
   {
    "area": "strategies",
-   "msg": "engine-strategies.yml: python engine/vendor/verzzify_banker.py ran clean in 0s"
+   "msg": "engine-strategies.yml: python engine/vendor/verzzify_banker.py ran clean in 4s"
   },
   {
    "area": "strategies",
@@ -282,11 +278,11 @@
   },
   {
    "area": "strategies",
-   "msg": "engine-strategies.yml: python engine/vendor/share_cards.py /home/runner/work/Predict2u/Predict2u ran clean in 4s"
+   "msg": "engine-strategies.yml: python engine/vendor/share_cards.py /home/runner/work/Predict2u/Predict2u ran clean in 5s"
   },
   {
    "area": "strategies",
-   "msg": "engine-settle.yml: python -m engine.pipeline settle ran clean in 20s"
+   "msg": "engine-settle.yml: python -m engine.pipeline settle ran clean in 36s"
   },
   {
    "area": "strategies",
@@ -298,7 +294,7 @@
   },
   {
    "area": "strategies",
-   "msg": "engine-refresh.yml: python engine/vendor/staked_feed.py /home/runner/work/Predict2u/Predict2u ran clean in 5s"
+   "msg": "engine-refresh.yml: python engine/vendor/staked_feed.py /home/runner/work/Predict2u/Predict2u ran clean in 2s"
   },
   {
    "area": "strategies",
@@ -307,20 +303,12 @@
  ],
  "sections": {
   "codes": {
-   "checked": 254,
+   "checked": 127,
    "dead": [
     {
-     "book": "sportybet",
-     "code": "FH2WMH",
-     "reason": "every match has started",
-     "in": [
-      "home-picks.json"
-     ]
-    },
-    {
-     "book": "footballcom",
-     "code": "FH2WMH",
-     "reason": "every match has started",
+     "book": "betpawa",
+     "code": "missing",
+     "reason": "BOOKING_CODE_NOT_FOUND",
      "in": [
       "home-picks.json"
      ]
@@ -333,27 +321,25 @@
     "workflow": "engine-daily.yml",
     "command": "-m engine.pipeline daily --dry-run",
     "rc": 0,
-    "seconds": 68,
+    "seconds": 63,
     "errors": [],
     "tail": "12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/inject_exempt.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/prune_live.py /home/runner/work/Predict2u/Predict2u\npublish: free-codes mode (p2u-free-mode.js) — nothing flagged or sealed; unsealed nothing\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/high_odds.py /home/runner/work/Predict2u/Predict2u --settle-only\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/split_codes.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/daily_master.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/prune_live.py /home/runner/work/Predict2u/Predict2u\npublish: free-codes mode (p2u-free-mode.js) — nothing flagged or sealed; unsealed nothing\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/build_record.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/share_cards.py /home/runner/work/Predict2u/Predict2u\npublish: Telegram skipped (TELEGRAM_BOT_TOKEN / TELEGRAM_CHANNEL not set)\n"
    },
    {
     "workflow": "engine-fav-leagues.yml",
     "command": "-m engine.pipeline fav --dry-run",
-    "rc": 1,
-    "seconds": 27,
-    "errors": [
-     "KeyError: 'data'"
-    ],
-    "tail": ",'-s','-m','40','-A',UA,u],capture_output=True,text=True).stdout)['data']\n      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^\nKeyError: 'data'\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/home/runner/work/Predict2u/Predict2u/engine/pipeline.py\", line 267, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"/home/runner/work/Predict2u/Predict2u/engine/pipeline.py\", line 238, in main\n    fav(env, days=args.days, dry_run=args.dry_run)\n  File \"/home/runner/work/Predict2u/Predict2u/engine/pipeline.py\", line 183, in fav\n    collect(env, days=days, dry_run=dry_run)\n  File \"/home/runner/work/Predict2u/Predict2u/engine/pipeline.py\", line 46, in collect\n    run([sys.executable, str(VENDOR_DIR / \"scan.py\")], env=env, timeout=300)\n  File \"/home/runner/work/Predict2u/Predict2u/engine/pipeline.py\", line 41, in run\n    return subprocess.run(cmd, env=env, cwd=cwd, timeout=timeout, check=check)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/Predict2u/Predict2u/engine/vendor/scan.py']' returned non-zero exit status 1.\n"
+    "rc": 0,
+    "seconds": 25,
+    "errors": [],
+    "tail": ",\"job\":\"pipeline-fav\",\"kept\":180,\"known\":0,\"script\":\"scan\",\"threshold\":300,\"topDropped\":{},\"ts\":\"2026-12-17T18:02:25Z\"}\nbusy-day: {\"busy\":true,\"capable\":23,\"date\":\"2026-12-19\",\"dropped\":288,\"fixtures\":332,\"fixturesUsed\":332,\"input\":383,\"job\":\"pipeline-fav\",\"kept\":95,\"known\":72,\"script\":\"scan\",\"threshold\":300,\"topDropped\":{\"England Amateur - National League North\":10,\"England Amateur - National League South\":10,\"Italy - Primavera 2\":12,\"Japan - J1 League\":10,\"Spain - Segunda Federacion\":10},\"ts\":\"2026-12-17T18:02:25Z\"}\n685 /home/runner/work/Predict2u/Predict2u/engine/data/sb.json\nthin-pool fallback used: qualified 0, added 0 by loosening non-hard filters only\n0 leagues 0 picks []\nfavLeagues 2026-12-18 leagues 0 picks 0 {'2026-12-17': {'sportybet': ['DR0WA3'], 'footballcom': ['DR0WA3'], 'msport': ['B3XE3PV'], 'betika': ['w9ExZT']}, '2026-12-18': {'sportybet': ['D260D6'], 'footballcom': ['D260D6'], 'msport': ['B3XE3Q9'], 'betika': ['pn6kyF']}}\nfavLeagues: dry run, home-picks.json not written\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/scan.py\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/run.py 2026-12-18 --days 2\ncollect: /home/runner/work/Predict2u/Predict2u/engine/data/2026-12-18.json picks 0\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/fav_leagues.py /home/runner/work/Predict2u/Predict2u --dry-run\n"
    },
    {
     "workflow": "engine-morning.yml",
     "command": "-m engine.pipeline morning --dry-run",
     "rc": 0,
-    "seconds": 1,
+    "seconds": 13,
     "errors": [],
-    "tail": "sb_morning_markets day=2026-12-03 dry_run=True\nupcoming=0 today_eligible=0 skipped=0\npublish: dry-run, not writing home-picks.json\n{\n  \"picked\": 0,\n  \"slips\": 0,\n  \"rejected\": 0\n}\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/sb_morning_markets.py --dry-run\n"
+    "tail": "026-12-19\",\"dropped\":86,\"fixtures\":147,\"fixturesUsed\":332,\"input\":165,\"job\":\"pipeline-morning\",\"kept\":79,\"known\":70,\"script\":\"sb_morning_markets\",\"threshold\":300,\"topDropped\":{\"England - League One\":9,\"England - League Two\":9,\"Italy - Primavera 2\":12,\"Japan - J1 League\":10,\"Spain - Segunda Federacion\":10},\"ts\":\"2026-12-17T18:02:43Z\"}\nupcoming=440 today_eligible=16 skipped=0\n  skip UD Leiria v Porto: started or no event\n  skip Fleetwood Town v Everton: started or no event\n  skip Granada v Athletic Bilbao: started or no event\n  skip Real Avila CF v Real Madrid: started or no event\n  skip Ajax v Getafe: started or no event\n  skip Atalanta v Mjallby AIF: started or no event\n  skip Braga v KF Egnatia Rrogozhine: started or no event\n  skip Crvena Zvezda v Trabzonspor: started or no event\n  skip CS Universitatea Craiova v Copenhagen: started or no event\n  skip FC Midtjylland v HNK Hajduk Split: started or no event\n  skip FC Twente Enschede v FC Kairat Almaty: started or no event\n  skip FK Borac Banja Luka v Riga FC: started or no event\n  skip FK Jablonec v FC Iberia 1999: started or no event\n  skip FK Kauno Zalgiris v Freiburg: started or no event\n  skip Crewe Alexandra v Salford City: started or no event\n  skip Benfica v CD Tondela: started or no event\npublish: dry-run, not writing home-picks.json\n{\n  \"picked\": 0,\n  \"slips\": 0,\n  \"rejected\": 16\n}\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/sb_morning_markets.py --dry-run\n"
    },
    {
     "workflow": "engine-shield.yml",
@@ -361,7 +347,7 @@
     "rc": 1,
     "seconds": 0,
     "errors": [],
-    "tail": "canned=0 DC<1.20 candidates=0\n{\n \"status\": \"failed\",\n \"reason\": \"zero DC candidates\",\n \"date\": \"2026-12-04\",\n \"candidates\": 0,\n \"legs\": 0\n}\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/dc_shield.py --skip-book\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/home/runner/work/Predict2u/Predict2u/engine/pipeline.py\", line 267, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"/home/runner/work/Predict2u/Predict2u/engine/pipeline.py\", line 236, in main\n    shield(env, dry_run=args.dry_run)\n  File \"/home/runner/work/Predict2u/Predict2u/engine/pipeline.py\", line 169, in shield\n    run([sys.executable, str(VENDOR_DIR / \"dc_shield.py\")] + ([\"--skip-book\"] if dry_run else []), env=env, timeout=900, check=True)\n  File \"/home/runner/work/Predict2u/Predict2u/engine/pipeline.py\", line 41, in run\n    return subprocess.run(cmd, env=env, cwd=cwd, timeout=timeout, check=check)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/Predict2u/Predict2u/engine/vendor/dc_shield.py', '--skip-book']' returned non-zero exit status 2.\n"
+    "tail": "canned=0 DC<1.20 candidates=0\n{\n \"status\": \"failed\",\n \"reason\": \"zero DC candidates\",\n \"date\": \"2026-12-18\",\n \"candidates\": 0,\n \"legs\": 0\n}\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/dc_shield.py --skip-book\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/home/runner/work/Predict2u/Predict2u/engine/pipeline.py\", line 267, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"/home/runner/work/Predict2u/Predict2u/engine/pipeline.py\", line 236, in main\n    shield(env, dry_run=args.dry_run)\n  File \"/home/runner/work/Predict2u/Predict2u/engine/pipeline.py\", line 169, in shield\n    run([sys.executable, str(VENDOR_DIR / \"dc_shield.py\")] + ([\"--skip-book\"] if dry_run else []), env=env, timeout=900, check=True)\n  File \"/home/runner/work/Predict2u/Predict2u/engine/pipeline.py\", line 41, in run\n    return subprocess.run(cmd, env=env, cwd=cwd, timeout=timeout, check=check)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/Predict2u/Predict2u/engine/vendor/dc_shield.py', '--skip-book']' returned non-zero exit status 2.\n"
    },
    {
     "workflow": "engine-m1m2.yml",
@@ -385,7 +371,7 @@
     "rc": 0,
     "seconds": 0,
     "errors": [],
-    "tail": "home-picks unchanged\npicks.json unchanged\nhot-picks pruned 3 slips 21 picks\nhigh_odds pruned 5 active 120 history\nremoved 0 changed\n"
+    "tail": "home-picks unchanged\npicks.json unchanged\nhot-picks pruned 2 slips 9 picks\nhigh_odds pruned 8 active 120 history\nmasters marked settled 5\n  drop daily-master 2026-12-06.json day=2026-12-06 (lost)\n  drop daily-master 2026-12-08.json day=2026-12-08 (lost)\n  drop daily-master 2026-12-12.json day=2026-12-12 (lost)\n  drop daily-master 2026-12-14.json day=2026-12-14 (lost)\n  drop daily-master 2026-12-15.json day=2026-12-15 (lost)\nremoved 5 changed\n"
    },
    {
     "workflow": "engine-strategies.yml",
@@ -407,9 +393,9 @@
     "workflow": "engine-strategies.yml",
     "command": "engine/vendor/verzzify_banker.py",
     "rc": 0,
-    "seconds": 0,
+    "seconds": 4,
     "errors": [],
-    "tail": "verzzify scan added 24\nverzzify: candidates 1 packed 0 @0 (dropped 23)\nverzzify: no banker today (would be under 25 without padding)\n"
+    "tail": "busy-day: {\"busy\":false,\"capable\":0,\"date\":\"2026-12-17\",\"dropped\":0,\"fixtures\":0,\"fixturesUsed\":69,\"input\":1,\"job\":\"verzzify_banker\",\"kept\":1,\"known\":0,\"script\":\"verzzify_banker\",\"threshold\":300,\"topDropped\":{},\"ts\":\"2026-12-17T18:02:48Z\"}\nbusy-day: {\"busy\":false,\"capable\":0,\"date\":\"2026-12-18\",\"dropped\":0,\"fixtures\":0,\"fixturesUsed\":139,\"input\":3,\"job\":\"verzzify_banker\",\"kept\":3,\"known\":0,\"script\":\"verzzify_banker\",\"threshold\":300,\"topDropped\":{},\"ts\":\"2026-12-17T18:02:48Z\"}\nbusy-day: {\"busy\":true,\"capable\":0,\"date\":\"2026-12-19\",\"dropped\":0,\"fixtures\":0,\"fixturesUsed\":332,\"input\":17,\"job\":\"verzzify_banker\",\"kept\":17,\"known\":17,\"script\":\"verzzify_banker\",\"threshold\":300,\"topDropped\":{},\"ts\":\"2026-12-17T18:02:48Z\"}\nverzzify scan added 12\nverzzify: candidates 0 packed 0 @0 (dropped 12)\nverzzify: no banker today (would be under 25 without padding)\n"
    },
    {
     "workflow": "engine-strategies.yml",
@@ -433,23 +419,23 @@
     "rc": 0,
     "seconds": 1,
     "errors": [],
-    "tail": "daily master: [('AJ8D6U', '2026-11-07', 'lost', '47/77')]\n"
+    "tail": "daily master: [('AJ8D6U', '2026-11-07', 'lost', '47/77'), ('EBY847', '2026-12-06', 'lost', '2/9'), ('94N6WH', '2026-12-07', 'lost', '1/7'), ('9LYY47', '2026-12-08', 'lost', '4/10'), ('AN1S8G', '2026-12-10', 'lost', '6/10'), ('DD1YN2', '2026-12-11', 'lost', '10/16'), ('D396CL', '2026-12-12', 'lost', '3/7'), ('AFTLSL', '2026-12-14', 'lost', '4/6'), ('8HAD7R', '2026-12-15', 'lost', '4/10'), ('AEQSPT', '2026-12-16', 'lost', '3/10'), ('CNLEJP', '2026-12-17', 'lost', '2/8')]\n"
    },
    {
     "workflow": "engine-strategies.yml",
     "command": "engine/vendor/share_cards.py /home/runner/work/Predict2u/Predict2u",
     "rc": 0,
-    "seconds": 4,
+    "seconds": 5,
     "errors": [],
-    "tail": "share cards 196\n"
+    "tail": "share cards 186\n"
    },
    {
     "workflow": "engine-settle.yml",
     "command": "-m engine.pipeline settle",
     "rc": 0,
-    "seconds": 20,
+    "seconds": 36,
     "errors": [],
-    "tail": "')]\nhome-picks unchanged\npicks.json unchanged\nhot-picks unchanged\nhigh_odds pruned 5 active 120 history\nremoved 0 changed\nrecord wrote settled_slips 861 winRate 18.5 roi 152.7 pending 596 ledger 3315 -> /home/runner/work/Predict2u/Predict2u/engine/data/code-ledger.json\nsettle home-picks.json: 0 updates\nsettle picks.json: 0 updates\nsettle hot-picks.json: 0 updates\nsettle high_odds.json: 0 updates\nsettle staked-codes.json: 0 updates\nsettle 2026-12-04.json: 0 updates\n{\"pending_looked_up\": 920, \"updated\": 0, \"events\": 0}\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/inject_exempt.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/high_odds.py /home/runner/work/Predict2u/Predict2u --settle-only\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/split_codes.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/daily_master.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/prune_live.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/build_record.py /home/runner/work/Predict2u/Predict2u\nfavGuard: ok \n"
+    "tail": "026-12-14.json: 0 updates\nsettle 2026-12-05.json: 0 updates\nsettle 2026-12-17.json: 0 updates\nsettle 2026-12-16.json: 0 updates\nsettle 2026-12-04.json: 0 updates\nsettle 2026-12-07.json: 0 updates\nsettle 2026-12-10.json: 0 updates\nsettle 2026-12-06.json: 0 updates\nsettle 2026-12-12.json: 0 updates\nsettle 2026-12-11.json: 0 updates\nsettle 2026-12-13.json: 0 updates\nsettle 2026-12-09.json: 0 updates\nsettle 2026-12-08.json: 0 updates\nsettle 2026-12-15.json: 0 updates\n{\"pending_looked_up\": 1735, \"updated\": 0, \"events\": 0}\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/inject_exempt.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/high_odds.py /home/runner/work/Predict2u/Predict2u --settle-only\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/split_codes.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/daily_master.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/prune_live.py /home/runner/work/Predict2u/Predict2u\n+ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/Predict2u/Predict2u/engine/vendor/build_record.py /home/runner/work/Predict2u/Predict2u\nfavGuard: ok \n"
    },
    {
     "workflow": "engine-refresh.yml",
@@ -457,7 +443,7 @@
     "rc": 0,
     "seconds": 3,
     "errors": [],
-    "tail": "previews 14 injuries 11 transfers 14 fixtures 2 codes 73 record {'won': 0, 'lost': 13, 'settled': 13, 'pending': 60, 'winRate': 0.0}\nfeed fail ESPN https://www.espn.com/espn/rss/soccer/news no element found: line 1, column 0\n"
+    "tail": "previews 14 injuries 12 transfers 14 fixtures 0 codes 99 record {'won': 0, 'lost': 13, 'settled': 13, 'pending': 86, 'winRate': 0.0}\nfeed fail ESPN https://www.espn.com/espn/rss/soccer/news no element found: line 1, column 0\n"
    },
    {
     "workflow": "engine-refresh.yml",
@@ -471,9 +457,9 @@
     "workflow": "engine-refresh.yml",
     "command": "engine/vendor/staked_feed.py /home/runner/work/Predict2u/Predict2u",
     "rc": 0,
-    "seconds": 5,
+    "seconds": 2,
     "errors": [],
-    "tail": "68 codes 68 with legs\n"
+    "tail": "36 codes 36 with legs\n"
    },
    {
     "workflow": "engine-hot-picks.yml",
