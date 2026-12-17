@@ -1,5 +1,5 @@
 {
- "DATA_UPDATED": "2026-12-17T22:17:00Z",
+ "DATA_UPDATED": "2026-12-17T23:38:19Z",
  "stakeCurrency": "GHS",
  "flatStake": 10.0,
  "note": "Figures use only settled booking codes from our published slips. Pending codes are excluded. ROI assumes a flat GH₵10 stake on every settled code (no cash-out). The same slip booked on several sites is counted once in the headline, and once per site in the by-site table.",
@@ -13,7 +13,7 @@
   "returned": 22158.5,
   "profit": 8928.5,
   "roi": 67.5,
-  "pending": 1264,
+  "pending": 1301,
   "codesSettled": 3715,
   "codesWon": 698,
   "codesLost": 3017
@@ -921,10 +921,10 @@
   }
  ],
  "picks": {
-  "settled": 8438,
-  "won": 6277,
-  "lost": 2161,
-  "winRate": 74.4
+  "settled": 8446,
+  "won": 6276,
+  "lost": 2170,
+  "winRate": 74.3
  },
  "recent": [
   {
@@ -935,7 +935,7 @@
    "kind": "high-odds",
    "odds": 22458.54,
    "status": "lost",
-   "hit": 11,
+   "hit": 10,
    "total": 24,
    "profit": -10.0,
    "legs": [
@@ -1076,8 +1076,8 @@
      "match": "Brighton & Hove Albion U21 v FC Porto B",
      "selection": "Home",
      "odds": 1.82,
-     "result": "won",
-     "score": "2:1"
+     "result": "pending",
+     "score": "0:0"
     },
     {
      "match": "Bengaluru FC v East Bengal FC",
@@ -1153,8 +1153,8 @@
      "match": "Inchicore Athletic FC v Crumlin United FC",
      "selection": "Home",
      "odds": 1.8,
-     "result": "pending",
-     "score": null
+     "result": "lost",
+     "score": "1:1"
     },
     {
      "match": "Zaqatala FK v FK Karvan Yevlakh",
@@ -1272,8 +1272,8 @@
      "match": "Benfica v CD Tondela",
      "selection": "Over 2.5",
      "odds": 1.39,
-     "result": "pending",
-     "score": "2:1"
+     "result": "won",
+     "score": "3:1"
     },
     {
      "match": "AS Roma v UC Albinoleffe",
@@ -1300,8 +1300,8 @@
      "match": "Brighton & Hove Albion U21 v FC Porto B",
      "selection": "Over 2.5",
      "odds": 1.36,
-     "result": "won",
-     "score": "2:1"
+     "result": "pending",
+     "score": "0:0"
     },
     {
      "match": "Kongsvinger IL Toppfotball v HamKam",
@@ -1314,8 +1314,8 @@
      "match": "Wisla Plock v KKS Lech Poznan",
      "selection": "Over 2.5",
      "odds": 1.58,
-     "result": "lost",
-     "score": "1:1"
+     "result": "pending",
+     "score": "0:0"
     },
     {
      "match": "Chanthaburi v Phichit United",
@@ -1369,7 +1369,7 @@
    "kind": "high-odds",
    "odds": 1059.12,
    "status": "lost",
-   "hit": 26,
+   "hit": 27,
    "total": 34,
    "profit": -10.0,
    "legs": [
@@ -1580,8 +1580,8 @@
      "match": "Benfica v CD Tondela",
      "selection": "Over 2.5",
      "odds": 1.39,
-     "result": "pending",
-     "score": "2:1"
+     "result": "won",
+     "score": "3:1"
     },
     {
      "match": "Sepahan SC v Aluminium Arak",
@@ -1621,7 +1621,7 @@
    "kind": "high-odds",
    "odds": 124.36,
    "status": "lost",
-   "hit": 12,
+   "hit": 13,
    "total": 17,
    "profit": -10.0,
    "legs": [
@@ -1664,8 +1664,8 @@
      "match": "Benfica v CD Tondela",
      "selection": "Over 2.5",
      "odds": 1.39,
-     "result": "pending",
-     "score": "2:1"
+     "result": "won",
+     "score": "3:1"
     },
     {
      "match": "Persib Bandung v Johor Darul Tazim FC",
@@ -2006,7 +2006,7 @@
    "kind": "high-odds",
    "odds": 35.88,
    "status": "lost",
-   "hit": 3,
+   "hit": 2,
    "total": 8,
    "profit": -10.0,
    "legs": [
@@ -2056,15 +2056,15 @@
      "match": "Wisla Plock v KKS Lech Poznan",
      "selection": "Over 2.5",
      "odds": 1.58,
-     "result": "lost",
-     "score": "1:1"
+     "result": "pending",
+     "score": "0:0"
     },
     {
      "match": "Wisla Plock v KKS Lech Poznan",
      "selection": "Yes",
      "odds": 1.54,
-     "result": "won",
-     "score": "1:1"
+     "result": "pending",
+     "score": "0:0"
     }
    ]
   },
@@ -4064,7 +4064,7 @@
    "kind": "slip",
    "odds": 360.41,
    "status": "lost",
-   "hit": 1,
+   "hit": 0,
    "total": 31,
    "profit": -10.0,
    "legs": [
@@ -4114,7 +4114,7 @@
      "match": "Chennaiyin FC v Inter Kashi FC",
      "selection": "Over 1.5",
      "odds": 1.16,
-     "result": "won",
+     "result": "pending",
      "score": "2:0"
     },
     {
@@ -6613,7 +6613,7 @@
      "match": "Mohammedan SC Dhaka v City Club",
      "selection": "Over 2.5",
      "odds": 1.58,
-     "result": "won",
+     "result": "pending",
      "score": "3:1"
     },
     {
@@ -6794,7 +6794,7 @@
    "kind": "hot",
    "odds": 221.26,
    "status": "lost",
-   "hit": 1,
+   "hit": 0,
    "total": 28,
    "profit": -10.0,
    "legs": [
@@ -6802,7 +6802,7 @@
      "match": "Jubbah Club v AL Rawdhah",
      "selection": "Over 1.5",
      "odds": 1.33,
-     "result": "won",
+     "result": "pending",
      "score": "0:2"
     },
     {
@@ -6817,7 +6817,7 @@
      "selection": "Over 2.5",
      "odds": 1.35,
      "result": "pending",
-     "score": "3:0"
+     "score": "4:1"
     },
     {
      "match": "Bayern Munich W v FC Barcelona W",
@@ -7013,7 +7013,7 @@
      "selection": "Over 1.5",
      "odds": 1.45,
      "result": "won",
-     "score": "0:2"
+     "score": null
     },
     {
      "match": "Kasimpasa Istanbul v Fenerbahce Istanbul",
@@ -7223,7 +7223,7 @@
      "selection": "Over 1.5",
      "odds": 1.33,
      "result": "won",
-     "score": "0:2"
+     "score": null
     },
     {
      "match": "Kasimpasa Istanbul v Fenerbahce Istanbul",
@@ -7424,7 +7424,7 @@
    "kind": "hot",
    "odds": 4658.26,
    "status": "lost",
-   "hit": 1,
+   "hit": 0,
    "total": 30,
    "profit": -10.0,
    "legs": [
@@ -7432,7 +7432,7 @@
      "match": "Jubbah Club v AL Rawdhah",
      "selection": "Over 1.5",
      "odds": 1.33,
-     "result": "won",
+     "result": "pending",
      "score": "0:2"
     },
     {
@@ -7447,7 +7447,7 @@
      "selection": "Over 2.5",
      "odds": 1.37,
      "result": "pending",
-     "score": "3:0"
+     "score": "4:1"
     },
     {
      "match": "Bayern Munich v FC Barcelona",
