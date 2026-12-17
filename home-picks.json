@@ -1,1 +1,2898 @@
-{"DATA_UPDATED":"2026-12-17T06:01:06Z","date":"2026-12-16","sourceUpdatedAt":"2026-12-16T22:04:55+00:00","leagues":[{"league":"Italy - Serie A","games":485,"favWinPct":52.7,"sample":372,"bands":{"2.01-2.40":{"n":80,"winPct":43.8},"1.20-1.35":{"n":64,"winPct":71.9},"1.36-1.50":{"n":60,"winPct":56.7},"1.51-1.70":{"n":89,"winPct":56.2},"1.71-2.00":{"n":79,"winPct":39.2}},"recentForm":"home win 41%, O2.5 49%","thin":false,"buckets":{"cutoffs":{"balanced":"favourite price >= 2.10 or |pH-pA| < 0.12","drawLow":"draw odds <= 3.64 (bottom third)","drawHigh":"draw odds >= 3.95 (top third)"},"priceSource":"model prices from goals for/against","sample":425,"balance":[{"key":"bal","label":"Balanced","n":229,"home":33,"draw":27,"away":41,"fav":42,"o25":48,"u25":52,"o35":20,"u35":80,"btts":49,"dc1X":59,"dcX2":67,"dc12":73,"enough":true,"strong":[{"market":"o15","rate":70},{"market":"u35","rate":80}]},{"key":"unbal","label":"Unbalanced","n":196,"home":50,"draw":22,"away":28,"fav":63,"o25":53,"u25":47,"o35":30,"u35":70,"btts":47,"dc1X":72,"dcX2":50,"dc12":78,"enough":true,"strong":[{"market":"o15","rate":79}]}],"drawOdds":[{"key":"lowD","label":"Low draw odds","n":142,"home":31,"draw":30,"away":39,"fav":42,"o25":48,"u25":52,"o35":21,"u35":79,"btts":53,"dc1X":61,"dcX2":69,"dc12":70,"enough":true,"strong":[{"market":"o15","rate":76},{"market":"u35","rate":79}]},{"key":"highD","label":"High draw odds","n":142,"home":54,"draw":20,"away":26,"fav":63,"o25":58,"u25":42,"o35":33,"u35":67,"btts":53,"dc1X":74,"dcX2":46,"dc12":80,"enough":true,"strong":[{"market":"o15","rate":80}]}],"combos":[{"key":"bal+lowD","label":"Balanced + Low draw odds","n":125,"home":30,"draw":30,"away":40,"fav":39,"o25":47,"u25":53,"o35":20,"u35":80,"btts":53,"dc1X":60,"dcX2":70,"dc12":70,"enough":true,"strong":[{"market":"o15","rate":74},{"market":"u35","rate":80}]},{"key":"bal+highD","label":"Balanced + High draw odds","n":19,"home":37,"draw":32,"away":32,"fav":42,"o25":58,"u25":42,"o35":37,"u35":63,"btts":68,"dc1X":68,"dcX2":63,"dc12":68,"enough":false,"strong":[]},{"key":"unbal+lowD","label":"Unbalanced + Low draw odds","n":17,"home":41,"draw":29,"away":29,"fav":59,"o25":53,"u25":47,"o35":29,"u35":71,"btts":53,"dc1X":71,"dcX2":59,"dc12":71,"enough":false,"strong":[]},{"key":"unbal+highD","label":"Unbalanced + High draw odds","n":123,"home":56,"draw":19,"away":25,"fav":67,"o25":58,"u25":42,"o35":32,"u35":68,"btts":50,"dc1X":75,"dcX2":44,"dc12":81,"enough":true,"strong":[{"market":"o15","rate":80}]}]},"qualifies":true,"qualifyingBands":[{"band":"2.01-2.40","n":80,"market":"under 3.5","rate":0.762},{"band":"1.20-1.35","n":64,"market":"favourite to win","rate":0.719},{"band":"1.51-1.70","n":89,"market":"under 3.5","rate":0.708},{"band":"1.71-2.00","n":79,"market":"under 3.5","rate":0.785},{"band":"Balanced","n":229,"market":"o15","rate":0.7,"bucket":true},{"band":"Unbalanced","n":196,"market":"o15","rate":0.79,"bucket":true},{"band":"Low draw odds","n":142,"market":"o15","rate":0.76,"bucket":true},{"band":"High draw odds","n":142,"market":"o15","rate":0.8,"bucket":true}],"fixtures":[{"match":"Frosinone v Lazio","ko":"2026-12-18 17:30","eventId":"sr:match:71945492","status":"pick","reason":null},{"match":"Lecce v Inter","ko":"2026-12-18 19:45","eventId":"sr:match:71945496","status":"pick","reason":null}],"reason":null,"picks":[{"eventId":"sr:match:71945492","match":"Frosinone v Lazio","selection":"Over 1.5","market":"Total goals","odds":1.1,"ko":"17:30","date":"2026-12-18","strategy":"draw-odds","bucket":"highD"},{"eventId":"sr:match:71945496","match":"Lecce v Inter","selection":"Over 1.5","market":"Total goals","odds":1.12,"ko":"19:45","date":"2026-12-18","strategy":"balance+draw-odds","bucket":"unbal+highD"}],"status":"pick"},{"league":"International Clubs - UEFA Conference League","games":721,"favWinPct":45.5,"sample":189,"bands":{"1.51-1.70":{"n":40,"winPct":45.0},"1.20-1.35":{"n":31,"winPct":35.5},"2.01-2.40":{"n":52,"winPct":44.2},"1.36-1.50":{"n":28,"winPct":46.4},"1.71-2.00":{"n":38,"winPct":55.3}},"recentForm":"home win 48%, O2.5 56%","thin":false,"buckets":{"cutoffs":{"balanced":"favourite price >= 2.10 or |pH-pA| < 0.12","drawLow":"draw odds <= 3.94 (bottom third)","drawHigh":"draw odds >= 4.42 (top third)"},"priceSource":"model prices from goals for/against","sample":218,"balance":[{"key":"bal","label":"Balanced","n":118,"home":42,"draw":22,"away":36,"fav":38,"o25":56,"u25":44,"o35":31,"u35":70,"btts":55,"dc1X":64,"dcX2":58,"dc12":78,"enough":true,"strong":[{"market":"o15","rate":81}]},{"key":"unbal","label":"Unbalanced","n":100,"home":54,"draw":21,"away":25,"fav":57,"o25":54,"u25":46,"o35":32,"u35":68,"btts":52,"dc1X":75,"dcX2":46,"dc12":79,"enough":true,"strong":[{"market":"o15","rate":75}]}],"drawOdds":[{"key":"lowD","label":"Low draw odds","n":73,"home":40,"draw":25,"away":36,"fav":42,"o25":51,"u25":49,"o35":27,"u35":73,"btts":49,"dc1X":64,"dcX2":60,"dc12":75,"enough":true,"strong":[{"market":"o15","rate":74},{"market":"u35","rate":73}]},{"key":"highD","label":"High draw odds","n":73,"home":53,"draw":18,"away":29,"fav":55,"o25":56,"u25":44,"o35":33,"u35":67,"btts":56,"dc1X":71,"dcX2":47,"dc12":82,"enough":true,"strong":[{"market":"o15","rate":81}]}],"combos":[{"key":"bal+lowD","label":"Balanced + Low draw odds","n":62,"home":39,"draw":26,"away":36,"fav":37,"o25":53,"u25":47,"o35":26,"u35":74,"btts":53,"dc1X":64,"dcX2":61,"dc12":74,"enough":true,"strong":[{"market":"o15","rate":79},{"market":"u35","rate":74}]},{"key":"bal+highD","label":"Balanced + High draw odds","n":19,"home":42,"draw":21,"away":37,"fav":32,"o25":58,"u25":42,"o35":32,"u35":68,"btts":63,"dc1X":63,"dcX2":58,"dc12":79,"enough":false,"strong":[]},{"key":"unbal+lowD","label":"Unbalanced + Low draw odds","n":11,"home":46,"draw":18,"away":36,"fav":73,"o25":36,"u25":64,"o35":36,"u35":64,"btts":27,"dc1X":64,"dcX2":55,"dc12":82,"enough":false,"strong":[]},{"key":"unbal+highD","label":"Unbalanced + High draw odds","n":54,"home":57,"draw":17,"away":26,"fav":63,"o25":56,"u25":44,"o35":33,"u35":67,"btts":54,"dc1X":74,"dcX2":43,"dc12":83,"enough":true,"strong":[{"market":"o15","rate":80}]}]},"qualifies":true,"qualifyingBands":[{"band":"1.51-1.70","n":40,"market":"under 3.5","rate":0.7},{"band":"2.01-2.40","n":52,"market":"under 3.5","rate":0.731},{"band":"1.36-1.50","n":28,"market":"under 3.5","rate":0.75},{"band":"1.71-2.00","n":38,"market":"under 3.5","rate":0.737},{"band":"Balanced","n":118,"market":"o15","rate":0.81,"bucket":true},{"band":"Unbalanced","n":100,"market":"o15","rate":0.75,"bucket":true},{"band":"Low draw odds","n":73,"market":"o15","rate":0.74,"bucket":true},{"band":"High draw odds","n":73,"market":"o15","rate":0.81,"bucket":true}],"fixtures":[{"match":"Ajax v Getafe","ko":"2026-12-17 20:00","eventId":"sr:match:74173384","status":"pick","reason":null},{"match":"Atalanta v Mjallby AIF","ko":"2026-12-17 20:00","eventId":"sr:match:74173388","status":"pick","reason":null},{"match":"Braga v KF Egnatia Rrogozhine","ko":"2026-12-17 20:00","eventId":"sr:match:74173416","status":"no pick","reason":"kicked off or no SportyBet price"},{"match":"Crvena Zvezda v Trabzonspor","ko":"2026-12-17 20:00","eventId":"sr:match:74173400","status":"pick","reason":null},{"match":"CS Universitatea Craiova v Copenhagen","ko":"2026-12-17 20:00","eventId":"sr:match:74173418","status":"no pick","reason":"kicked off or no SportyBet price"},{"match":"FC Midtjylland v HNK Hajduk Split","ko":"2026-12-17 20:00","eventId":"sr:match:74173392","status":"no pick","reason":"kicked off or no SportyBet price"},{"match":"FC Twente Enschede v FC Kairat Almaty","ko":"2026-12-17 20:00","eventId":"sr:match:74173396","status":"no pick","reason":"kicked off or no SportyBet price"},{"match":"FK Borac Banja Luka v Riga FC","ko":"2026-12-17 20:00","eventId":"sr:match:74173398","status":"no pick","reason":"kicked off or no SportyBet price"},{"match":"FK Jablonec v FC Iberia 1999","ko":"2026-12-17 20:00","eventId":"sr:match:74173402","status":"no pick","reason":"kicked off or no SportyBet price"},{"match":"FK Kauno Zalgiris v Freiburg","ko":"2026-12-17 20:00","eventId":"sr:match:74173404","status":"no pick","reason":"kicked off or no SportyBet price"}],"reason":null,"picks":[{"eventId":"sr:match:74173400","match":"Crvena Zvezda v Trabzonspor","selection":"Over 1.5","market":"Total goals","odds":1.19,"ko":"20:00","date":"2026-12-17","strategy":"balance","bucket":"bal"},{"eventId":"sr:match:74173388","match":"Atalanta v Mjallby AIF","selection":"Over 1.5","market":"Total goals","odds":1.1,"ko":"20:00","date":"2026-12-17","strategy":"balance","bucket":"bal"},{"eventId":"sr:match:74173384","match":"Ajax v Getafe","selection":"Over 1.5","market":"Total goals","odds":1.17,"ko":"20:00","date":"2026-12-17","strategy":"draw-odds","bucket":"highD"}],"status":"pick"},{"league":"Germany - Bundesliga","games":386,"favWinPct":53.5,"sample":282,"bands":{"1.20-1.35":{"n":58,"winPct":67.2},"1.36-1.50":{"n":49,"winPct":65.3},"1.51-1.70":{"n":60,"winPct":51.7},"1.71-2.00":{"n":59,"winPct":45.8},"2.01-2.40":{"n":56,"winPct":39.3}},"recentForm":"home win 45%, O2.5 65%","thin":false,"buckets":{"cutoffs":{"balanced":"favourite price >= 2.10 or |pH-pA| < 0.12","drawLow":"draw odds <= 4.31 (bottom third)","drawHigh":"draw odds >= 4.78 (top third)"},"priceSource":"model prices from goals for/against","sample":330,"balance":[{"key":"bal","label":"Balanced","n":145,"home":37,"draw":32,"away":31,"fav":42,"o25":60,"u25":40,"o35":37,"u35":63,"btts":65,"dc1X":69,"dcX2":63,"dc12":68,"enough":true,"strong":[{"market":"o15","rate":81}]},{"key":"unbal","label":"Unbalanced","n":185,"home":51,"draw":20,"away":30,"fav":59,"o25":66,"u25":34,"o35":46,"u35":54,"btts":60,"dc1X":70,"dcX2":49,"dc12":80,"enough":true,"strong":[{"market":"o15","rate":84}]}],"drawOdds":[{"key":"lowD","label":"Low draw odds","n":111,"home":36,"draw":31,"away":33,"fav":43,"o25":62,"u25":38,"o35":40,"u35":60,"btts":65,"dc1X":67,"dcX2":64,"dc12":69,"enough":true,"strong":[{"market":"o15","rate":85}]},{"key":"highD","label":"High draw odds","n":110,"home":53,"draw":20,"away":27,"fav":62,"o25":70,"u25":30,"o35":50,"u35":50,"btts":62,"dc1X":73,"dcX2":47,"dc12":80,"enough":true,"strong":[{"market":"o15","rate":86},{"market":"o25","rate":70}]}],"combos":[{"key":"bal+lowD","label":"Balanced + Low draw odds","n":88,"home":35,"draw":33,"away":32,"fav":44,"o25":61,"u25":39,"o35":38,"u35":62,"btts":65,"dc1X":68,"dcX2":65,"dc12":67,"enough":true,"strong":[{"market":"o15","rate":84}]},{"key":"bal+highD","label":"Balanced + High draw odds","n":11,"home":46,"draw":9,"away":46,"fav":36,"o25":73,"u25":27,"o35":36,"u35":64,"btts":64,"dc1X":55,"dcX2":55,"dc12":91,"enough":false,"strong":[]},{"key":"unbal+lowD","label":"Unbalanced + Low draw odds","n":23,"home":39,"draw":22,"away":39,"fav":39,"o25":65,"u25":35,"o35":52,"u35":48,"btts":65,"dc1X":61,"dcX2":61,"dc12":78,"enough":true,"strong":[{"market":"o15","rate":87}]},{"key":"unbal+highD","label":"Unbalanced + High draw odds","n":99,"home":54,"draw":21,"away":25,"fav":65,"o25":70,"u25":30,"o35":52,"u35":48,"btts":62,"dc1X":75,"dcX2":46,"dc12":79,"enough":true,"strong":[{"market":"o15","rate":87}]}]},"qualifies":true,"qualifyingBands":[{"band":"1.20-1.35","n":58,"market":"over 2.5","rate":0.759},{"band":"1.51-1.70","n":60,"market":"under 3.5","rate":0.7},{"band":"Balanced","n":145,"market":"o15","rate":0.81,"bucket":true},{"band":"Unbalanced","n":185,"market":"o15","rate":0.84,"bucket":true},{"band":"Low draw odds","n":111,"market":"o15","rate":0.85,"bucket":true},{"band":"High draw odds","n":110,"market":"o15","rate":0.86,"bucket":true}],"fixtures":[{"match":"Bayern Munich v Werder Bremen","ko":"2026-12-18 19:30","eventId":"sr:match:72513382","status":"no pick","reason":"top-5 v top-5 / bottom-3 v bottom-3 (1 v 5/18)"}],"reason":"no fixture passed: top-5 v top-5 / bottom-3 v bottom-3 (1 v 5/18)","picks":[],"status":"no pick"},{"league":"France - Coupe de France","games":398,"favWinPct":52.0,"sample":25,"bands":{"2.01-2.40":{"n":25,"winPct":52.0}},"recentForm":"home win 36%, O2.5 78%","thin":true,"qualifies":true,"qualifyingBands":[{"band":"2.01-2.40","n":25,"market":"over 2.5","rate":0.88}],"fixtures":[{"match":"Nice v Toulouse","ko":"2026-12-18 17:00","eventId":"sr:match:76735536","status":"no pick","reason":"no favourite-band or bucket market >=70% (n>=20) with team support (e.g. Over 2.5 (fav games): team 50%/80% H2H 33%)"},{"match":"Nimes v AS Cannes","ko":"2026-12-18 17:00","eventId":"sr:match:76735544","status":"no pick","reason":"no favourite-band or bucket market >=70% (n>=20) with team support (e.g. Over 2.5 (fav games): team 70%/50% H2H 33%)"},{"match":"Reims v FC Rouen","ko":"2026-12-18 17:00","eventId":"sr:match:76735578","status":"no pick","reason":"no favourite-band or bucket market >=70% (n>=20) with team support"},{"match":"Aviron Bayonnais FC v Angers","ko":"2026-12-18 19:45","eventId":"sr:match:76735554","status":"no pick","reason":"no favourite-band or bucket market >=70% (n>=20) with team support"},{"match":"Clermont Foot v Red Star FC","ko":"2026-12-18 19:45","eventId":"sr:match:76735550","status":"no pick","reason":"no favourite-band or bucket market >=70% (n>=20) with team support (e.g. Over 2.5 (fav games): team 10%/60% H2H 50%)"},{"match":"FC Versailles 78 v Nantes","ko":"2026-12-18 19:45","eventId":"sr:match:76735558","status":"no pick","reason":"kicked off or no SportyBet price"},{"match":"Stade Bordelais v Lorient","ko":"2026-12-18 19:45","eventId":"sr:match:76735560","status":"no pick","reason":"insufficient team form"},{"match":"US Oberlauterbach v Strasbourg","ko":"2026-12-18 19:45","eventId":"sr:match:76735588","status":"no pick","reason":"insufficient team form"},{"match":"CA Pontarlier v Saint-Etienne","ko":"2026-12-18 20:00","eventId":"sr:match:76735540","status":"no pick","reason":"no favourite-band or bucket market >=70% (n>=20) with team support"}],"reason":"no fixture passed: insufficient team form; kicked off or no SportyBet price; no favourite-band or bucket market >=70% (n>=20) with team support","picks":[],"status":"no pick"},{"league":"Spain - Copa del Rey","games":197,"favWinPct":60.0,"sample":10,"bands":{"2.01-2.40":{"n":8,"winPct":62.5},"1.71-2.00":{"n":1,"winPct":0.0},"1.36-1.50":{"n":1,"winPct":100.0}},"recentForm":"home win 32%, O2.5 69%","thin":true,"qualifies":false,"qualifyingBands":[],"fixtures":[{"match":"Cadiz v Sporting Gijon","ko":"2026-12-17 18:00","eventId":"sr:match:77140704","status":"no pick","reason":"no favourite-band or bucket market >=70% (n>=20) with team support"},{"match":"FC Andorra v Tenerife CD","ko":"2026-12-17 18:00","eventId":"sr:match:77140706","status":"no pick","reason":"no favourite-band or bucket market >=70% (n>=20) with team support"},{"match":"Granada v Athletic Bilbao","ko":"2026-12-17 20:00","eventId":"sr:match:77140700","status":"no pick","reason":"no favourite-band or bucket market >=70% (n>=20) with team support"},{"match":"Real Avila CF v Real Madrid","ko":"2026-12-17 20:00","eventId":"sr:match:77140682","status":"no pick","reason":"no favourite-band or bucket market >=70% (n>=20) with team support"}],"reason":"favourites don't reach 70% in any price band with 20+ games","picks":[],"status":"no pick"},{"league":"England - EFL Cup","games":177,"favWinPct":42.9,"sample":7,"bands":{"2.01-2.40":{"n":5,"winPct":20.0},"1.36-1.50":{"n":2,"winPct":100.0}},"recentForm":"home win 51%, O2.5 68%","thin":true,"qualifies":false,"qualifyingBands":[],"fixtures":[{"match":"Fleetwood Town v Everton","ko":"2026-12-17 20:00","eventId":"sr:match:76196436","status":"no pick","reason":"no favourite-band or bucket market >=70% (n>=20) with team support"}],"reason":"favourites don't reach 70% in any price band with 20+ games","picks":[],"status":"no pick"}],"picks":[{"date":"2026-12-17","ko":"14:45","league":"Saudi Arabia - Saudi Pro League","match":"Al-Riyadh SC v Al-Ittihad Club","market":"Total goals","selection":"Over 1.5","odds":1.17,"confidence":0.803,"leagueFavRate":0.828,"sample":379,"case":"Saudi Arabia - Saudi Pro League: unbalanced games (model prices 4.46/4.46/1.81) -> this market hit 83% over 379 games (PPG proxy, 3 season(s)); fav price 1.54 (1X2 5.5/4.6/1.54); table 12 v 4/18; team support: Al-Riyadh SC home 70% of 10, Al-Ittihad Club away 80% of 10; H2H 83% of 6. Risk: away favourite; short single-leg price, mainly adds safety","result":"pending","eventId":"sr:match:76638966","marketId":"18","specifier":"total=1.5","outcomeId":"12","thinSample":false,"strategy":"balance","bucket":"unbal","table":"12 v 4/18","x12":"5.5/4.6/1.54","matchup":"mismatch","strictGate":"gate31: price 1.17 < 1.20 (bump rule: needs a 1.20+ stronger line)","hist":{"implied":85.5,"band":"1.15-1.30","market":"Over 1.5","site":{"rate":79,"n":195},"siteAll":{"rate":82,"n":251},"league":{"rate":83,"n":379},"edge":-2.5}},{"date":"2026-12-17","ko":"11:30","league":"India - Indian Super League","match":"Mumbai City v Mohun Bagan Super Giant","market":"Total goals","selection":"Over 1.5","odds":1.24,"confidence":0.795,"leagueFavRate":0.828,"sample":116,"case":"India - Indian Super League: balanced games (model prices 3.31/3.76/2.31) -> this market hit 83% over 116 games (PPG proxy, 3 season(s)); fav price 1.69 (1X2 4.6/3.8/1.69); table 11 v 1/13; team support: Mumbai City home 60% of 10, Mohun Bagan Super Giant away 60% of 10; H2H 83% of 6. Risk: away favourite; short single-leg price, mainly adds safety","result":"pending","eventId":"sr:match:75110564","marketId":"18","specifier":"total=1.5","outcomeId":"12","thinSample":false,"strategy":"balance","bucket":"bal","table":"11 v 1/13","x12":"4.6/3.8/1.69","matchup":"mismatch","strictGate":"gate31: STRICT: no stats","hist":{"implied":80.6,"band":"1.15-1.30","market":"Over 1.5","site":{"rate":79,"n":195},"siteAll":{"rate":82,"n":251},"league":{"rate":83,"n":116},"edge":2.4}},{"date":"2026-12-17","ko":"20:00","league":"International Clubs - UEFA Conference League","match":"Ajax v Getafe","market":"Total goals","selection":"Over 1.5","odds":1.17,"confidence":0.67,"leagueFavRate":0.808,"sample":73,"case":"International Clubs - UEFA Conference League: high draw odds games (model prices 1.37/7.0/7.74) -> this market hit 81% over 73 games (PPG proxy, 2 season(s)); fav price 1.47 (1X2 1.47/5.22/6.83); table 11 v 31/36; team support: Ajax home 90% of 10, Getafe away 70% of 10; H2H 100% of 2. Risk: short single-leg price, mainly adds safety","result":"pending","eventId":"sr:match:74173384","marketId":"18","specifier":"total=1.5","outcomeId":"12","thinSample":false,"strategy":"draw-odds","bucket":"highD","table":"11 v 31/36","x12":"1.47/5.22/6.83","matchup":"mismatch","strictGate":"gate31: price 1.17 < 1.20 (bump rule: needs a 1.20+ stronger line)","hist":{"implied":85.5,"band":"1.15-1.30","market":"Over 1.5","site":{"rate":79,"n":195},"siteAll":{"rate":82,"n":251},"league":{"rate":81,"n":73},"edge":-4.5}},{"date":"2026-12-17","ko":"20:00","league":"International Clubs - UEFA Conference League","match":"FC Twente Enschede v FC Kairat Almaty","market":"Total goals","selection":"Over 1.5","odds":1.1,"confidence":0.67,"leagueFavRate":0.808,"sample":73,"case":"International Clubs - UEFA Conference League: high draw odds games (model prices 1.26/7.95/12.18) -> this market hit 81% over 73 games (PPG proxy, 2 season(s)); fav price 1.17 (1X2 1.17/9.14/17.14); table 3 v 27/36; team support: FC Twente Enschede home 70% of 10, FC Kairat Almaty away 70% of 10; H2H 0% of 0. Risk: short single-leg price, mainly adds safety","result":"pending","eventId":"sr:match:74173396","marketId":"18","specifier":"total=1.5","outcomeId":"12","thinSample":false,"strategy":"draw-odds","bucket":"highD","table":"3 v 27/36","x12":"1.17/9.14/17.14","matchup":"mismatch","strictGate":"gate31: price 1.1 < 1.20 (bump rule: needs a 1.20+ stronger line)","hist":{"implied":90.9,"band":"1.00-1.15","market":"Over 1.5","site":{"rate":96,"n":50},"siteAll":{"rate":82,"n":251},"league":{"rate":81,"n":73},"edge":-9.9}},{"date":"2026-12-17","ko":"20:00","league":"International Clubs - UEFA Conference League","match":"FK Kauno Zalgiris v Freiburg","market":"Total goals","selection":"Over 1.5","odds":1.17,"confidence":0.67,"leagueFavRate":0.808,"sample":73,"case":"International Clubs - UEFA Conference League: high draw odds games (model prices 8.7/6.43/1.37) -> this market hit 81% over 73 games (PPG proxy, 2 season(s)); fav price 1.25 (1X2 13.14/7.07/1.25); table 36 v 14/36; team support: FK Kauno Zalgiris home 70% of 10, Freiburg away 80% of 10; H2H 0% of 0. Risk: away favourite; short single-leg price, mainly adds safety","result":"pending","eventId":"sr:match:74173404","marketId":"18","specifier":"total=1.5","outcomeId":"12","thinSample":false,"strategy":"draw-odds","bucket":"highD","table":"36 v 14/36","x12":"13.14/7.07/1.25","matchup":"mismatch","strictGate":"gate31: price 1.17 < 1.20 (bump rule: needs a 1.20+ stronger line)","hist":{"implied":85.5,"band":"1.15-1.30","market":"Over 1.5","site":{"rate":79,"n":195},"siteAll":{"rate":82,"n":251},"league":{"rate":81,"n":73},"edge":-4.5}}],"slips":[{"name":"Safe slip (low risk)","totalOdds":2.18,"legs":[{"date":"2026-12-17","ko":"14:45","match":"Al-Riyadh SC v Al-Ittihad Club","market":"Total goals","selection":"Over 1.5","odds":1.17,"eventId":"sr:match:76638966","marketId":"18","specifier":"total=1.5","outcomeId":"12"},{"date":"2026-12-17","ko":"11:30","match":"Mumbai City v Mohun Bagan Super Giant","market":"Total goals","selection":"Over 1.5","odds":1.24,"eventId":"sr:match:75110564","marketId":"18","specifier":"total=1.5","outcomeId":"12"},{"date":"2026-12-17","ko":"20:00","match":"Ajax v Getafe","market":"Total goals","selection":"Over 1.5","odds":1.17,"eventId":"sr:match:74173384","marketId":"18","specifier":"total=1.5","outcomeId":"12"},{"date":"2026-12-17","ko":"20:00","match":"FC Twente Enschede v FC Kairat Almaty","market":"Total goals","selection":"Over 1.5","odds":1.1,"eventId":"sr:match:74173396","marketId":"18","specifier":"total=1.5","outcomeId":"12"},{"date":"2026-12-17","ko":"20:00","match":"FK Kauno Zalgiris v Freiburg","market":"Total goals","selection":"Over 1.5","odds":1.17,"eventId":"sr:match:74173404","marketId":"18","specifier":"total=1.5","outcomeId":"12"}],"codes":{"sportybet":"B6K618","msport":"B3XCHRG","betika":"QxYhKf","footballcom":"B6K618","betpawa":null},"risk":"safe","banker":false,"strategy":"safe risk · 5 strongest open picks · target odds 2.0-5.0","bookOdds":{"sportybet":2.18,"msport":2.22,"betika":2.09,"footballcom":2.18},"bookPicks":{"sportybet":5,"msport":5,"betika":5,"footballcom":5},"bookNotes":{"betpawa":"could not book"},"bookedAt":"2026-12-16T22:01:33+00:00","bookStatus":"ok"},{"name":"DC Shield Goals","totalOdds":142.57,"legs":[{"eventId":"sr:match:73078930","match":"Kahrabaa Ismailia v Dayrout","league":"2. Division A","date":"2026-12-17","ko":"12:30","market":"Over/Under","selection":"Over 1.5","odds":1.27,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:76638962","match":"Al Hilal SFC v Abha Club","league":"Saudi Pro League","date":"2026-12-17","ko":"16:00","market":"Over/Under","selection":"Over 2.5","odds":1.29,"marketId":"18","specifier":"total=2.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:74090566","match":"Dong A Thanh Hoa v Hanoi FC","league":"V-League 1","date":"2026-12-17","ko":"10:00","market":"Over/Under","selection":"Over 1.5","odds":1.22,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:76365916","match":"Chanthaburi v Phichit United","league":"FA Cup","date":"2026-12-17","ko":"11:00","market":"Over/Under","selection":"Over 1.5","odds":1.17,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:75240804","match":"Sabah Masazir v Sumgayit FK","league":"Premier League","date":"2026-12-17","ko":"11:00","market":"Over/Under","selection":"Over 1.5","odds":1.1,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:75110564","match":"Mumbai City v Mohun Bagan Super Giant","league":"Indian Super League","date":"2026-12-17","ko":"11:30","market":"Over/Under","selection":"Over 1.5","odds":1.24,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:74846746","match":"Shan United v Port FC","league":"ASEAN Club Championship","date":"2026-12-17","ko":"11:30","market":"Over/Under","selection":"Over 2.5","odds":1.22,"marketId":"18","specifier":"total=2.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:73576780","match":"Dewa United v Adhyaksa Farmel FC","league":"Super League","date":"2026-12-17","ko":"12:00","market":"Over/Under","selection":"Over 1.5","odds":1.13,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:72597100","match":"Persib Bandung v Johor Darul Tazim FC","league":"ASEAN Club Championship","date":"2026-12-17","ko":"12:00","market":"Over/Under","selection":"Over 2.5","odds":1.44,"marketId":"18","specifier":"total=2.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:111111114792218","match":"Naivas v Nairobi City Stars FC","league":"Super League","date":"2026-12-17","ko":"12:00","market":"Over/Under","selection":"Over 1.5","odds":1.37,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:74090570","match":"Cong An Ha Noi FC v Hai Phong FC","league":"V-League 1","date":"2026-12-17","ko":"12:15","market":"Over/Under","selection":"Over 1.5","odds":1.16,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:74058210","match":"Cape Town City FC v Pretoria University FC","league":"Championship","date":"2026-12-17","ko":"13:30","market":"Over/Under","selection":"Over 1.5","odds":1.35,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:75240810","match":"Qarabag v FK Kapaz","league":"Premier League","date":"2026-12-17","ko":"14:30","market":"Over/Under","selection":"Over 1.5","odds":1.19,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:76638966","match":"Al-Riyadh SC v Al-Ittihad Club","league":"Saudi Pro League","date":"2026-12-17","ko":"14:45","market":"Over/Under","selection":"Over 1.5","odds":1.17,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:74057018","match":"Gor Mahia FC v Ulinzi Stars FC","league":"Premier League","date":"2026-12-17","ko":"16:00","market":"Over/Under","selection":"Over 1.5","odds":1.35,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:76341602","match":"Excelsior ´31 v NEC Nijmegen","league":"KNVB beker","date":"2026-12-17","ko":"17:45","market":"Over/Under","selection":"Over 1.5","odds":1.03,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:75024642","match":"CD Pamplona v CD Cantolagua","league":"Tercera Federacion, Group 15","date":"2026-12-17","ko":"18:00","market":"Over/Under","selection":"Over 1.5","odds":1.18,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:77106942","match":"UD Leiria v Porto","league":"Taca de Portugal","date":"2026-12-17","ko":"19:00","market":"Over/Under","selection":"Over 1.5","odds":1.17,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:76196436","match":"Fleetwood Town v Everton","league":"EFL Cup","date":"2026-12-17","ko":"20:00","market":"Over/Under","selection":"Over 1.5","odds":1.2,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:77140682","match":"Real Avila CF v Real Madrid","league":"Copa del Rey","date":"2026-12-17","ko":"20:00","market":"Over/Under","selection":"Over 1.5","odds":1.03,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:74173384","match":"Ajax v Getafe","league":"UEFA Conference League","date":"2026-12-17","ko":"20:00","market":"Over/Under","selection":"Over 1.5","odds":1.17,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:74173388","match":"Atalanta v Mjallby AIF","league":"UEFA Conference League","date":"2026-12-17","ko":"20:00","market":"Over/Under","selection":"Over 1.5","odds":1.1,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:74173416","match":"Braga v KF Egnatia Rrogozhine","league":"UEFA Conference League","date":"2026-12-17","ko":"20:00","market":"Over/Under","selection":"Over 1.5","odds":1.16,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:74173392","match":"FC Midtjylland v HNK Hajduk Split","league":"UEFA Conference League","date":"2026-12-17","ko":"20:00","market":"Over/Under","selection":"Over 1.5","odds":1.22,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:74173396","match":"FC Twente Enschede v FC Kairat Almaty","league":"UEFA Conference League","date":"2026-12-17","ko":"20:00","market":"Over/Under","selection":"Over 1.5","odds":1.1,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:74173402","match":"FK Jablonec v FC Iberia 1999","league":"UEFA Conference League","date":"2026-12-17","ko":"20:00","market":"Over/Under","selection":"Over 1.5","odds":1.21,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:74173404","match":"FK Kauno Zalgiris v Freiburg","league":"UEFA Conference League","date":"2026-12-17","ko":"20:00","market":"Over/Under","selection":"Over 1.5","odds":1.17,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"},{"eventId":"sr:match:77106898","match":"Benfica v CD Tondela","league":"Taca de Portugal","date":"2026-12-17","ko":"20:45","market":"Over/Under","selection":"Over 1.5","odds":1.12,"marketId":"18","specifier":"total=1.5","outcomeId":"12","result":"pending"}],"codes":{"sportybet":"B43YVX","msport":"B3XCK2V","betika":"EJfrCp","footballcom":"B43YVX"},"bookOdds":{"sportybet":142.57,"msport":106.48,"betika":45.07,"footballcom":138.28},"bookPicks":{"sportybet":1,"msport":1,"betika":1,"footballcom":1},"bookNotes":{"booking_failures":{"betpawa":"missing"}},"risk":"safe","strategy":"DC Shield Goals","bookedAt":"2026-12-16T22:04:55+00:00","bookStatus":"ok","targetDate":"2026-12-17"}],"homeCode":{"bookedAt":"2026-12-16T22:01:33+00:00","codes":[{"sportybet":"9A43U3","totalOdds":2.86,"legs":6,"link":"https://www.sportybet.com/gh/?shareCode=9A43U3","matches":["sr:match:76638966","sr:match:75110564","sr:match:74173384","sr:match:74173396","sr:match:74173404","sr:match:77702234"]}],"status":"ok","msport":[{"msport":"B3XCHPW","totalOdds":2.22,"legs":5,"of":6,"matches":["sr:match:76638966","sr:match:75110564","sr:match:74173384","sr:match:74173396","sr:match:74173404"],"link":"https://www.msport.com/gh/?shareCode=B3XCHPW"}],"betika":[{"betika":"pELGse","totalOdds":2.68,"legs":6,"of":6,"link":"https://betika.com/en-gh/share/pELGse","matches":["sr:match:74173384","sr:match:74173396","sr:match:74173404","sr:match:75110564","sr:match:76638966","sr:match:77702234"]}],"footballcom":[{"footballcom":"9A43U3","totalOdds":2.86,"legs":6,"of":6,"link":"https://www.football.com/gh/?shareCode=9A43U3","matches":["sr:match:76638966","sr:match:75110564","sr:match:74173384","sr:match:74173396","sr:match:74173404","sr:match:77702234"]}],"betpawa":[],"byMarket":{"Over 1.5":{"full":{"legKey":["sr:match:74173384:12","sr:match:74173396:12","sr:match:74173404:12","sr:match:75110564:12","sr:match:76638966:12"],"totalOdds":2.18,"bookedAt":"2026-12-16T22:01:33+00:00","picks":[{"eventId":"sr:match:76638966","match":"Al-Riyadh SC v Al-Ittihad Club","league":"Saudi Arabia - Saudi Pro League","date":"2026-12-17","ko":"14:45","selection":"Over 1.5","odds":1.17,"rate":0.828,"n":379},{"eventId":"sr:match:75110564","match":"Mumbai City v Mohun Bagan Super Giant","league":"India - Indian Super League","date":"2026-12-17","ko":"11:30","selection":"Over 1.5","odds":1.24,"rate":0.828,"n":116},{"eventId":"sr:match:74173384","match":"Ajax v Getafe","league":"International Clubs - UEFA Conference League","date":"2026-12-17","ko":"20:00","selection":"Over 1.5","odds":1.17,"rate":0.808,"n":73},{"eventId":"sr:match:74173396","match":"FC Twente Enschede v FC Kairat Almaty","league":"International Clubs - UEFA Conference League","date":"2026-12-17","ko":"20:00","selection":"Over 1.5","odds":1.1,"rate":0.808,"n":73},{"eventId":"sr:match:74173404","match":"FK Kauno Zalgiris v Freiburg","league":"International Clubs - UEFA Conference League","date":"2026-12-17","ko":"20:00","selection":"Over 1.5","odds":1.17,"rate":0.808,"n":73}],"sportybet":{"code":"B6K618","totalOdds":2.18,"legs":5,"of":5},"msport":{"code":"B3XCHSJ","totalOdds":2.22,"legs":5,"of":5},"betika":{"code":"h264zX","totalOdds":2.09,"legs":5,"of":5},"footballcom":{"code":"B6K618","totalOdds":2.18,"legs":5,"of":5}}}},"dayMasters":{"2026-12-17":{"date":"2026-12-17","label":"Favourites of the day","name":"Favourites · 2026-12-17","legs":1,"of":3,"totalOdds":1.17,"parts":1,"codes":{"sportybet":[{"code":"DR0WA3","totalOdds":1.17,"legs":1,"link":"https://www.sportybet.com/gh/?shareCode=DR0WA3","matches":["sr:match:74173384"]}],"footballcom":[{"code":"DR0WA3","totalOdds":1.17,"legs":1,"link":"https://www.football.com/gh/?shareCode=DR0WA3","matches":["sr:match:74173384"]}],"msport":[{"code":"B3XE3PV","totalOdds":1.17,"legs":1,"link":"https://www.msport.com/gh/?shareCode=B3XE3PV","matches":["sr:match:74173384"]}],"betika":[{"code":"w9ExZT","totalOdds":1.16,"legs":1,"link":"https://betika.com/en-gh/share/w9ExZT","matches":["sr:match:74173384"]}]},"picks":[{"eventId":"sr:match:74173384","match":"Ajax v Getafe","league":"International Clubs - UEFA Conference League","date":"2026-12-17","ko":"20:00","selection":"Over 1.5","odds":1.17,"marketId":"18","specifier":"total=1.5","outcomeId":"12","confidence":0.67}],"dropped":[{"match":"Crvena Zvezda v Trabzonspor","selection":"Over 1.5","reason":"failed site rules","odds":1.19},{"match":"Atalanta v Mjallby AIF","selection":"Over 1.5","reason":"failed site rules","odds":1.1}],"bookedAt":"2026-12-17T06:01:06+00:00","meetsFloor":false,"note":"1 of 3 picks still open (rest kicked off / vetoed); combined odds 1.17."},"2026-12-18":{"date":"2026-12-18","label":"Favourites of the day","name":"Favourites · 2026-12-18","legs":1,"of":2,"totalOdds":1.12,"parts":1,"codes":{"sportybet":[{"code":"D260D6","totalOdds":1.12,"legs":1,"link":"https://www.sportybet.com/gh/?shareCode=D260D6","matches":["sr:match:71945496"]}],"footballcom":[{"code":"D260D6","totalOdds":1.12,"legs":1,"link":"https://www.football.com/gh/?shareCode=D260D6","matches":["sr:match:71945496"]}],"msport":[{"code":"B3XE3Q9","totalOdds":1.12,"legs":1,"link":"https://www.msport.com/gh/?shareCode=B3XE3Q9","matches":["sr:match:71945496"]}],"betika":[{"code":"pn6kyF","totalOdds":1.13,"legs":1,"link":"https://betika.com/en-gh/share/pn6kyF","matches":["sr:match:71945496"]}]},"picks":[{"eventId":"sr:match:71945496","match":"Lecce v Inter","league":"Italy - Serie A","date":"2026-12-18","ko":"19:45","selection":"Over 1.5","odds":1.12,"marketId":"18","specifier":"total=1.5","outcomeId":"12","confidence":0.773}],"dropped":[{"match":"Frosinone v Lazio","selection":"Over 1.5","reason":"failed site rules","odds":1.1}],"bookedAt":"2026-12-17T06:01:06+00:00","meetsFloor":false,"note":"1 of 2 picks still open (rest kicked off / vetoed); combined odds 1.12."}}}}
+{
+ "DATA_UPDATED": "2026-12-17T07:01:25Z",
+ "date": "2026-12-16",
+ "sourceUpdatedAt": "2026-12-16T22:04:55+00:00",
+ "leagues": [
+  {
+   "league": "Italy - Serie A",
+   "games": 485,
+   "favWinPct": 52.7,
+   "sample": 372,
+   "bands": {
+    "2.01-2.40": {
+     "n": 80,
+     "winPct": 43.8
+    },
+    "1.20-1.35": {
+     "n": 64,
+     "winPct": 71.9
+    },
+    "1.36-1.50": {
+     "n": 60,
+     "winPct": 56.7
+    },
+    "1.51-1.70": {
+     "n": 89,
+     "winPct": 56.2
+    },
+    "1.71-2.00": {
+     "n": 79,
+     "winPct": 39.2
+    }
+   },
+   "recentForm": "home win 41%, O2.5 49%",
+   "thin": false,
+   "buckets": {
+    "cutoffs": {
+     "balanced": "favourite price >= 2.10 or |pH-pA| < 0.12",
+     "drawLow": "draw odds <= 3.64 (bottom third)",
+     "drawHigh": "draw odds >= 3.95 (top third)"
+    },
+    "priceSource": "model prices from goals for/against",
+    "sample": 425,
+    "balance": [
+     {
+      "key": "bal",
+      "label": "Balanced",
+      "n": 229,
+      "home": 33,
+      "draw": 27,
+      "away": 41,
+      "fav": 42,
+      "o25": 48,
+      "u25": 52,
+      "o35": 20,
+      "u35": 80,
+      "btts": 49,
+      "dc1X": 59,
+      "dcX2": 67,
+      "dc12": 73,
+      "enough": true,
+      "strong": [
+       {
+        "market": "o15",
+        "rate": 70
+       },
+       {
+        "market": "u35",
+        "rate": 80
+       }
+      ]
+     },
+     {
+      "key": "unbal",
+      "label": "Unbalanced",
+      "n": 196,
+      "home": 50,
+      "draw": 22,
+      "away": 28,
+      "fav": 63,
+      "o25": 53,
+      "u25": 47,
+      "o35": 30,
+      "u35": 70,
+      "btts": 47,
+      "dc1X": 72,
+      "dcX2": 50,
+      "dc12": 78,
+      "enough": true,
+      "strong": [
+       {
+        "market": "o15",
+        "rate": 79
+       }
+      ]
+     }
+    ],
+    "drawOdds": [
+     {
+      "key": "lowD",
+      "label": "Low draw odds",
+      "n": 142,
+      "home": 31,
+      "draw": 30,
+      "away": 39,
+      "fav": 42,
+      "o25": 48,
+      "u25": 52,
+      "o35": 21,
+      "u35": 79,
+      "btts": 53,
+      "dc1X": 61,
+      "dcX2": 69,
+      "dc12": 70,
+      "enough": true,
+      "strong": [
+       {
+        "market": "o15",
+        "rate": 76
+       },
+       {
+        "market": "u35",
+        "rate": 79
+       }
+      ]
+     },
+     {
+      "key": "highD",
+      "label": "High draw odds",
+      "n": 142,
+      "home": 54,
+      "draw": 20,
+      "away": 26,
+      "fav": 63,
+      "o25": 58,
+      "u25": 42,
+      "o35": 33,
+      "u35": 67,
+      "btts": 53,
+      "dc1X": 74,
+      "dcX2": 46,
+      "dc12": 80,
+      "enough": true,
+      "strong": [
+       {
+        "market": "o15",
+        "rate": 80
+       }
+      ]
+     }
+    ],
+    "combos": [
+     {
+      "key": "bal+lowD",
+      "label": "Balanced + Low draw odds",
+      "n": 125,
+      "home": 30,
+      "draw": 30,
+      "away": 40,
+      "fav": 39,
+      "o25": 47,
+      "u25": 53,
+      "o35": 20,
+      "u35": 80,
+      "btts": 53,
+      "dc1X": 60,
+      "dcX2": 70,
+      "dc12": 70,
+      "enough": true,
+      "strong": [
+       {
+        "market": "o15",
+        "rate": 74
+       },
+       {
+        "market": "u35",
+        "rate": 80
+       }
+      ]
+     },
+     {
+      "key": "bal+highD",
+      "label": "Balanced + High draw odds",
+      "n": 19,
+      "home": 37,
+      "draw": 32,
+      "away": 32,
+      "fav": 42,
+      "o25": 58,
+      "u25": 42,
+      "o35": 37,
+      "u35": 63,
+      "btts": 68,
+      "dc1X": 68,
+      "dcX2": 63,
+      "dc12": 68,
+      "enough": false,
+      "strong": []
+     },
+     {
+      "key": "unbal+lowD",
+      "label": "Unbalanced + Low draw odds",
+      "n": 17,
+      "home": 41,
+      "draw": 29,
+      "away": 29,
+      "fav": 59,
+      "o25": 53,
+      "u25": 47,
+      "o35": 29,
+      "u35": 71,
+      "btts": 53,
+      "dc1X": 71,
+      "dcX2": 59,
+      "dc12": 71,
+      "enough": false,
+      "strong": []
+     },
+     {
+      "key": "unbal+highD",
+      "label": "Unbalanced + High draw odds",
+      "n": 123,
+      "home": 56,
+      "draw": 19,
+      "away": 25,
+      "fav": 67,
+      "o25": 58,
+      "u25": 42,
+      "o35": 32,
+      "u35": 68,
+      "btts": 50,
+      "dc1X": 75,
+      "dcX2": 44,
+      "dc12": 81,
+      "enough": true,
+      "strong": [
+       {
+        "market": "o15",
+        "rate": 80
+       }
+      ]
+     }
+    ]
+   },
+   "qualifies": true,
+   "qualifyingBands": [
+    {
+     "band": "2.01-2.40",
+     "n": 80,
+     "market": "under 3.5",
+     "rate": 0.762
+    },
+    {
+     "band": "1.20-1.35",
+     "n": 64,
+     "market": "favourite to win",
+     "rate": 0.719
+    },
+    {
+     "band": "1.51-1.70",
+     "n": 89,
+     "market": "under 3.5",
+     "rate": 0.708
+    },
+    {
+     "band": "1.71-2.00",
+     "n": 79,
+     "market": "under 3.5",
+     "rate": 0.785
+    },
+    {
+     "band": "Balanced",
+     "n": 229,
+     "market": "o15",
+     "rate": 0.7,
+     "bucket": true
+    },
+    {
+     "band": "Unbalanced",
+     "n": 196,
+     "market": "o15",
+     "rate": 0.79,
+     "bucket": true
+    },
+    {
+     "band": "Low draw odds",
+     "n": 142,
+     "market": "o15",
+     "rate": 0.76,
+     "bucket": true
+    },
+    {
+     "band": "High draw odds",
+     "n": 142,
+     "market": "o15",
+     "rate": 0.8,
+     "bucket": true
+    }
+   ],
+   "fixtures": [
+    {
+     "match": "Frosinone v Lazio",
+     "ko": "2026-12-18 17:30",
+     "eventId": "sr:match:71945492",
+     "status": "pick",
+     "reason": null
+    },
+    {
+     "match": "Lecce v Inter",
+     "ko": "2026-12-18 19:45",
+     "eventId": "sr:match:71945496",
+     "status": "pick",
+     "reason": null
+    }
+   ],
+   "reason": null,
+   "picks": [
+    {
+     "eventId": "sr:match:71945492",
+     "match": "Frosinone v Lazio",
+     "selection": "Over 1.5",
+     "market": "Total goals",
+     "odds": 1.1,
+     "ko": "17:30",
+     "date": "2026-12-18",
+     "strategy": "draw-odds",
+     "bucket": "highD"
+    },
+    {
+     "eventId": "sr:match:71945496",
+     "match": "Lecce v Inter",
+     "selection": "Over 1.5",
+     "market": "Total goals",
+     "odds": 1.12,
+     "ko": "19:45",
+     "date": "2026-12-18",
+     "strategy": "balance+draw-odds",
+     "bucket": "unbal+highD"
+    }
+   ],
+   "status": "pick"
+  },
+  {
+   "league": "International Clubs - UEFA Conference League",
+   "games": 721,
+   "favWinPct": 45.5,
+   "sample": 189,
+   "bands": {
+    "1.51-1.70": {
+     "n": 40,
+     "winPct": 45.0
+    },
+    "1.20-1.35": {
+     "n": 31,
+     "winPct": 35.5
+    },
+    "2.01-2.40": {
+     "n": 52,
+     "winPct": 44.2
+    },
+    "1.36-1.50": {
+     "n": 28,
+     "winPct": 46.4
+    },
+    "1.71-2.00": {
+     "n": 38,
+     "winPct": 55.3
+    }
+   },
+   "recentForm": "home win 48%, O2.5 56%",
+   "thin": false,
+   "buckets": {
+    "cutoffs": {
+     "balanced": "favourite price >= 2.10 or |pH-pA| < 0.12",
+     "drawLow": "draw odds <= 3.94 (bottom third)",
+     "drawHigh": "draw odds >= 4.42 (top third)"
+    },
+    "priceSource": "model prices from goals for/against",
+    "sample": 218,
+    "balance": [
+     {
+      "key": "bal",
+      "label": "Balanced",
+      "n": 118,
+      "home": 42,
+      "draw": 22,
+      "away": 36,
+      "fav": 38,
+      "o25": 56,
+      "u25": 44,
+      "o35": 31,
+      "u35": 70,
+      "btts": 55,
+      "dc1X": 64,
+      "dcX2": 58,
+      "dc12": 78,
+      "enough": true,
+      "strong": [
+       {
+        "market": "o15",
+        "rate": 81
+       }
+      ]
+     },
+     {
+      "key": "unbal",
+      "label": "Unbalanced",
+      "n": 100,
+      "home": 54,
+      "draw": 21,
+      "away": 25,
+      "fav": 57,
+      "o25": 54,
+      "u25": 46,
+      "o35": 32,
+      "u35": 68,
+      "btts": 52,
+      "dc1X": 75,
+      "dcX2": 46,
+      "dc12": 79,
+      "enough": true,
+      "strong": [
+       {
+        "market": "o15",
+        "rate": 75
+       }
+      ]
+     }
+    ],
+    "drawOdds": [
+     {
+      "key": "lowD",
+      "label": "Low draw odds",
+      "n": 73,
+      "home": 40,
+      "draw": 25,
+      "away": 36,
+      "fav": 42,
+      "o25": 51,
+      "u25": 49,
+      "o35": 27,
+      "u35": 73,
+      "btts": 49,
+      "dc1X": 64,
+      "dcX2": 60,
+      "dc12": 75,
+      "enough": true,
+      "strong": [
+       {
+        "market": "o15",
+        "rate": 74
+       },
+       {
+        "market": "u35",
+        "rate": 73
+       }
+      ]
+     },
+     {
+      "key": "highD",
+      "label": "High draw odds",
+      "n": 73,
+      "home": 53,
+      "draw": 18,
+      "away": 29,
+      "fav": 55,
+      "o25": 56,
+      "u25": 44,
+      "o35": 33,
+      "u35": 67,
+      "btts": 56,
+      "dc1X": 71,
+      "dcX2": 47,
+      "dc12": 82,
+      "enough": true,
+      "strong": [
+       {
+        "market": "o15",
+        "rate": 81
+       }
+      ]
+     }
+    ],
+    "combos": [
+     {
+      "key": "bal+lowD",
+      "label": "Balanced + Low draw odds",
+      "n": 62,
+      "home": 39,
+      "draw": 26,
+      "away": 36,
+      "fav": 37,
+      "o25": 53,
+      "u25": 47,
+      "o35": 26,
+      "u35": 74,
+      "btts": 53,
+      "dc1X": 64,
+      "dcX2": 61,
+      "dc12": 74,
+      "enough": true,
+      "strong": [
+       {
+        "market": "o15",
+        "rate": 79
+       },
+       {
+        "market": "u35",
+        "rate": 74
+       }
+      ]
+     },
+     {
+      "key": "bal+highD",
+      "label": "Balanced + High draw odds",
+      "n": 19,
+      "home": 42,
+      "draw": 21,
+      "away": 37,
+      "fav": 32,
+      "o25": 58,
+      "u25": 42,
+      "o35": 32,
+      "u35": 68,
+      "btts": 63,
+      "dc1X": 63,
+      "dcX2": 58,
+      "dc12": 79,
+      "enough": false,
+      "strong": []
+     },
+     {
+      "key": "unbal+lowD",
+      "label": "Unbalanced + Low draw odds",
+      "n": 11,
+      "home": 46,
+      "draw": 18,
+      "away": 36,
+      "fav": 73,
+      "o25": 36,
+      "u25": 64,
+      "o35": 36,
+      "u35": 64,
+      "btts": 27,
+      "dc1X": 64,
+      "dcX2": 55,
+      "dc12": 82,
+      "enough": false,
+      "strong": []
+     },
+     {
+      "key": "unbal+highD",
+      "label": "Unbalanced + High draw odds",
+      "n": 54,
+      "home": 57,
+      "draw": 17,
+      "away": 26,
+      "fav": 63,
+      "o25": 56,
+      "u25": 44,
+      "o35": 33,
+      "u35": 67,
+      "btts": 54,
+      "dc1X": 74,
+      "dcX2": 43,
+      "dc12": 83,
+      "enough": true,
+      "strong": [
+       {
+        "market": "o15",
+        "rate": 80
+       }
+      ]
+     }
+    ]
+   },
+   "qualifies": true,
+   "qualifyingBands": [
+    {
+     "band": "1.51-1.70",
+     "n": 40,
+     "market": "under 3.5",
+     "rate": 0.7
+    },
+    {
+     "band": "2.01-2.40",
+     "n": 52,
+     "market": "under 3.5",
+     "rate": 0.731
+    },
+    {
+     "band": "1.36-1.50",
+     "n": 28,
+     "market": "under 3.5",
+     "rate": 0.75
+    },
+    {
+     "band": "1.71-2.00",
+     "n": 38,
+     "market": "under 3.5",
+     "rate": 0.737
+    },
+    {
+     "band": "Balanced",
+     "n": 118,
+     "market": "o15",
+     "rate": 0.81,
+     "bucket": true
+    },
+    {
+     "band": "Unbalanced",
+     "n": 100,
+     "market": "o15",
+     "rate": 0.75,
+     "bucket": true
+    },
+    {
+     "band": "Low draw odds",
+     "n": 73,
+     "market": "o15",
+     "rate": 0.74,
+     "bucket": true
+    },
+    {
+     "band": "High draw odds",
+     "n": 73,
+     "market": "o15",
+     "rate": 0.81,
+     "bucket": true
+    }
+   ],
+   "fixtures": [
+    {
+     "match": "Ajax v Getafe",
+     "ko": "2026-12-17 20:00",
+     "eventId": "sr:match:74173384",
+     "status": "pick",
+     "reason": null
+    },
+    {
+     "match": "Atalanta v Mjallby AIF",
+     "ko": "2026-12-17 20:00",
+     "eventId": "sr:match:74173388",
+     "status": "pick",
+     "reason": null
+    },
+    {
+     "match": "Braga v KF Egnatia Rrogozhine",
+     "ko": "2026-12-17 20:00",
+     "eventId": "sr:match:74173416",
+     "status": "no pick",
+     "reason": "kicked off or no SportyBet price"
+    },
+    {
+     "match": "Crvena Zvezda v Trabzonspor",
+     "ko": "2026-12-17 20:00",
+     "eventId": "sr:match:74173400",
+     "status": "pick",
+     "reason": null
+    },
+    {
+     "match": "CS Universitatea Craiova v Copenhagen",
+     "ko": "2026-12-17 20:00",
+     "eventId": "sr:match:74173418",
+     "status": "no pick",
+     "reason": "kicked off or no SportyBet price"
+    },
+    {
+     "match": "FC Midtjylland v HNK Hajduk Split",
+     "ko": "2026-12-17 20:00",
+     "eventId": "sr:match:74173392",
+     "status": "no pick",
+     "reason": "kicked off or no SportyBet price"
+    },
+    {
+     "match": "FC Twente Enschede v FC Kairat Almaty",
+     "ko": "2026-12-17 20:00",
+     "eventId": "sr:match:74173396",
+     "status": "no pick",
+     "reason": "kicked off or no SportyBet price"
+    },
+    {
+     "match": "FK Borac Banja Luka v Riga FC",
+     "ko": "2026-12-17 20:00",
+     "eventId": "sr:match:74173398",
+     "status": "no pick",
+     "reason": "kicked off or no SportyBet price"
+    },
+    {
+     "match": "FK Jablonec v FC Iberia 1999",
+     "ko": "2026-12-17 20:00",
+     "eventId": "sr:match:74173402",
+     "status": "no pick",
+     "reason": "kicked off or no SportyBet price"
+    },
+    {
+     "match": "FK Kauno Zalgiris v Freiburg",
+     "ko": "2026-12-17 20:00",
+     "eventId": "sr:match:74173404",
+     "status": "no pick",
+     "reason": "kicked off or no SportyBet price"
+    }
+   ],
+   "reason": null,
+   "picks": [
+    {
+     "eventId": "sr:match:74173400",
+     "match": "Crvena Zvezda v Trabzonspor",
+     "selection": "Over 1.5",
+     "market": "Total goals",
+     "odds": 1.19,
+     "ko": "20:00",
+     "date": "2026-12-17",
+     "strategy": "balance",
+     "bucket": "bal"
+    },
+    {
+     "eventId": "sr:match:74173388",
+     "match": "Atalanta v Mjallby AIF",
+     "selection": "Over 1.5",
+     "market": "Total goals",
+     "odds": 1.1,
+     "ko": "20:00",
+     "date": "2026-12-17",
+     "strategy": "balance",
+     "bucket": "bal"
+    },
+    {
+     "eventId": "sr:match:74173384",
+     "match": "Ajax v Getafe",
+     "selection": "Over 1.5",
+     "market": "Total goals",
+     "odds": 1.17,
+     "ko": "20:00",
+     "date": "2026-12-17",
+     "strategy": "draw-odds",
+     "bucket": "highD"
+    }
+   ],
+   "status": "pick"
+  },
+  {
+   "league": "Germany - Bundesliga",
+   "games": 386,
+   "favWinPct": 53.5,
+   "sample": 282,
+   "bands": {
+    "1.20-1.35": {
+     "n": 58,
+     "winPct": 67.2
+    },
+    "1.36-1.50": {
+     "n": 49,
+     "winPct": 65.3
+    },
+    "1.51-1.70": {
+     "n": 60,
+     "winPct": 51.7
+    },
+    "1.71-2.00": {
+     "n": 59,
+     "winPct": 45.8
+    },
+    "2.01-2.40": {
+     "n": 56,
+     "winPct": 39.3
+    }
+   },
+   "recentForm": "home win 45%, O2.5 65%",
+   "thin": false,
+   "buckets": {
+    "cutoffs": {
+     "balanced": "favourite price >= 2.10 or |pH-pA| < 0.12",
+     "drawLow": "draw odds <= 4.31 (bottom third)",
+     "drawHigh": "draw odds >= 4.78 (top third)"
+    },
+    "priceSource": "model prices from goals for/against",
+    "sample": 330,
+    "balance": [
+     {
+      "key": "bal",
+      "label": "Balanced",
+      "n": 145,
+      "home": 37,
+      "draw": 32,
+      "away": 31,
+      "fav": 42,
+      "o25": 60,
+      "u25": 40,
+      "o35": 37,
+      "u35": 63,
+      "btts": 65,
+      "dc1X": 69,
+      "dcX2": 63,
+      "dc12": 68,
+      "enough": true,
+      "strong": [
+       {
+        "market": "o15",
+        "rate": 81
+       }
+      ]
+     },
+     {
+      "key": "unbal",
+      "label": "Unbalanced",
+      "n": 185,
+      "home": 51,
+      "draw": 20,
+      "away": 30,
+      "fav": 59,
+      "o25": 66,
+      "u25": 34,
+      "o35": 46,
+      "u35": 54,
+      "btts": 60,
+      "dc1X": 70,
+      "dcX2": 49,
+      "dc12": 80,
+      "enough": true,
+      "strong": [
+       {
+        "market": "o15",
+        "rate": 84
+       }
+      ]
+     }
+    ],
+    "drawOdds": [
+     {
+      "key": "lowD",
+      "label": "Low draw odds",
+      "n": 111,
+      "home": 36,
+      "draw": 31,
+      "away": 33,
+      "fav": 43,
+      "o25": 62,
+      "u25": 38,
+      "o35": 40,
+      "u35": 60,
+      "btts": 65,
+      "dc1X": 67,
+      "dcX2": 64,
+      "dc12": 69,
+      "enough": true,
+      "strong": [
+       {
+        "market": "o15",
+        "rate": 85
+       }
+      ]
+     },
+     {
+      "key": "highD",
+      "label": "High draw odds",
+      "n": 110,
+      "home": 53,
+      "draw": 20,
+      "away": 27,
+      "fav": 62,
+      "o25": 70,
+      "u25": 30,
+      "o35": 50,
+      "u35": 50,
+      "btts": 62,
+      "dc1X": 73,
+      "dcX2": 47,
+      "dc12": 80,
+      "enough": true,
+      "strong": [
+       {
+        "market": "o15",
+        "rate": 86
+       },
+       {
+        "market": "o25",
+        "rate": 70
+       }
+      ]
+     }
+    ],
+    "combos": [
+     {
+      "key": "bal+lowD",
+      "label": "Balanced + Low draw odds",
+      "n": 88,
+      "home": 35,
+      "draw": 33,
+      "away": 32,
+      "fav": 44,
+      "o25": 61,
+      "u25": 39,
+      "o35": 38,
+      "u35": 62,
+      "btts": 65,
+      "dc1X": 68,
+      "dcX2": 65,
+      "dc12": 67,
+      "enough": true,
+      "strong": [
+       {
+        "market": "o15",
+        "rate": 84
+       }
+      ]
+     },
+     {
+      "key": "bal+highD",
+      "label": "Balanced + High draw odds",
+      "n": 11,
+      "home": 46,
+      "draw": 9,
+      "away": 46,
+      "fav": 36,
+      "o25": 73,
+      "u25": 27,
+      "o35": 36,
+      "u35": 64,
+      "btts": 64,
+      "dc1X": 55,
+      "dcX2": 55,
+      "dc12": 91,
+      "enough": false,
+      "strong": []
+     },
+     {
+      "key": "unbal+lowD",
+      "label": "Unbalanced + Low draw odds",
+      "n": 23,
+      "home": 39,
+      "draw": 22,
+      "away": 39,
+      "fav": 39,
+      "o25": 65,
+      "u25": 35,
+      "o35": 52,
+      "u35": 48,
+      "btts": 65,
+      "dc1X": 61,
+      "dcX2": 61,
+      "dc12": 78,
+      "enough": true,
+      "strong": [
+       {
+        "market": "o15",
+        "rate": 87
+       }
+      ]
+     },
+     {
+      "key": "unbal+highD",
+      "label": "Unbalanced + High draw odds",
+      "n": 99,
+      "home": 54,
+      "draw": 21,
+      "away": 25,
+      "fav": 65,
+      "o25": 70,
+      "u25": 30,
+      "o35": 52,
+      "u35": 48,
+      "btts": 62,
+      "dc1X": 75,
+      "dcX2": 46,
+      "dc12": 79,
+      "enough": true,
+      "strong": [
+       {
+        "market": "o15",
+        "rate": 87
+       }
+      ]
+     }
+    ]
+   },
+   "qualifies": true,
+   "qualifyingBands": [
+    {
+     "band": "1.20-1.35",
+     "n": 58,
+     "market": "over 2.5",
+     "rate": 0.759
+    },
+    {
+     "band": "1.51-1.70",
+     "n": 60,
+     "market": "under 3.5",
+     "rate": 0.7
+    },
+    {
+     "band": "Balanced",
+     "n": 145,
+     "market": "o15",
+     "rate": 0.81,
+     "bucket": true
+    },
+    {
+     "band": "Unbalanced",
+     "n": 185,
+     "market": "o15",
+     "rate": 0.84,
+     "bucket": true
+    },
+    {
+     "band": "Low draw odds",
+     "n": 111,
+     "market": "o15",
+     "rate": 0.85,
+     "bucket": true
+    },
+    {
+     "band": "High draw odds",
+     "n": 110,
+     "market": "o15",
+     "rate": 0.86,
+     "bucket": true
+    }
+   ],
+   "fixtures": [
+    {
+     "match": "Bayern Munich v Werder Bremen",
+     "ko": "2026-12-18 19:30",
+     "eventId": "sr:match:72513382",
+     "status": "no pick",
+     "reason": "top-5 v top-5 / bottom-3 v bottom-3 (1 v 5/18)"
+    }
+   ],
+   "reason": "no fixture passed: top-5 v top-5 / bottom-3 v bottom-3 (1 v 5/18)",
+   "picks": [],
+   "status": "no pick"
+  },
+  {
+   "league": "France - Coupe de France",
+   "games": 398,
+   "favWinPct": 52.0,
+   "sample": 25,
+   "bands": {
+    "2.01-2.40": {
+     "n": 25,
+     "winPct": 52.0
+    }
+   },
+   "recentForm": "home win 36%, O2.5 78%",
+   "thin": true,
+   "qualifies": true,
+   "qualifyingBands": [
+    {
+     "band": "2.01-2.40",
+     "n": 25,
+     "market": "over 2.5",
+     "rate": 0.88
+    }
+   ],
+   "fixtures": [
+    {
+     "match": "Nice v Toulouse",
+     "ko": "2026-12-18 17:00",
+     "eventId": "sr:match:76735536",
+     "status": "no pick",
+     "reason": "no favourite-band or bucket market >=70% (n>=20) with team support (e.g. Over 2.5 (fav games): team 50%/80% H2H 33%)"
+    },
+    {
+     "match": "Nimes v AS Cannes",
+     "ko": "2026-12-18 17:00",
+     "eventId": "sr:match:76735544",
+     "status": "no pick",
+     "reason": "no favourite-band or bucket market >=70% (n>=20) with team support (e.g. Over 2.5 (fav games): team 70%/50% H2H 33%)"
+    },
+    {
+     "match": "Reims v FC Rouen",
+     "ko": "2026-12-18 17:00",
+     "eventId": "sr:match:76735578",
+     "status": "no pick",
+     "reason": "no favourite-band or bucket market >=70% (n>=20) with team support"
+    },
+    {
+     "match": "Aviron Bayonnais FC v Angers",
+     "ko": "2026-12-18 19:45",
+     "eventId": "sr:match:76735554",
+     "status": "no pick",
+     "reason": "no favourite-band or bucket market >=70% (n>=20) with team support"
+    },
+    {
+     "match": "Clermont Foot v Red Star FC",
+     "ko": "2026-12-18 19:45",
+     "eventId": "sr:match:76735550",
+     "status": "no pick",
+     "reason": "no favourite-band or bucket market >=70% (n>=20) with team support (e.g. Over 2.5 (fav games): team 10%/60% H2H 50%)"
+    },
+    {
+     "match": "FC Versailles 78 v Nantes",
+     "ko": "2026-12-18 19:45",
+     "eventId": "sr:match:76735558",
+     "status": "no pick",
+     "reason": "kicked off or no SportyBet price"
+    },
+    {
+     "match": "Stade Bordelais v Lorient",
+     "ko": "2026-12-18 19:45",
+     "eventId": "sr:match:76735560",
+     "status": "no pick",
+     "reason": "insufficient team form"
+    },
+    {
+     "match": "US Oberlauterbach v Strasbourg",
+     "ko": "2026-12-18 19:45",
+     "eventId": "sr:match:76735588",
+     "status": "no pick",
+     "reason": "insufficient team form"
+    },
+    {
+     "match": "CA Pontarlier v Saint-Etienne",
+     "ko": "2026-12-18 20:00",
+     "eventId": "sr:match:76735540",
+     "status": "no pick",
+     "reason": "no favourite-band or bucket market >=70% (n>=20) with team support"
+    }
+   ],
+   "reason": "no fixture passed: insufficient team form; kicked off or no SportyBet price; no favourite-band or bucket market >=70% (n>=20) with team support",
+   "picks": [],
+   "status": "no pick"
+  },
+  {
+   "league": "Spain - Copa del Rey",
+   "games": 197,
+   "favWinPct": 60.0,
+   "sample": 10,
+   "bands": {
+    "2.01-2.40": {
+     "n": 8,
+     "winPct": 62.5
+    },
+    "1.71-2.00": {
+     "n": 1,
+     "winPct": 0.0
+    },
+    "1.36-1.50": {
+     "n": 1,
+     "winPct": 100.0
+    }
+   },
+   "recentForm": "home win 32%, O2.5 69%",
+   "thin": true,
+   "qualifies": false,
+   "qualifyingBands": [],
+   "fixtures": [
+    {
+     "match": "Cadiz v Sporting Gijon",
+     "ko": "2026-12-17 18:00",
+     "eventId": "sr:match:77140704",
+     "status": "no pick",
+     "reason": "no favourite-band or bucket market >=70% (n>=20) with team support"
+    },
+    {
+     "match": "FC Andorra v Tenerife CD",
+     "ko": "2026-12-17 18:00",
+     "eventId": "sr:match:77140706",
+     "status": "no pick",
+     "reason": "no favourite-band or bucket market >=70% (n>=20) with team support"
+    },
+    {
+     "match": "Granada v Athletic Bilbao",
+     "ko": "2026-12-17 20:00",
+     "eventId": "sr:match:77140700",
+     "status": "no pick",
+     "reason": "no favourite-band or bucket market >=70% (n>=20) with team support"
+    },
+    {
+     "match": "Real Avila CF v Real Madrid",
+     "ko": "2026-12-17 20:00",
+     "eventId": "sr:match:77140682",
+     "status": "no pick",
+     "reason": "no favourite-band or bucket market >=70% (n>=20) with team support"
+    }
+   ],
+   "reason": "favourites don't reach 70% in any price band with 20+ games",
+   "picks": [],
+   "status": "no pick"
+  },
+  {
+   "league": "England - EFL Cup",
+   "games": 177,
+   "favWinPct": 42.9,
+   "sample": 7,
+   "bands": {
+    "2.01-2.40": {
+     "n": 5,
+     "winPct": 20.0
+    },
+    "1.36-1.50": {
+     "n": 2,
+     "winPct": 100.0
+    }
+   },
+   "recentForm": "home win 51%, O2.5 68%",
+   "thin": true,
+   "qualifies": false,
+   "qualifyingBands": [],
+   "fixtures": [
+    {
+     "match": "Fleetwood Town v Everton",
+     "ko": "2026-12-17 20:00",
+     "eventId": "sr:match:76196436",
+     "status": "no pick",
+     "reason": "no favourite-band or bucket market >=70% (n>=20) with team support"
+    }
+   ],
+   "reason": "favourites don't reach 70% in any price band with 20+ games",
+   "picks": [],
+   "status": "no pick"
+  }
+ ],
+ "picks": [
+  {
+   "date": "2026-12-17",
+   "ko": "14:45",
+   "league": "Saudi Arabia - Saudi Pro League",
+   "match": "Al-Riyadh SC v Al-Ittihad Club",
+   "market": "Total goals",
+   "selection": "Over 1.5",
+   "odds": 1.17,
+   "confidence": 0.803,
+   "leagueFavRate": 0.828,
+   "sample": 379,
+   "case": "Saudi Arabia - Saudi Pro League: unbalanced games (model prices 4.46/4.46/1.81) -> this market hit 83% over 379 games (PPG proxy, 3 season(s)); fav price 1.54 (1X2 5.5/4.6/1.54); table 12 v 4/18; team support: Al-Riyadh SC home 70% of 10, Al-Ittihad Club away 80% of 10; H2H 83% of 6. Risk: away favourite; short single-leg price, mainly adds safety",
+   "result": "pending",
+   "eventId": "sr:match:76638966",
+   "marketId": "18",
+   "specifier": "total=1.5",
+   "outcomeId": "12",
+   "thinSample": false,
+   "strategy": "balance",
+   "bucket": "unbal",
+   "table": "12 v 4/18",
+   "x12": "5.5/4.6/1.54",
+   "matchup": "mismatch",
+   "strictGate": "gate31: price 1.17 < 1.20 (bump rule: needs a 1.20+ stronger line)",
+   "hist": {
+    "implied": 85.5,
+    "band": "1.15-1.30",
+    "market": "Over 1.5",
+    "site": {
+     "rate": 79,
+     "n": 195
+    },
+    "siteAll": {
+     "rate": 82,
+     "n": 251
+    },
+    "league": {
+     "rate": 83,
+     "n": 379
+    },
+    "edge": -2.5
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "ko": "11:30",
+   "league": "India - Indian Super League",
+   "match": "Mumbai City v Mohun Bagan Super Giant",
+   "market": "Total goals",
+   "selection": "Over 1.5",
+   "odds": 1.24,
+   "confidence": 0.795,
+   "leagueFavRate": 0.828,
+   "sample": 116,
+   "case": "India - Indian Super League: balanced games (model prices 3.31/3.76/2.31) -> this market hit 83% over 116 games (PPG proxy, 3 season(s)); fav price 1.69 (1X2 4.6/3.8/1.69); table 11 v 1/13; team support: Mumbai City home 60% of 10, Mohun Bagan Super Giant away 60% of 10; H2H 83% of 6. Risk: away favourite; short single-leg price, mainly adds safety",
+   "result": "pending",
+   "eventId": "sr:match:75110564",
+   "marketId": "18",
+   "specifier": "total=1.5",
+   "outcomeId": "12",
+   "thinSample": false,
+   "strategy": "balance",
+   "bucket": "bal",
+   "table": "11 v 1/13",
+   "x12": "4.6/3.8/1.69",
+   "matchup": "mismatch",
+   "strictGate": "gate31: STRICT: no stats",
+   "hist": {
+    "implied": 80.6,
+    "band": "1.15-1.30",
+    "market": "Over 1.5",
+    "site": {
+     "rate": 79,
+     "n": 195
+    },
+    "siteAll": {
+     "rate": 82,
+     "n": 251
+    },
+    "league": {
+     "rate": 83,
+     "n": 116
+    },
+    "edge": 2.4
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "ko": "20:00",
+   "league": "International Clubs - UEFA Conference League",
+   "match": "Ajax v Getafe",
+   "market": "Total goals",
+   "selection": "Over 1.5",
+   "odds": 1.17,
+   "confidence": 0.67,
+   "leagueFavRate": 0.808,
+   "sample": 73,
+   "case": "International Clubs - UEFA Conference League: high draw odds games (model prices 1.37/7.0/7.74) -> this market hit 81% over 73 games (PPG proxy, 2 season(s)); fav price 1.47 (1X2 1.47/5.22/6.83); table 11 v 31/36; team support: Ajax home 90% of 10, Getafe away 70% of 10; H2H 100% of 2. Risk: short single-leg price, mainly adds safety",
+   "result": "pending",
+   "eventId": "sr:match:74173384",
+   "marketId": "18",
+   "specifier": "total=1.5",
+   "outcomeId": "12",
+   "thinSample": false,
+   "strategy": "draw-odds",
+   "bucket": "highD",
+   "table": "11 v 31/36",
+   "x12": "1.47/5.22/6.83",
+   "matchup": "mismatch",
+   "strictGate": "gate31: price 1.17 < 1.20 (bump rule: needs a 1.20+ stronger line)",
+   "hist": {
+    "implied": 85.5,
+    "band": "1.15-1.30",
+    "market": "Over 1.5",
+    "site": {
+     "rate": 79,
+     "n": 195
+    },
+    "siteAll": {
+     "rate": 82,
+     "n": 251
+    },
+    "league": {
+     "rate": 81,
+     "n": 73
+    },
+    "edge": -4.5
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "ko": "20:00",
+   "league": "International Clubs - UEFA Conference League",
+   "match": "FC Twente Enschede v FC Kairat Almaty",
+   "market": "Total goals",
+   "selection": "Over 1.5",
+   "odds": 1.1,
+   "confidence": 0.67,
+   "leagueFavRate": 0.808,
+   "sample": 73,
+   "case": "International Clubs - UEFA Conference League: high draw odds games (model prices 1.26/7.95/12.18) -> this market hit 81% over 73 games (PPG proxy, 2 season(s)); fav price 1.17 (1X2 1.17/9.14/17.14); table 3 v 27/36; team support: FC Twente Enschede home 70% of 10, FC Kairat Almaty away 70% of 10; H2H 0% of 0. Risk: short single-leg price, mainly adds safety",
+   "result": "pending",
+   "eventId": "sr:match:74173396",
+   "marketId": "18",
+   "specifier": "total=1.5",
+   "outcomeId": "12",
+   "thinSample": false,
+   "strategy": "draw-odds",
+   "bucket": "highD",
+   "table": "3 v 27/36",
+   "x12": "1.17/9.14/17.14",
+   "matchup": "mismatch",
+   "strictGate": "gate31: price 1.1 < 1.20 (bump rule: needs a 1.20+ stronger line)",
+   "hist": {
+    "implied": 90.9,
+    "band": "1.00-1.15",
+    "market": "Over 1.5",
+    "site": {
+     "rate": 96,
+     "n": 50
+    },
+    "siteAll": {
+     "rate": 82,
+     "n": 251
+    },
+    "league": {
+     "rate": 81,
+     "n": 73
+    },
+    "edge": -9.9
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "ko": "20:00",
+   "league": "International Clubs - UEFA Conference League",
+   "match": "FK Kauno Zalgiris v Freiburg",
+   "market": "Total goals",
+   "selection": "Over 1.5",
+   "odds": 1.17,
+   "confidence": 0.67,
+   "leagueFavRate": 0.808,
+   "sample": 73,
+   "case": "International Clubs - UEFA Conference League: high draw odds games (model prices 8.7/6.43/1.37) -> this market hit 81% over 73 games (PPG proxy, 2 season(s)); fav price 1.25 (1X2 13.14/7.07/1.25); table 36 v 14/36; team support: FK Kauno Zalgiris home 70% of 10, Freiburg away 80% of 10; H2H 0% of 0. Risk: away favourite; short single-leg price, mainly adds safety",
+   "result": "pending",
+   "eventId": "sr:match:74173404",
+   "marketId": "18",
+   "specifier": "total=1.5",
+   "outcomeId": "12",
+   "thinSample": false,
+   "strategy": "draw-odds",
+   "bucket": "highD",
+   "table": "36 v 14/36",
+   "x12": "13.14/7.07/1.25",
+   "matchup": "mismatch",
+   "strictGate": "gate31: price 1.17 < 1.20 (bump rule: needs a 1.20+ stronger line)",
+   "hist": {
+    "implied": 85.5,
+    "band": "1.15-1.30",
+    "market": "Over 1.5",
+    "site": {
+     "rate": 79,
+     "n": 195
+    },
+    "siteAll": {
+     "rate": 82,
+     "n": 251
+    },
+    "league": {
+     "rate": 81,
+     "n": 73
+    },
+    "edge": -4.5
+   }
+  }
+ ],
+ "slips": [
+  {
+   "name": "Safe slip (low risk)",
+   "totalOdds": 2.18,
+   "legs": [
+    {
+     "date": "2026-12-17",
+     "ko": "14:45",
+     "match": "Al-Riyadh SC v Al-Ittihad Club",
+     "market": "Total goals",
+     "selection": "Over 1.5",
+     "odds": 1.17,
+     "eventId": "sr:match:76638966",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12"
+    },
+    {
+     "date": "2026-12-17",
+     "ko": "11:30",
+     "match": "Mumbai City v Mohun Bagan Super Giant",
+     "market": "Total goals",
+     "selection": "Over 1.5",
+     "odds": 1.24,
+     "eventId": "sr:match:75110564",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12"
+    },
+    {
+     "date": "2026-12-17",
+     "ko": "20:00",
+     "match": "Ajax v Getafe",
+     "market": "Total goals",
+     "selection": "Over 1.5",
+     "odds": 1.17,
+     "eventId": "sr:match:74173384",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12"
+    },
+    {
+     "date": "2026-12-17",
+     "ko": "20:00",
+     "match": "FC Twente Enschede v FC Kairat Almaty",
+     "market": "Total goals",
+     "selection": "Over 1.5",
+     "odds": 1.1,
+     "eventId": "sr:match:74173396",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12"
+    },
+    {
+     "date": "2026-12-17",
+     "ko": "20:00",
+     "match": "FK Kauno Zalgiris v Freiburg",
+     "market": "Total goals",
+     "selection": "Over 1.5",
+     "odds": 1.17,
+     "eventId": "sr:match:74173404",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12"
+    }
+   ],
+   "codes": {
+    "sportybet": "B6K618",
+    "msport": "B3XCHRG",
+    "betika": "QxYhKf",
+    "footballcom": "B6K618",
+    "betpawa": null
+   },
+   "risk": "safe",
+   "banker": false,
+   "strategy": "safe risk · 5 strongest open picks · target odds 2.0-5.0",
+   "bookOdds": {
+    "sportybet": 2.18,
+    "msport": 2.22,
+    "betika": 2.09,
+    "footballcom": 2.18
+   },
+   "bookPicks": {
+    "sportybet": 5,
+    "msport": 5,
+    "betika": 5,
+    "footballcom": 5
+   },
+   "bookNotes": {
+    "betpawa": "could not book"
+   },
+   "bookedAt": "2026-12-16T22:01:33+00:00",
+   "bookStatus": "ok"
+  },
+  {
+   "name": "DC Shield Goals",
+   "totalOdds": 142.57,
+   "legs": [
+    {
+     "eventId": "sr:match:73078930",
+     "match": "Kahrabaa Ismailia v Dayrout",
+     "league": "2. Division A",
+     "date": "2026-12-17",
+     "ko": "12:30",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.27,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:76638962",
+     "match": "Al Hilal SFC v Abha Club",
+     "league": "Saudi Pro League",
+     "date": "2026-12-17",
+     "ko": "16:00",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.29,
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:74090566",
+     "match": "Dong A Thanh Hoa v Hanoi FC",
+     "league": "V-League 1",
+     "date": "2026-12-17",
+     "ko": "10:00",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.22,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:76365916",
+     "match": "Chanthaburi v Phichit United",
+     "league": "FA Cup",
+     "date": "2026-12-17",
+     "ko": "11:00",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.17,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:75240804",
+     "match": "Sabah Masazir v Sumgayit FK",
+     "league": "Premier League",
+     "date": "2026-12-17",
+     "ko": "11:00",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.1,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:75110564",
+     "match": "Mumbai City v Mohun Bagan Super Giant",
+     "league": "Indian Super League",
+     "date": "2026-12-17",
+     "ko": "11:30",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.24,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:74846746",
+     "match": "Shan United v Port FC",
+     "league": "ASEAN Club Championship",
+     "date": "2026-12-17",
+     "ko": "11:30",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.22,
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:73576780",
+     "match": "Dewa United v Adhyaksa Farmel FC",
+     "league": "Super League",
+     "date": "2026-12-17",
+     "ko": "12:00",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.13,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:72597100",
+     "match": "Persib Bandung v Johor Darul Tazim FC",
+     "league": "ASEAN Club Championship",
+     "date": "2026-12-17",
+     "ko": "12:00",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.44,
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:111111114792218",
+     "match": "Naivas v Nairobi City Stars FC",
+     "league": "Super League",
+     "date": "2026-12-17",
+     "ko": "12:00",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.37,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:74090570",
+     "match": "Cong An Ha Noi FC v Hai Phong FC",
+     "league": "V-League 1",
+     "date": "2026-12-17",
+     "ko": "12:15",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.16,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:74058210",
+     "match": "Cape Town City FC v Pretoria University FC",
+     "league": "Championship",
+     "date": "2026-12-17",
+     "ko": "13:30",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.35,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:75240810",
+     "match": "Qarabag v FK Kapaz",
+     "league": "Premier League",
+     "date": "2026-12-17",
+     "ko": "14:30",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.19,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:76638966",
+     "match": "Al-Riyadh SC v Al-Ittihad Club",
+     "league": "Saudi Pro League",
+     "date": "2026-12-17",
+     "ko": "14:45",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.17,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:74057018",
+     "match": "Gor Mahia FC v Ulinzi Stars FC",
+     "league": "Premier League",
+     "date": "2026-12-17",
+     "ko": "16:00",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.35,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:76341602",
+     "match": "Excelsior ´31 v NEC Nijmegen",
+     "league": "KNVB beker",
+     "date": "2026-12-17",
+     "ko": "17:45",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.03,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:75024642",
+     "match": "CD Pamplona v CD Cantolagua",
+     "league": "Tercera Federacion, Group 15",
+     "date": "2026-12-17",
+     "ko": "18:00",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.18,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:77106942",
+     "match": "UD Leiria v Porto",
+     "league": "Taca de Portugal",
+     "date": "2026-12-17",
+     "ko": "19:00",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.17,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:76196436",
+     "match": "Fleetwood Town v Everton",
+     "league": "EFL Cup",
+     "date": "2026-12-17",
+     "ko": "20:00",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.2,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:77140682",
+     "match": "Real Avila CF v Real Madrid",
+     "league": "Copa del Rey",
+     "date": "2026-12-17",
+     "ko": "20:00",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.03,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:74173384",
+     "match": "Ajax v Getafe",
+     "league": "UEFA Conference League",
+     "date": "2026-12-17",
+     "ko": "20:00",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.17,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:74173388",
+     "match": "Atalanta v Mjallby AIF",
+     "league": "UEFA Conference League",
+     "date": "2026-12-17",
+     "ko": "20:00",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.1,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:74173416",
+     "match": "Braga v KF Egnatia Rrogozhine",
+     "league": "UEFA Conference League",
+     "date": "2026-12-17",
+     "ko": "20:00",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.16,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:74173392",
+     "match": "FC Midtjylland v HNK Hajduk Split",
+     "league": "UEFA Conference League",
+     "date": "2026-12-17",
+     "ko": "20:00",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.22,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:74173396",
+     "match": "FC Twente Enschede v FC Kairat Almaty",
+     "league": "UEFA Conference League",
+     "date": "2026-12-17",
+     "ko": "20:00",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.1,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:74173402",
+     "match": "FK Jablonec v FC Iberia 1999",
+     "league": "UEFA Conference League",
+     "date": "2026-12-17",
+     "ko": "20:00",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.21,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:74173404",
+     "match": "FK Kauno Zalgiris v Freiburg",
+     "league": "UEFA Conference League",
+     "date": "2026-12-17",
+     "ko": "20:00",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.17,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:77106898",
+     "match": "Benfica v CD Tondela",
+     "league": "Taca de Portugal",
+     "date": "2026-12-17",
+     "ko": "20:45",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.12,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "result": "pending"
+    }
+   ],
+   "codes": {
+    "sportybet": "B43YVX",
+    "msport": "B3XCK2V",
+    "betika": "EJfrCp",
+    "footballcom": "B43YVX"
+   },
+   "bookOdds": {
+    "sportybet": 142.57,
+    "msport": 106.48,
+    "betika": 45.07,
+    "footballcom": 138.28
+   },
+   "bookPicks": {
+    "sportybet": 1,
+    "msport": 1,
+    "betika": 1,
+    "footballcom": 1
+   },
+   "bookNotes": {
+    "booking_failures": {
+     "betpawa": "missing"
+    }
+   },
+   "risk": "safe",
+   "strategy": "DC Shield Goals",
+   "bookedAt": "2026-12-16T22:04:55+00:00",
+   "bookStatus": "ok",
+   "targetDate": "2026-12-17"
+  },
+  {
+   "name": "SportyBet Stats · part 1/3",
+   "totalOdds": 6.48,
+   "legs": [
+    {
+     "eventId": "sr:match:75240804",
+     "match": "Sabah Masazir v Sumgayit FK",
+     "league": "Azerbaijan - Premier League",
+     "date": "2026-12-17",
+     "ko": "11:00",
+     "kickoff": "2026-12-17T11:00:00Z",
+     "market": "Over/Under",
+     "selection": "Under 4.5",
+     "odds": 1.39,
+     "marketId": "18",
+     "specifier": "total=4.5",
+     "outcomeId": "13",
+     "true_p": 0.7635,
+     "ev": 0.0612,
+     "why": "season+form+h2h; λ 1.89-1.41; model 76% vs implied 72% (edge 6%); table 3 v 9/12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:76570842",
+     "match": "Tractor Tabriz v Nassaji Mazandaran FC",
+     "league": "Iran - Pro League",
+     "date": "2026-12-17",
+     "ko": "11:30",
+     "kickoff": "2026-12-17T11:30:00Z",
+     "market": "Over/Under",
+     "selection": "Under 2.5",
+     "odds": 1.57,
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "13",
+     "true_p": 0.672,
+     "ev": 0.055,
+     "why": "season+form+h2h; λ 1.30-0.72; model 67% vs implied 64% (edge 5%); table 3 v 12/18",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:72597098",
+     "match": "PKR Svay Rieng v Lion City Sailors FC",
+     "league": "International Clubs - ASEAN Club Championship",
+     "date": "2026-12-17",
+     "ko": "12:00",
+     "kickoff": "2026-12-17T12:00:00Z",
+     "market": "Double Chance",
+     "selection": "Draw or Away",
+     "odds": 1.48,
+     "marketId": "10",
+     "specifier": "",
+     "outcomeId": "11",
+     "true_p": 0.8038,
+     "ev": 0.1897,
+     "why": "season+form; λ 1.21-2.25; model 80% vs implied 68% (edge 19%); table 7 v 5/7",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:72597100",
+     "match": "Persib Bandung v Johor Darul Tazim FC",
+     "league": "International Clubs - ASEAN Club Championship",
+     "date": "2026-12-17",
+     "ko": "12:00",
+     "kickoff": "2026-12-17T12:00:00Z",
+     "market": "Over/Under",
+     "selection": "Under 3.5",
+     "odds": 1.58,
+     "marketId": "18",
+     "specifier": "total=3.5",
+     "outcomeId": "13",
+     "true_p": 0.74,
+     "ev": 0.1692,
+     "why": "season+form; λ 1.31-1.28; model 74% vs implied 63% (edge 17%); table 2 v 1/7",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:74057016",
+     "match": "Bandari FC v Mara Sugar FC",
+     "league": "Kenya - Premier League",
+     "date": "2026-12-17",
+     "ko": "12:00",
+     "kickoff": "2026-12-17T12:00:00Z",
+     "market": "Away O/U",
+     "selection": "Under 1.5",
+     "odds": 1.27,
+     "marketId": "20",
+     "specifier": "total=1.5",
+     "outcomeId": "13",
+     "true_p": 0.8554,
+     "ev": 0.0864,
+     "why": "season+form+h2h; λ 1.15-0.67; model 86% vs implied 79% (edge 9%); table 15 v 11/18",
+     "result": "pending"
+    }
+   ],
+   "codes": {
+    "sportybet": "8J0NZ2",
+    "footballcom": "8J0NZ2",
+    "msport": "B3XECZQ",
+    "betika": "CPZ1GG",
+    "betpawa": "FH161CX"
+   },
+   "bookOdds": {
+    "sportybet": 4.1,
+    "footballcom": 4.1,
+    "msport": 4.18,
+    "betika": 3.8,
+    "betpawa": 1.5
+   },
+   "bookPicks": {
+    "sportybet": 4,
+    "footballcom": 4,
+    "msport": 4,
+    "betika": 4,
+    "betpawa": 1
+   },
+   "bookNotes": {},
+   "risk": "medium",
+   "highRisk": false,
+   "warning": null,
+   "strategy": "SportyBet Stats",
+   "bookedAt": "2026-12-17T07:01:10+00:00",
+   "bookStatus": "ok",
+   "targetDate": "2026-12-17",
+   "note": "One best SportyBet market per match, odds 1.20–1.60, scored from SportyBet tables, form, H2H and a Poisson model."
+  },
+  {
+   "name": "SportyBet Stats · part 2/3",
+   "totalOdds": 7.95,
+   "legs": [
+    {
+     "eventId": "sr:match:73576780",
+     "match": "Dewa United v Adhyaksa Farmel FC",
+     "league": "Indonesia - Super League",
+     "date": "2026-12-17",
+     "ko": "12:00",
+     "kickoff": "2026-12-17T12:00:00Z",
+     "market": "2nd Half - Total",
+     "selection": "Under 2.5",
+     "odds": 1.31,
+     "marketId": "90",
+     "specifier": "total=2.5",
+     "outcomeId": "13",
+     "true_p": 0.8189,
+     "ev": 0.0727,
+     "why": "season+form; λ 1.81-0.84; model 82% vs implied 76% (edge 7%); table 2 v 15/18",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:74090570",
+     "match": "Cong An Ha Noi FC v Hai Phong FC",
+     "league": "Vietnam - V-League 1",
+     "date": "2026-12-17",
+     "ko": "12:15",
+     "kickoff": "2026-12-17T12:15:00Z",
+     "market": "Over/Under",
+     "selection": "Under 3.5",
+     "odds": 1.59,
+     "marketId": "18",
+     "specifier": "total=3.5",
+     "outcomeId": "13",
+     "true_p": 0.6707,
+     "ev": 0.0664,
+     "why": "season+form+h2h; λ 1.69-1.21; model 67% vs implied 63% (edge 7%); table 2 v 6/14",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:73078934",
+     "match": "Maleyat Kafr El Zayat v El Entag El Harby",
+     "league": "Egypt - 2. Division A",
+     "date": "2026-12-17",
+     "ko": "12:30",
+     "kickoff": "2026-12-17T12:30:00Z",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.58,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "true_p": 0.7102,
+     "ev": 0.1222,
+     "why": "season+form; λ 1.50-0.99; model 71% vs implied 63% (edge 12%); table 4 v 14/20",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:73078930",
+     "match": "Kahrabaa Ismailia v Dayrout",
+     "league": "Egypt - 2. Division A",
+     "date": "2026-12-17",
+     "ko": "12:30",
+     "kickoff": "2026-12-17T12:30:00Z",
+     "market": "Home O/U",
+     "selection": "Under 2.5",
+     "odds": 1.51,
+     "marketId": "19",
+     "specifier": "total=2.5",
+     "outcomeId": "13",
+     "true_p": 0.6989,
+     "ev": 0.0553,
+     "why": "season+form; λ 1.92-0.74; model 70% vs implied 66% (edge 6%); table 3 v 19/20",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:77499946",
+     "match": "Al Nahda v Sohar",
+     "league": "Oman - Sultan Cup",
+     "date": "2026-12-17",
+     "ko": "12:50",
+     "kickoff": "2026-12-17T12:50:00Z",
+     "market": "Away O/U",
+     "selection": "Over 0.5",
+     "odds": 1.6,
+     "marketId": "20",
+     "specifier": "total=0.5",
+     "outcomeId": "12",
+     "true_p": 0.6514,
+     "ev": 0.0422,
+     "why": "season+form+h2h; λ 1.79-1.05; model 65% vs implied 62% (edge 4%)",
+     "result": "pending"
+    }
+   ],
+   "codes": {
+    "sportybet": "8FA7YV",
+    "footballcom": "8FA7YV",
+    "msport": "B3XED1N",
+    "betika": "WKZxaF"
+   },
+   "bookOdds": {
+    "sportybet": 3.16,
+    "footballcom": 3.16,
+    "msport": 2.43,
+    "betika": 1.51
+   },
+   "bookPicks": {
+    "sportybet": 3,
+    "footballcom": 3,
+    "msport": 2,
+    "betika": 1
+   },
+   "bookNotes": {
+    "betpawa": "None"
+   },
+   "risk": "medium",
+   "highRisk": false,
+   "warning": null,
+   "strategy": "SportyBet Stats",
+   "bookedAt": "2026-12-17T07:01:15+00:00",
+   "bookStatus": "ok",
+   "targetDate": "2026-12-17",
+   "note": "One best SportyBet market per match, odds 1.20–1.60, scored from SportyBet tables, form, H2H and a Poisson model."
+  },
+  {
+   "name": "SportyBet Stats · part 3/3",
+   "totalOdds": 3.09,
+   "legs": [
+    {
+     "eventId": "sr:match:77839078",
+     "match": "Mutondo Stars v Green Buffaloes",
+     "league": "Zambia - Super League",
+     "date": "2026-12-17",
+     "ko": "13:00",
+     "kickoff": "2026-12-17T13:00:00Z",
+     "market": "Draw No Bet",
+     "selection": "Away",
+     "odds": 1.51,
+     "marketId": "11",
+     "specifier": "",
+     "outcomeId": "5",
+     "true_p": 0.7563,
+     "ev": 0.142,
+     "why": "season+form+h2h; λ 0.75-1.54; model 76% vs implied 66% (edge 14%); table 10 v 2/10",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:74057028",
+     "match": "3K FC v Shabana FC",
+     "league": "Kenya - Premier League",
+     "date": "2026-12-17",
+     "ko": "13:00",
+     "kickoff": "2026-12-17T13:00:00Z",
+     "market": "Away O/U",
+     "selection": "Under 1.5",
+     "odds": 1.42,
+     "marketId": "20",
+     "specifier": "total=1.5",
+     "outcomeId": "13",
+     "true_p": 0.745,
+     "ev": 0.0578,
+     "why": "season+form; λ 1.03-0.98; model 74% vs implied 70% (edge 6%); table 6 v 4/18",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:74058210",
+     "match": "Cape Town City FC v Pretoria University FC",
+     "league": "South Africa - Championship",
+     "date": "2026-12-17",
+     "ko": "13:30",
+     "kickoff": "2026-12-17T13:30:00Z",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.44,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "true_p": 0.7767,
+     "ev": 0.1184,
+     "why": "season+form; λ 1.88-0.97; model 78% vs implied 69% (edge 12%); table 1 v 12/16",
+     "result": "pending"
+    }
+   ],
+   "codes": {
+    "sportybet": "8457J3",
+    "footballcom": "8457J3",
+    "msport": "B3XED21",
+    "betika": "LVBuJt"
+   },
+   "bookOdds": {
+    "sportybet": 2.14,
+    "footballcom": 2.14,
+    "msport": 1.4,
+    "betika": 2.09
+   },
+   "bookPicks": {
+    "sportybet": 2,
+    "footballcom": 2,
+    "msport": 1,
+    "betika": 2
+   },
+   "bookNotes": {
+    "betpawa": "None"
+   },
+   "risk": "medium",
+   "highRisk": false,
+   "warning": null,
+   "strategy": "SportyBet Stats",
+   "bookedAt": "2026-12-17T07:01:21+00:00",
+   "bookStatus": "ok",
+   "targetDate": "2026-12-17",
+   "note": "One best SportyBet market per match, odds 1.20–1.60, scored from SportyBet tables, form, H2H and a Poisson model."
+  },
+  {
+   "name": "SportyBet Stats · Master",
+   "totalOdds": 159.11,
+   "legs": [
+    {
+     "eventId": "sr:match:75240804",
+     "match": "Sabah Masazir v Sumgayit FK",
+     "league": "Azerbaijan - Premier League",
+     "date": "2026-12-17",
+     "ko": "11:00",
+     "kickoff": "2026-12-17T11:00:00Z",
+     "market": "Over/Under",
+     "selection": "Under 4.5",
+     "odds": 1.39,
+     "marketId": "18",
+     "specifier": "total=4.5",
+     "outcomeId": "13",
+     "true_p": 0.7635,
+     "ev": 0.0612,
+     "why": "season+form+h2h; λ 1.89-1.41; model 76% vs implied 72% (edge 6%); table 3 v 9/12",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:76570842",
+     "match": "Tractor Tabriz v Nassaji Mazandaran FC",
+     "league": "Iran - Pro League",
+     "date": "2026-12-17",
+     "ko": "11:30",
+     "kickoff": "2026-12-17T11:30:00Z",
+     "market": "Over/Under",
+     "selection": "Under 2.5",
+     "odds": 1.57,
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "13",
+     "true_p": 0.672,
+     "ev": 0.055,
+     "why": "season+form+h2h; λ 1.30-0.72; model 67% vs implied 64% (edge 5%); table 3 v 12/18",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:72597098",
+     "match": "PKR Svay Rieng v Lion City Sailors FC",
+     "league": "International Clubs - ASEAN Club Championship",
+     "date": "2026-12-17",
+     "ko": "12:00",
+     "kickoff": "2026-12-17T12:00:00Z",
+     "market": "Double Chance",
+     "selection": "Draw or Away",
+     "odds": 1.48,
+     "marketId": "10",
+     "specifier": "",
+     "outcomeId": "11",
+     "true_p": 0.8038,
+     "ev": 0.1897,
+     "why": "season+form; λ 1.21-2.25; model 80% vs implied 68% (edge 19%); table 7 v 5/7",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:72597100",
+     "match": "Persib Bandung v Johor Darul Tazim FC",
+     "league": "International Clubs - ASEAN Club Championship",
+     "date": "2026-12-17",
+     "ko": "12:00",
+     "kickoff": "2026-12-17T12:00:00Z",
+     "market": "Over/Under",
+     "selection": "Under 3.5",
+     "odds": 1.58,
+     "marketId": "18",
+     "specifier": "total=3.5",
+     "outcomeId": "13",
+     "true_p": 0.74,
+     "ev": 0.1692,
+     "why": "season+form; λ 1.31-1.28; model 74% vs implied 63% (edge 17%); table 2 v 1/7",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:74057016",
+     "match": "Bandari FC v Mara Sugar FC",
+     "league": "Kenya - Premier League",
+     "date": "2026-12-17",
+     "ko": "12:00",
+     "kickoff": "2026-12-17T12:00:00Z",
+     "market": "Away O/U",
+     "selection": "Under 1.5",
+     "odds": 1.27,
+     "marketId": "20",
+     "specifier": "total=1.5",
+     "outcomeId": "13",
+     "true_p": 0.8554,
+     "ev": 0.0864,
+     "why": "season+form+h2h; λ 1.15-0.67; model 86% vs implied 79% (edge 9%); table 15 v 11/18",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:73576780",
+     "match": "Dewa United v Adhyaksa Farmel FC",
+     "league": "Indonesia - Super League",
+     "date": "2026-12-17",
+     "ko": "12:00",
+     "kickoff": "2026-12-17T12:00:00Z",
+     "market": "2nd Half - Total",
+     "selection": "Under 2.5",
+     "odds": 1.31,
+     "marketId": "90",
+     "specifier": "total=2.5",
+     "outcomeId": "13",
+     "true_p": 0.8189,
+     "ev": 0.0727,
+     "why": "season+form; λ 1.81-0.84; model 82% vs implied 76% (edge 7%); table 2 v 15/18",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:74090570",
+     "match": "Cong An Ha Noi FC v Hai Phong FC",
+     "league": "Vietnam - V-League 1",
+     "date": "2026-12-17",
+     "ko": "12:15",
+     "kickoff": "2026-12-17T12:15:00Z",
+     "market": "Over/Under",
+     "selection": "Under 3.5",
+     "odds": 1.59,
+     "marketId": "18",
+     "specifier": "total=3.5",
+     "outcomeId": "13",
+     "true_p": 0.6707,
+     "ev": 0.0664,
+     "why": "season+form+h2h; λ 1.69-1.21; model 67% vs implied 63% (edge 7%); table 2 v 6/14",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:73078934",
+     "match": "Maleyat Kafr El Zayat v El Entag El Harby",
+     "league": "Egypt - 2. Division A",
+     "date": "2026-12-17",
+     "ko": "12:30",
+     "kickoff": "2026-12-17T12:30:00Z",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.58,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "true_p": 0.7102,
+     "ev": 0.1222,
+     "why": "season+form; λ 1.50-0.99; model 71% vs implied 63% (edge 12%); table 4 v 14/20",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:73078930",
+     "match": "Kahrabaa Ismailia v Dayrout",
+     "league": "Egypt - 2. Division A",
+     "date": "2026-12-17",
+     "ko": "12:30",
+     "kickoff": "2026-12-17T12:30:00Z",
+     "market": "Home O/U",
+     "selection": "Under 2.5",
+     "odds": 1.51,
+     "marketId": "19",
+     "specifier": "total=2.5",
+     "outcomeId": "13",
+     "true_p": 0.6989,
+     "ev": 0.0553,
+     "why": "season+form; λ 1.92-0.74; model 70% vs implied 66% (edge 6%); table 3 v 19/20",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:77499946",
+     "match": "Al Nahda v Sohar",
+     "league": "Oman - Sultan Cup",
+     "date": "2026-12-17",
+     "ko": "12:50",
+     "kickoff": "2026-12-17T12:50:00Z",
+     "market": "Away O/U",
+     "selection": "Over 0.5",
+     "odds": 1.6,
+     "marketId": "20",
+     "specifier": "total=0.5",
+     "outcomeId": "12",
+     "true_p": 0.6514,
+     "ev": 0.0422,
+     "why": "season+form+h2h; λ 1.79-1.05; model 65% vs implied 62% (edge 4%)",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:77839078",
+     "match": "Mutondo Stars v Green Buffaloes",
+     "league": "Zambia - Super League",
+     "date": "2026-12-17",
+     "ko": "13:00",
+     "kickoff": "2026-12-17T13:00:00Z",
+     "market": "Draw No Bet",
+     "selection": "Away",
+     "odds": 1.51,
+     "marketId": "11",
+     "specifier": "",
+     "outcomeId": "5",
+     "true_p": 0.7563,
+     "ev": 0.142,
+     "why": "season+form+h2h; λ 0.75-1.54; model 76% vs implied 66% (edge 14%); table 10 v 2/10",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:74057028",
+     "match": "3K FC v Shabana FC",
+     "league": "Kenya - Premier League",
+     "date": "2026-12-17",
+     "ko": "13:00",
+     "kickoff": "2026-12-17T13:00:00Z",
+     "market": "Away O/U",
+     "selection": "Under 1.5",
+     "odds": 1.42,
+     "marketId": "20",
+     "specifier": "total=1.5",
+     "outcomeId": "13",
+     "true_p": 0.745,
+     "ev": 0.0578,
+     "why": "season+form; λ 1.03-0.98; model 74% vs implied 70% (edge 6%); table 6 v 4/18",
+     "result": "pending"
+    },
+    {
+     "eventId": "sr:match:74058210",
+     "match": "Cape Town City FC v Pretoria University FC",
+     "league": "South Africa - Championship",
+     "date": "2026-12-17",
+     "ko": "13:30",
+     "kickoff": "2026-12-17T13:30:00Z",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.44,
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "true_p": 0.7767,
+     "ev": 0.1184,
+     "why": "season+form; λ 1.88-0.97; model 78% vs implied 69% (edge 12%); table 1 v 12/16",
+     "result": "pending"
+    }
+   ],
+   "codes": {
+    "sportybet": "8ZHLGQ",
+    "footballcom": "8ZHLGQ",
+    "msport": "B3XED2P",
+    "betika": "fhVvt4",
+    "betpawa": "3TBXX2P"
+   },
+   "bookOdds": {
+    "sportybet": 27.84,
+    "footballcom": 27.84,
+    "msport": 14.23,
+    "betika": 11.96,
+    "betpawa": 1.5
+   },
+   "bookPicks": {
+    "sportybet": 9,
+    "footballcom": 9,
+    "msport": 7,
+    "betika": 7,
+    "betpawa": 1
+   },
+   "bookNotes": {},
+   "risk": "high",
+   "highRisk": true,
+   "warning": "High-risk accumulator. Stake small. Not a safe or medium slip.",
+   "strategy": "SportyBet Stats",
+   "bookedAt": "2026-12-17T07:01:25+00:00",
+   "bookStatus": "ok",
+   "targetDate": "2026-12-17",
+   "note": "Master slip: every SportyBet Stats pick from today in one accumulator. High risk when total odds are 25 or more."
+  }
+ ],
+ "homeCode": {
+  "bookedAt": "2026-12-16T22:01:33+00:00",
+  "codes": [
+   {
+    "sportybet": "9A43U3",
+    "totalOdds": 2.86,
+    "legs": 6,
+    "link": "https://www.sportybet.com/gh/?shareCode=9A43U3",
+    "matches": [
+     "sr:match:76638966",
+     "sr:match:75110564",
+     "sr:match:74173384",
+     "sr:match:74173396",
+     "sr:match:74173404",
+     "sr:match:77702234"
+    ]
+   }
+  ],
+  "status": "ok",
+  "msport": [
+   {
+    "msport": "B3XCHPW",
+    "totalOdds": 2.22,
+    "legs": 5,
+    "of": 6,
+    "matches": [
+     "sr:match:76638966",
+     "sr:match:75110564",
+     "sr:match:74173384",
+     "sr:match:74173396",
+     "sr:match:74173404"
+    ],
+    "link": "https://www.msport.com/gh/?shareCode=B3XCHPW"
+   }
+  ],
+  "betika": [
+   {
+    "betika": "pELGse",
+    "totalOdds": 2.68,
+    "legs": 6,
+    "of": 6,
+    "link": "https://betika.com/en-gh/share/pELGse",
+    "matches": [
+     "sr:match:74173384",
+     "sr:match:74173396",
+     "sr:match:74173404",
+     "sr:match:75110564",
+     "sr:match:76638966",
+     "sr:match:77702234"
+    ]
+   }
+  ],
+  "footballcom": [
+   {
+    "footballcom": "9A43U3",
+    "totalOdds": 2.86,
+    "legs": 6,
+    "of": 6,
+    "link": "https://www.football.com/gh/?shareCode=9A43U3",
+    "matches": [
+     "sr:match:76638966",
+     "sr:match:75110564",
+     "sr:match:74173384",
+     "sr:match:74173396",
+     "sr:match:74173404",
+     "sr:match:77702234"
+    ]
+   }
+  ],
+  "betpawa": [],
+  "byMarket": {
+   "Over 1.5": {
+    "full": {
+     "legKey": [
+      "sr:match:74173384:12",
+      "sr:match:74173396:12",
+      "sr:match:74173404:12",
+      "sr:match:75110564:12",
+      "sr:match:76638966:12"
+     ],
+     "totalOdds": 2.18,
+     "bookedAt": "2026-12-16T22:01:33+00:00",
+     "picks": [
+      {
+       "eventId": "sr:match:76638966",
+       "match": "Al-Riyadh SC v Al-Ittihad Club",
+       "league": "Saudi Arabia - Saudi Pro League",
+       "date": "2026-12-17",
+       "ko": "14:45",
+       "selection": "Over 1.5",
+       "odds": 1.17,
+       "rate": 0.828,
+       "n": 379
+      },
+      {
+       "eventId": "sr:match:75110564",
+       "match": "Mumbai City v Mohun Bagan Super Giant",
+       "league": "India - Indian Super League",
+       "date": "2026-12-17",
+       "ko": "11:30",
+       "selection": "Over 1.5",
+       "odds": 1.24,
+       "rate": 0.828,
+       "n": 116
+      },
+      {
+       "eventId": "sr:match:74173384",
+       "match": "Ajax v Getafe",
+       "league": "International Clubs - UEFA Conference League",
+       "date": "2026-12-17",
+       "ko": "20:00",
+       "selection": "Over 1.5",
+       "odds": 1.17,
+       "rate": 0.808,
+       "n": 73
+      },
+      {
+       "eventId": "sr:match:74173396",
+       "match": "FC Twente Enschede v FC Kairat Almaty",
+       "league": "International Clubs - UEFA Conference League",
+       "date": "2026-12-17",
+       "ko": "20:00",
+       "selection": "Over 1.5",
+       "odds": 1.1,
+       "rate": 0.808,
+       "n": 73
+      },
+      {
+       "eventId": "sr:match:74173404",
+       "match": "FK Kauno Zalgiris v Freiburg",
+       "league": "International Clubs - UEFA Conference League",
+       "date": "2026-12-17",
+       "ko": "20:00",
+       "selection": "Over 1.5",
+       "odds": 1.17,
+       "rate": 0.808,
+       "n": 73
+      }
+     ],
+     "sportybet": {
+      "code": "B6K618",
+      "totalOdds": 2.18,
+      "legs": 5,
+      "of": 5
+     },
+     "msport": {
+      "code": "B3XCHSJ",
+      "totalOdds": 2.22,
+      "legs": 5,
+      "of": 5
+     },
+     "betika": {
+      "code": "h264zX",
+      "totalOdds": 2.09,
+      "legs": 5,
+      "of": 5
+     },
+     "footballcom": {
+      "code": "B6K618",
+      "totalOdds": 2.18,
+      "legs": 5,
+      "of": 5
+     }
+    }
+   }
+  },
+  "dayMasters": {
+   "2026-12-17": {
+    "date": "2026-12-17",
+    "label": "Favourites of the day",
+    "name": "Favourites · 2026-12-17",
+    "legs": 1,
+    "of": 3,
+    "totalOdds": 1.17,
+    "parts": 1,
+    "codes": {
+     "sportybet": [
+      {
+       "code": "DR0WA3",
+       "totalOdds": 1.17,
+       "legs": 1,
+       "link": "https://www.sportybet.com/gh/?shareCode=DR0WA3",
+       "matches": [
+        "sr:match:74173384"
+       ]
+      }
+     ],
+     "footballcom": [
+      {
+       "code": "DR0WA3",
+       "totalOdds": 1.17,
+       "legs": 1,
+       "link": "https://www.football.com/gh/?shareCode=DR0WA3",
+       "matches": [
+        "sr:match:74173384"
+       ]
+      }
+     ],
+     "msport": [
+      {
+       "code": "B3XE3PV",
+       "totalOdds": 1.17,
+       "legs": 1,
+       "link": "https://www.msport.com/gh/?shareCode=B3XE3PV",
+       "matches": [
+        "sr:match:74173384"
+       ]
+      }
+     ],
+     "betika": [
+      {
+       "code": "w9ExZT",
+       "totalOdds": 1.16,
+       "legs": 1,
+       "link": "https://betika.com/en-gh/share/w9ExZT",
+       "matches": [
+        "sr:match:74173384"
+       ]
+      }
+     ]
+    },
+    "picks": [
+     {
+      "eventId": "sr:match:74173384",
+      "match": "Ajax v Getafe",
+      "league": "International Clubs - UEFA Conference League",
+      "date": "2026-12-17",
+      "ko": "20:00",
+      "selection": "Over 1.5",
+      "odds": 1.17,
+      "marketId": "18",
+      "specifier": "total=1.5",
+      "outcomeId": "12",
+      "confidence": 0.67
+     }
+    ],
+    "dropped": [
+     {
+      "match": "Crvena Zvezda v Trabzonspor",
+      "selection": "Over 1.5",
+      "reason": "failed site rules",
+      "odds": 1.19
+     },
+     {
+      "match": "Atalanta v Mjallby AIF",
+      "selection": "Over 1.5",
+      "reason": "failed site rules",
+      "odds": 1.1
+     }
+    ],
+    "bookedAt": "2026-12-17T06:01:06+00:00",
+    "meetsFloor": false,
+    "note": "1 of 3 picks still open (rest kicked off / vetoed); combined odds 1.17."
+   },
+   "2026-12-18": {
+    "date": "2026-12-18",
+    "label": "Favourites of the day",
+    "name": "Favourites · 2026-12-18",
+    "legs": 1,
+    "of": 2,
+    "totalOdds": 1.12,
+    "parts": 1,
+    "codes": {
+     "sportybet": [
+      {
+       "code": "D260D6",
+       "totalOdds": 1.12,
+       "legs": 1,
+       "link": "https://www.sportybet.com/gh/?shareCode=D260D6",
+       "matches": [
+        "sr:match:71945496"
+       ]
+      }
+     ],
+     "footballcom": [
+      {
+       "code": "D260D6",
+       "totalOdds": 1.12,
+       "legs": 1,
+       "link": "https://www.football.com/gh/?shareCode=D260D6",
+       "matches": [
+        "sr:match:71945496"
+       ]
+      }
+     ],
+     "msport": [
+      {
+       "code": "B3XE3Q9",
+       "totalOdds": 1.12,
+       "legs": 1,
+       "link": "https://www.msport.com/gh/?shareCode=B3XE3Q9",
+       "matches": [
+        "sr:match:71945496"
+       ]
+      }
+     ],
+     "betika": [
+      {
+       "code": "pn6kyF",
+       "totalOdds": 1.13,
+       "legs": 1,
+       "link": "https://betika.com/en-gh/share/pn6kyF",
+       "matches": [
+        "sr:match:71945496"
+       ]
+      }
+     ]
+    },
+    "picks": [
+     {
+      "eventId": "sr:match:71945496",
+      "match": "Lecce v Inter",
+      "league": "Italy - Serie A",
+      "date": "2026-12-18",
+      "ko": "19:45",
+      "selection": "Over 1.5",
+      "odds": 1.12,
+      "marketId": "18",
+      "specifier": "total=1.5",
+      "outcomeId": "12",
+      "confidence": 0.773
+     }
+    ],
+    "dropped": [
+     {
+      "match": "Frosinone v Lazio",
+      "selection": "Over 1.5",
+      "reason": "failed site rules",
+      "odds": 1.1
+     }
+    ],
+    "bookedAt": "2026-12-17T06:01:06+00:00",
+    "meetsFloor": false,
+    "note": "1 of 2 picks still open (rest kicked off / vetoed); combined odds 1.12."
+   }
+  }
+ }
+}
