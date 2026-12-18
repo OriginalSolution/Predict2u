@@ -1,0 +1,352 @@
+{
+ "strategy": "hs15",
+ "name": "High-Scoring O1.5/O2.5",
+ "date": "2026-12-19",
+ "seen": 108,
+ "qualifying": 3,
+ "removed": {
+  "already on 2 codes": 14,
+  "Over 1.5 above 1.30": 21,
+  "no Over 1.5 price": 3,
+  "Over 1.5 under 1.20, no Over 2.5 under 1.55": 10,
+  "team averages under 1.5": 57
+ },
+ "rules": {
+  "min_scored": 1.5,
+  "min_conceded": 1.5,
+  "combine": "mean",
+  "min_season_games": 3,
+  "min_last_games": 5,
+  "last_n": 10,
+  "o15_min": 1.2,
+  "o15_max": 1.3,
+  "o25_max": 1.55,
+  "max_legs": 25,
+  "min_legs_per_code": 2
+ },
+ "booked": [
+  {
+   "id": "hs15-o15",
+   "label": "High-Scoring O1.5/O2.5 · Over 1.5",
+   "code": "C73K3M",
+   "total": 1.5,
+   "reason": null,
+   "link": "https://www.sportybet.com/gh/?shareCode=C73K3M",
+   "legs": [
+    {
+     "eventId": "sr:match:72942622",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.21,
+     "match": "Sisaket United FC v Sukhothai FC",
+     "home": "Sisaket United FC",
+     "away": "Sukhothai FC",
+     "league": "Thailand - Thai League 1",
+     "country": "Thailand",
+     "date": "2026-12-19",
+     "ko": "12:00",
+     "kickoff": "2026-12-19T12:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.67,
+       "conceded": 1.52,
+       "seasonGames": 11,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.6,
+       "conceded": 2.0,
+       "seasonGames": 12,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:76735522",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.24,
+     "match": "FC Limonest Dardilly Saint-Didier v FC Annecy",
+     "home": "FC Limonest Dardilly Saint-Didier",
+     "away": "FC Annecy",
+     "league": "France - Coupe de France",
+     "country": "France",
+     "date": "2026-12-19",
+     "ko": "14:30",
+     "kickoff": "2026-12-19T14:30:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.1,
+       "conceded": 1.7,
+       "seasonGames": null,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.3,
+       "conceded": 2.2,
+       "seasonGames": null,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    }
+   ]
+  },
+  {
+   "id": "hs15-master",
+   "label": "High-Scoring O1.5/O2.5 · Master",
+   "code": "D8QSQK",
+   "total": 2.15,
+   "reason": null,
+   "link": "https://www.sportybet.com/gh/?shareCode=D8QSQK",
+   "legs": [
+    {
+     "eventId": "sr:match:72942622",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.21,
+     "match": "Sisaket United FC v Sukhothai FC",
+     "home": "Sisaket United FC",
+     "away": "Sukhothai FC",
+     "league": "Thailand - Thai League 1",
+     "country": "Thailand",
+     "date": "2026-12-19",
+     "ko": "12:00",
+     "kickoff": "2026-12-19T12:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.67,
+       "conceded": 1.52,
+       "seasonGames": 11,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.6,
+       "conceded": 2.0,
+       "seasonGames": 12,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:76735522",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.24,
+     "match": "FC Limonest Dardilly Saint-Didier v FC Annecy",
+     "home": "FC Limonest Dardilly Saint-Didier",
+     "away": "FC Annecy",
+     "league": "France - Coupe de France",
+     "country": "France",
+     "date": "2026-12-19",
+     "ko": "14:30",
+     "kickoff": "2026-12-19T14:30:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.1,
+       "conceded": 1.7,
+       "seasonGames": null,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.3,
+       "conceded": 2.2,
+       "seasonGames": null,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72201780",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.43,
+     "match": "Dundee United v Kilmarnock FC",
+     "home": "Dundee United",
+     "away": "Kilmarnock FC",
+     "league": "Scotland - Premiership",
+     "country": "Scotland",
+     "date": "2026-12-19",
+     "ko": "15:00",
+     "kickoff": "2026-12-19T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.54,
+       "conceded": 1.83,
+       "seasonGames": 17,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.52,
+       "conceded": 1.98,
+       "seasonGames": 18,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    }
+   ]
+  }
+ ],
+ "bankersSlips": [
+  {
+   "codes": {
+    "sportybet": "C73K3M"
+   },
+   "legs": [
+    {
+     "date": "2026-12-19",
+     "kickoff": "2026-12-19T12:00:00Z",
+     "league": "Thailand - Thai League 1",
+     "match": "Sisaket United FC v Sukhothai FC",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.21,
+     "score": 0.785,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-19",
+     "kickoff": "2026-12-19T14:30:00Z",
+     "league": "France - Coupe de France",
+     "match": "FC Limonest Dardilly Saint-Didier v FC Annecy",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.24,
+     "score": 0.766,
+     "result": "pending"
+    }
+   ],
+   "house": true,
+   "name": "High-Scoring O1.5/O2.5 · Over 1.5",
+   "strategy": "High-Scoring O1.5/O2.5",
+   "hsId": "hs15-o15",
+   "floorExempt": true,
+   "dates": [
+    "2026-12-19"
+   ],
+   "date": "2026-12-19",
+   "firstKickoff": "2026-12-19T12:00:00Z",
+   "totalOdds": 1.5,
+   "combined": 0.6013,
+   "rating": 0.645,
+   "grade": "A",
+   "picks": 2,
+   "links": {
+    "sportybet": "https://www.sportybet.com/gh/?shareCode=C73K3M"
+   },
+   "label": "High-Scoring O1.5/O2.5 · Over 1.5",
+   "code": "C73K3M",
+   "link": "https://www.sportybet.com/gh/?shareCode=C73K3M"
+  },
+  {
+   "codes": {
+    "sportybet": "D8QSQK"
+   },
+   "legs": [
+    {
+     "date": "2026-12-19",
+     "kickoff": "2026-12-19T12:00:00Z",
+     "league": "Thailand - Thai League 1",
+     "match": "Sisaket United FC v Sukhothai FC",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.21,
+     "score": 0.785,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-19",
+     "kickoff": "2026-12-19T14:30:00Z",
+     "league": "France - Coupe de France",
+     "match": "FC Limonest Dardilly Saint-Didier v FC Annecy",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.24,
+     "score": 0.766,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-19",
+     "kickoff": "2026-12-19T15:00:00Z",
+     "league": "Scotland - Premiership",
+     "match": "Dundee United v Kilmarnock FC",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.43,
+     "score": 0.664,
+     "result": "pending"
+    }
+   ],
+   "house": true,
+   "name": "High-Scoring O1.5/O2.5 · Master",
+   "strategy": "High-Scoring O1.5/O2.5",
+   "hsId": "hs15-master",
+   "floorExempt": true,
+   "dates": [
+    "2026-12-19"
+   ],
+   "date": "2026-12-19",
+   "firstKickoff": "2026-12-19T12:00:00Z",
+   "totalOdds": 2.15,
+   "combined": 0.3993,
+   "rating": 0.51,
+   "grade": "B",
+   "picks": 3,
+   "links": {
+    "sportybet": "https://www.sportybet.com/gh/?shareCode=D8QSQK"
+   },
+   "label": "High-Scoring O1.5/O2.5 · Master",
+   "code": "D8QSQK",
+   "link": "https://www.sportybet.com/gh/?shareCode=D8QSQK"
+  }
+ ]
+}
