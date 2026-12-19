@@ -1,0 +1,451 @@
+{
+ "strategy": "hs15",
+ "name": "High-Scoring O1.5/O2.5",
+ "date": "2026-12-20",
+ "seen": 80,
+ "qualifying": 5,
+ "removed": {
+  "already on 2 codes": 3,
+  "Over 1.5 above 1.30": 23,
+  "Over 1.5 under 1.20, no Over 2.5 under 1.55": 7,
+  "no Over 1.5 price": 2,
+  "team averages under 1.5": 35,
+  "no stats": 5
+ },
+ "rules": {
+  "min_scored": 1.5,
+  "min_conceded": 1.5,
+  "combine": "mean",
+  "min_season_games": 3,
+  "min_last_games": 5,
+  "last_n": 10,
+  "o15_min": 1.2,
+  "o15_max": 1.3,
+  "o25_max": 1.55,
+  "max_legs": 25,
+  "min_legs_per_code": 2
+ },
+ "booked": [
+  {
+   "id": "hs15-o25",
+   "label": "High-Scoring O1.5/O2.5 · Over 2.5",
+   "code": "BRLPB6",
+   "total": 1.97,
+   "reason": null,
+   "link": "https://www.sportybet.com/gh/?shareCode=BRLPB6",
+   "legs": [
+    {
+     "eventId": "sr:match:72302272",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.37,
+     "match": "Sporting Hasselt v KSC Lokeren-Temse",
+     "home": "Sporting Hasselt",
+     "away": "KSC Lokeren-Temse",
+     "league": "Belgium - Challenger Pro League",
+     "country": "Belgium",
+     "date": "2026-12-20",
+     "ko": "15:00",
+     "kickoff": "2026-12-20T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.12,
+       "conceded": 1.71,
+       "seasonGames": 13,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.6,
+       "conceded": 1.58,
+       "seasonGames": 13,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72041334",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.44,
+     "match": "SC Cambuur v FC Groningen",
+     "home": "SC Cambuur",
+     "away": "FC Groningen",
+     "league": "Netherlands - Eredivisie",
+     "country": "Netherlands",
+     "date": "2026-12-20",
+     "ko": "13:30",
+     "kickoff": "2026-12-20T13:30:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.25,
+       "conceded": 1.94,
+       "seasonGames": 16,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.34,
+       "conceded": 2.54,
+       "seasonGames": 16,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    }
+   ]
+  },
+  {
+   "id": "hs15-master",
+   "label": "High-Scoring O1.5/O2.5 · Master",
+   "code": "9J0H8Z",
+   "total": 4.66,
+   "reason": null,
+   "link": "https://www.sportybet.com/gh/?shareCode=9J0H8Z",
+   "legs": [
+    {
+     "eventId": "sr:match:76735576",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.25,
+     "match": "US Saint Omer v Racing Besancon",
+     "home": "US Saint Omer",
+     "away": "Racing Besancon",
+     "league": "France - Coupe de France",
+     "country": "France",
+     "date": "2026-12-20",
+     "ko": "16:30",
+     "kickoff": "2026-12-20T16:30:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 3.88,
+       "conceded": 3.5,
+       "seasonGames": null,
+       "lastGames": 8
+      },
+      "away": {
+       "ok": true,
+       "scored": 3.17,
+       "conceded": 2.0,
+       "seasonGames": null,
+       "lastGames": 6
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:76735556",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.35,
+     "match": "Sable FC v Rennes",
+     "home": "Sable FC",
+     "away": "Rennes",
+     "league": "France - Coupe de France",
+     "country": "France",
+     "date": "2026-12-20",
+     "ko": "13:45",
+     "kickoff": "2026-12-20T13:45:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 3.43,
+       "conceded": 3.14,
+       "seasonGames": null,
+       "lastGames": 7
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.0,
+       "conceded": 2.0,
+       "seasonGames": null,
+       "lastGames": 10
+      }
+     },
+     "free": 1
+    },
+    {
+     "eventId": "sr:match:72302272",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.37,
+     "match": "Sporting Hasselt v KSC Lokeren-Temse",
+     "home": "Sporting Hasselt",
+     "away": "KSC Lokeren-Temse",
+     "league": "Belgium - Challenger Pro League",
+     "country": "Belgium",
+     "date": "2026-12-20",
+     "ko": "15:00",
+     "kickoff": "2026-12-20T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.12,
+       "conceded": 1.71,
+       "seasonGames": 13,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.6,
+       "conceded": 1.58,
+       "seasonGames": 13,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72041330",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.4,
+     "match": "NEC Nijmegen v ADO Den Haag",
+     "home": "NEC Nijmegen",
+     "away": "ADO Den Haag",
+     "league": "Netherlands - Eredivisie",
+     "country": "Netherlands",
+     "date": "2026-12-20",
+     "ko": "11:15",
+     "kickoff": "2026-12-20T11:15:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.83,
+       "conceded": 1.56,
+       "seasonGames": 16,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.58,
+       "conceded": 2.22,
+       "seasonGames": 15,
+       "lastGames": 10
+      }
+     },
+     "free": 1
+    },
+    {
+     "eventId": "sr:match:72041334",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.44,
+     "match": "SC Cambuur v FC Groningen",
+     "home": "SC Cambuur",
+     "away": "FC Groningen",
+     "league": "Netherlands - Eredivisie",
+     "country": "Netherlands",
+     "date": "2026-12-20",
+     "ko": "13:30",
+     "kickoff": "2026-12-20T13:30:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.25,
+       "conceded": 1.94,
+       "seasonGames": 16,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.34,
+       "conceded": 2.54,
+       "seasonGames": 16,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    }
+   ]
+  }
+ ],
+ "bankersSlips": [
+  {
+   "codes": {
+    "sportybet": "BRLPB6"
+   },
+   "legs": [
+    {
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T13:30:00Z",
+     "league": "Netherlands - Eredivisie",
+     "match": "SC Cambuur v FC Groningen",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.44,
+     "score": 0.66,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T15:00:00Z",
+     "league": "Belgium - Challenger Pro League",
+     "match": "Sporting Hasselt v KSC Lokeren-Temse",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.37,
+     "score": 0.693,
+     "result": "pending"
+    }
+   ],
+   "house": true,
+   "name": "High-Scoring O1.5/O2.5 · Over 2.5",
+   "strategy": "High-Scoring O1.5/O2.5",
+   "hsId": "hs15-o25",
+   "floorExempt": true,
+   "dates": [
+    "2026-12-20"
+   ],
+   "date": "2026-12-20",
+   "firstKickoff": "2026-12-20T13:30:00Z",
+   "totalOdds": 1.97,
+   "combined": 0.4574,
+   "rating": 0.534,
+   "grade": "B",
+   "picks": 2,
+   "links": {
+    "sportybet": "https://www.sportybet.com/gh/?shareCode=BRLPB6"
+   },
+   "label": "High-Scoring O1.5/O2.5 · Over 2.5",
+   "code": "BRLPB6",
+   "link": "https://www.sportybet.com/gh/?shareCode=BRLPB6"
+  },
+  {
+   "codes": {
+    "sportybet": "9J0H8Z"
+   },
+   "legs": [
+    {
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T11:15:00Z",
+     "league": "Netherlands - Eredivisie",
+     "match": "NEC Nijmegen v ADO Den Haag",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.4,
+     "score": 0.679,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T13:30:00Z",
+     "league": "Netherlands - Eredivisie",
+     "match": "SC Cambuur v FC Groningen",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.44,
+     "score": 0.66,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T13:45:00Z",
+     "league": "France - Coupe de France",
+     "match": "Sable FC v Rennes",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.35,
+     "score": 0.704,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T15:00:00Z",
+     "league": "Belgium - Challenger Pro League",
+     "match": "Sporting Hasselt v KSC Lokeren-Temse",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.37,
+     "score": 0.693,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-20",
+     "kickoff": "2026-12-20T16:30:00Z",
+     "league": "France - Coupe de France",
+     "match": "US Saint Omer v Racing Besancon",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.25,
+     "score": 0.76,
+     "result": "pending"
+    }
+   ],
+   "house": true,
+   "name": "High-Scoring O1.5/O2.5 · Master",
+   "strategy": "High-Scoring O1.5/O2.5",
+   "hsId": "hs15-master",
+   "floorExempt": true,
+   "dates": [
+    "2026-12-20"
+   ],
+   "date": "2026-12-20",
+   "firstKickoff": "2026-12-20T11:15:00Z",
+   "totalOdds": 4.66,
+   "combined": 0.1662,
+   "rating": 0.352,
+   "grade": "B",
+   "picks": 5,
+   "links": {
+    "sportybet": "https://www.sportybet.com/gh/?shareCode=9J0H8Z"
+   },
+   "label": "High-Scoring O1.5/O2.5 · Master",
+   "code": "9J0H8Z",
+   "link": "https://www.sportybet.com/gh/?shareCode=9J0H8Z"
+  }
+ ]
+}
