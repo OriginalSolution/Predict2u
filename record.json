@@ -1,28 +1,28 @@
 {
- "DATA_UPDATED": "2026-12-20T10:16:14Z",
+ "DATA_UPDATED": "2026-12-20T12:16:22Z",
  "stakeCurrency": "GHS",
  "flatStake": 10.0,
  "note": "Figures use only settled booking codes from our published slips. Pending codes are excluded. ROI assumes a flat GH₵10 stake on every settled code (no cash-out). The same slip booked on several sites is counted once in the headline, and once per site in the by-site table.",
  "overall": {
-  "n": 1373,
+  "n": 1374,
   "won": 180,
-  "lost": 1193,
+  "lost": 1194,
   "winRate": 13.1,
   "stake": 10.0,
-  "staked": 13730.0,
+  "staked": 13740.0,
   "returned": 22172.6,
-  "profit": 8442.6,
-  "roi": 61.5,
-  "pending": 1421,
-  "codesSettled": 3783,
+  "profit": 8432.6,
+  "roi": 61.4,
+  "pending": 1420,
+  "codesSettled": 3784,
   "codesWon": 699,
-  "codesLost": 3084
+  "codesLost": 3085
  },
  "streak": {
   "current": "lost",
-  "currentLen": 69,
+  "currentLen": 70,
   "bestWin": 4,
-  "bestLoss": 69
+  "bestLoss": 70
  },
  "byType": [
   {
@@ -38,15 +38,15 @@
    "key": "hot"
   },
   {
-   "n": 531,
+   "n": 532,
    "won": 16,
-   "lost": 515,
+   "lost": 516,
    "winRate": 3.0,
    "stake": 10.0,
-   "staked": 5310.0,
+   "staked": 5320.0,
    "returned": 1040.0,
-   "profit": -4270.0,
-   "roi": -80.4,
+   "profit": -4280.0,
+   "roi": -80.5,
    "key": "high-odds"
   },
   {
@@ -124,15 +124,15 @@
  ],
  "bySite": [
   {
-   "n": 1338,
+   "n": 1339,
    "won": 153,
-   "lost": 1185,
+   "lost": 1186,
    "winRate": 11.4,
    "stake": 10.0,
-   "staked": 13380.0,
+   "staked": 13390.0,
    "returned": 16739.9,
-   "profit": 3359.9,
-   "roi": 25.1,
+   "profit": 3349.9,
+   "roi": 25.0,
    "key": "sportybet"
   },
   {
@@ -222,15 +222,15 @@
    "key": "Over 0.5"
   },
   {
-   "n": 408,
+   "n": 409,
    "won": 19,
-   "lost": 389,
-   "winRate": 4.7,
+   "lost": 390,
+   "winRate": 4.6,
    "stake": 10.0,
-   "staked": 4080.0,
+   "staked": 4090.0,
    "returned": 475.9,
-   "profit": -3604.1,
-   "roi": -88.3,
+   "profit": -3614.1,
+   "roi": -88.4,
    "key": "Over 2.5"
   },
   {
@@ -392,14 +392,14 @@
    "key": "2026-12-19"
   },
   {
-   "n": 22,
+   "n": 23,
    "won": 0,
-   "lost": 22,
+   "lost": 23,
    "winRate": 0.0,
    "stake": 10.0,
-   "staked": 220.0,
+   "staked": 230.0,
    "returned": 0,
-   "profit": -220.0,
+   "profit": -230.0,
    "roi": -100.0,
    "key": "2026-12-18"
   },
@@ -945,9 +945,9 @@
   }
  ],
  "picks": {
-  "settled": 8519,
-  "won": 6311,
-  "lost": 2208,
+  "settled": 8530,
+  "won": 6320,
+  "lost": 2210,
   "winRate": 74.1
  },
  "recent": [
@@ -3556,14 +3556,14 @@
     {
      "match": "KVC Westerlo v Gent",
      "selection": "Over 0.5",
-     "odds": 1.21,
+     "odds": 1.2,
      "result": "pending",
      "score": null
     },
     {
      "match": "Sunderland AFC v Crystal Palace",
      "selection": "Over 0.5",
-     "odds": 1.06,
+     "odds": 1.07,
      "result": "pending",
      "score": null
     },
@@ -3654,7 +3654,7 @@
     {
      "match": "RC Deportivo de A Coruna v Real Madrid",
      "selection": "Real Madrid",
-     "odds": 1.21,
+     "odds": 1.22,
      "result": "pending",
      "score": null
     },
@@ -3710,7 +3710,7 @@
     {
      "match": "Fiorentina v Bologna",
      "selection": "Under 2.5",
-     "odds": 1.11,
+     "odds": 1.14,
      "result": "pending",
      "score": null
     },
@@ -3738,7 +3738,7 @@
     {
      "match": "Getafe v Levante",
      "selection": "Over 1.5",
-     "odds": 1.35,
+     "odds": 1.33,
      "result": "pending",
      "score": null
     },
@@ -3760,7 +3760,7 @@
      "match": "FC Utrecht v SC Heerenveen",
      "selection": "Over 1.5",
      "odds": 17.0,
-     "result": "lost",
+     "result": "pending",
      "score": "0:0"
     }
    ]
@@ -3843,7 +3843,7 @@
     {
      "match": "Alaves v Elche CF",
      "selection": "Over 1.5",
-     "odds": 1.27,
+     "odds": 1.28,
      "result": "pending",
      "score": null
     },
@@ -3878,7 +3878,7 @@
     {
      "match": "Olympiacos v Panaitolikos Agrinio",
      "selection": "Over 1.5",
-     "odds": 1.18,
+     "odds": 1.17,
      "result": "pending",
      "score": null
     },
@@ -3913,9 +3913,9 @@
     {
      "match": "NEC Nijmegen v ADO Den Haag",
      "selection": "Over 1.5",
-     "odds": 1.12,
+     "odds": 1.15,
      "result": "pending",
-     "score": null
+     "score": "0:0"
     },
     {
      "match": "Bristol City v Cardiff City",
@@ -4209,7 +4209,7 @@
      "selection": "Over 1.5",
      "odds": 1.15,
      "result": "lost",
-     "score": "0:0"
+     "score": null
     }
    ]
   },
@@ -4657,7 +4657,7 @@
      "selection": "Over 1.5",
      "odds": 3.4,
      "result": "lost",
-     "score": "0:0"
+     "score": null
     }
    ]
   },
@@ -4900,14 +4900,14 @@
     {
      "match": "KVC Westerlo v KAA Gent",
      "selection": "Over 0.5",
-     "odds": 1.21,
+     "odds": 1.2,
      "result": "pending",
      "score": null
     },
     {
      "match": "Sunderland AFC v Crystal Palace",
      "selection": "Over 0.5",
-     "odds": 1.06,
+     "odds": 1.07,
      "result": "pending",
      "score": null
     },
@@ -4998,7 +4998,7 @@
     {
      "match": "RC Deportivo de A Coruna v Real Madrid",
      "selection": "Real Madrid",
-     "odds": 1.21,
+     "odds": 1.22,
      "result": "pending",
      "score": null
     },
@@ -5054,7 +5054,7 @@
     {
      "match": "Fiorentina v Bologna",
      "selection": "Under 2.5",
-     "odds": 1.11,
+     "odds": 1.14,
      "result": "pending",
      "score": null
     },
@@ -5075,7 +5075,7 @@
     {
      "match": "Getafe v Levante",
      "selection": "Over 1.5",
-     "odds": 1.35,
+     "odds": 1.33,
      "result": "pending",
      "score": null
     },
@@ -5097,7 +5097,7 @@
      "match": "FC Utrecht v SC Heerenveen",
      "selection": "Over 1.5",
      "odds": 17.0,
-     "result": "lost",
+     "result": "pending",
      "score": "0:0"
     }
    ]
@@ -5322,7 +5322,7 @@
      "selection": "Over 1.5",
      "odds": 1.15,
      "result": "lost",
-     "score": "0:0"
+     "score": null
     }
    ]
   },
