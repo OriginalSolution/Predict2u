@@ -81,12 +81,33 @@ async function fetchJson(url, attempt = 0) {
   }
 }
 
+function curlJson(url) {
+  try {
+    const h = headers();
+    const args = ['-s', '-m', '40', '-A', h['User-Agent'], '-H', 'Accept: application/json'];
+    const raw = require('child_process').spawnSync('curl', [...args, String(url)], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }).stdout || '';
+    return raw.trim().startsWith('{') ? JSON.parse(raw) : null;
+  } catch (e) {
+    return null;
+  }
+}
+
 async function call(path, params = {}) {
   const url = new URL(`${BASE}${path}`);
   for (const [k, v] of Object.entries(params)) {
     if (v !== undefined && v !== null && v !== '') url.searchParams.set(k, String(v));
   }
-  const body = await fetchJson(url);
+  let body = await fetchJson(url);
+  if (body?.bizCode !== 10000 && /rate limit/i.test(String(body?.innerMsg || body?.message || ''))) {
+    // SportyBet rate-limits the Node fetch from GitHub runners; the engine's curl
+    // requests to the same endpoint still succeed, so retry this page with curl.
+    for (let i = 0; i < 3 && body?.bizCode !== 10000; i += 1) {
+      await sleep(1500 * (i + 1));
+      const alt = curlJson(url);
+      if (alt) body = alt;
+    }
+    if (body?.bizCode === 10000) console.warn('SportyBet ' + path + ' recovered via curl fallback');
+  }
   if (body?.bizCode !== 10000) {
     throw new Error(`SportyBet ${path} blocked: ${body?.innerMsg || body?.message || body?.bizCode}`);
   }
