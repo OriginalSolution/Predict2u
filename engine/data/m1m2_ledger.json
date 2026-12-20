@@ -4285,6 +4285,70 @@
     }
    ],
    "mixed": "not built (no team-2+ leg cleared the gates)"
+  },
+  "2026-12-20": {
+   "built": "2026-12-20 21:46 GMT",
+   "slips": {
+    "M1": {
+     "name": "M1 Team or Over 2.5",
+     "codes": {
+      "sportybet": "ATT2DB",
+      "footballcom": "ATT2DB",
+      "msport": "B3YW17W"
+     },
+     "total": 1.16,
+     "legs": 2,
+     "meetsFloor": false,
+     "result": "pending"
+    },
+    "M2": {
+     "name": "M2 Double Chance & Over 1.5",
+     "codes": {
+      "sportybet": "CVP87F",
+      "footballcom": "CVP87F",
+      "msport": "B3YW184",
+      "betika": "HDdvz6"
+     },
+     "total": 1.21,
+     "legs": 2,
+     "meetsFloor": false,
+     "result": "pending"
+    },
+    "MIXED": {
+     "name": "M1/M2 team 2+",
+     "codes": {
+      "sportybet": "APZMJM",
+      "footballcom": "APZMJM",
+      "msport": "B3YW18A",
+      "betika": "sACC3Z"
+     },
+     "total": 1.45,
+     "legs": 2,
+     "meetsFloor": false,
+     "result": "pending"
+    }
+   },
+   "dropped": [
+    {
+     "match": "Ross County FC v Montrose FC",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Scotland - League 1: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "Ross County FC v Montrose FC",
+     "rule": "M2",
+     "selection": "Home/Draw & Over 1.5",
+     "reason": "both teams in league top 5 (1 v 4/10)"
+    },
+    {
+     "match": "Al-Riyadh SC v Al Hilal SFC",
+     "rule": "M1",
+     "selection": "Away or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Saudi Arabia - Saudi Pro League: non-goals market Away or Over 2.5 not allowed"
+    }
+   ],
+   "mixed": "built"
   }
  }
 }
