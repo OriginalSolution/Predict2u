@@ -230,6 +230,11 @@ self.addEventListener('fetch',event=>{
     return;
   }
 
+  if(/\/(?:site\/(?:index|bookings)\.json|site\/leagues\/[^/]+\.json|ledger\.jsonl)$/.test(url.pathname)){
+    event.respondWith(networkFirst(request, DATA_NETWORK_TIMEOUT));
+    return;
+  }
+
   if(/(?:data\.js|current-data\.js|data-meta\.json|fixtures\.js|fixture-snapshot-report\.json|site-health\.json|push-event-snapshot\.json|engine-learning-report\.json|model-governance-report\.json|engine-consensus-report\.json|match-context-report\.json|odds-api-coverage\.json)$/.test(url.pathname)){
     event.respondWith(networkFirst(request, DATA_NETWORK_TIMEOUT));
     return;

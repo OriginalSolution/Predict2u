@@ -1,0 +1,15 @@
+{
+  "name": "match-model-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Venue-split Poisson football model for nightly runs on SportyBet data, with a website for the picks.",
+  "type": "commonjs",
+  "main": "engine.js",
+  "scripts": {
+    "test": "node test.js",
+    "predict": "node run.js predict",
+    "settle": "node run.js settle",
+    "report": "node run.js report"
+  },
+  "engines": { "node": ">=14" }
+}
