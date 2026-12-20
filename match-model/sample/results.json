@@ -1,0 +1,37 @@
+{
+ "_note": "Dummy scores for testing the settle step only. These are not real results.",
+ "results": [
+  {
+   "id": "sample-1",
+   "score": "3-0"
+  },
+  {
+   "id": "sample-2",
+   "score": "2-2",
+   "closing": {
+    "1X2": {
+     "1": 1.9,
+     "X": 3.95,
+     "2": 3.7
+    },
+    "GG/NG": {
+     "yes": 1.47,
+     "no": 2.55
+    }
+   }
+  },
+  {
+   "id": "sample-3",
+   "homeGoals": 1,
+   "awayGoals": 2
+  },
+  {
+   "id": "sample-4",
+   "score": "0-1"
+  },
+  {
+   "id": "sample-5",
+   "status": "postponed"
+  }
+ ]
+}
