@@ -1,26 +1,26 @@
 {
- "DATA_UPDATED": "2026-12-20T06:16:19Z",
+ "DATA_UPDATED": "2026-12-20T07:05:10Z",
  "stakeCurrency": "GHS",
  "flatStake": 10.0,
  "note": "Figures use only settled booking codes from our published slips. Pending codes are excluded. ROI assumes a flat GH₵10 stake on every settled code (no cash-out). The same slip booked on several sites is counted once in the headline, and once per site in the by-site table.",
  "overall": {
-  "n": 1366,
+  "n": 1367,
   "won": 180,
-  "lost": 1186,
+  "lost": 1187,
   "winRate": 13.2,
   "stake": 10.0,
-  "staked": 13660.0,
+  "staked": 13670.0,
   "returned": 22172.6,
-  "profit": 8512.6,
-  "roi": 62.3,
-  "pending": 1437,
-  "codesSettled": 3767,
+  "profit": 8502.6,
+  "roi": 62.2,
+  "pending": 1436,
+  "codesSettled": 3768,
   "codesWon": 699,
-  "codesLost": 3068
+  "codesLost": 3069
  },
  "streak": {
   "current": "lost",
-  "currentLen": 62,
+  "currentLen": 63,
   "bestWin": 4,
   "bestLoss": 63
  },
@@ -50,15 +50,15 @@
    "key": "high-odds"
   },
   {
-   "n": 246,
+   "n": 247,
    "won": 21,
-   "lost": 225,
+   "lost": 226,
    "winRate": 8.5,
    "stake": 10.0,
-   "staked": 2460.0,
+   "staked": 2470.0,
    "returned": 647.2,
-   "profit": -1812.8,
-   "roi": -73.7,
+   "profit": -1822.8,
+   "roi": -73.8,
    "key": "slip"
   },
   {
@@ -124,15 +124,15 @@
  ],
  "bySite": [
   {
-   "n": 1334,
+   "n": 1335,
    "won": 153,
-   "lost": 1181,
+   "lost": 1182,
    "winRate": 11.5,
    "stake": 10.0,
-   "staked": 13340.0,
+   "staked": 13350.0,
    "returned": 16739.9,
-   "profit": 3399.9,
-   "roi": 25.5,
+   "profit": 3389.9,
+   "roi": 25.4,
    "key": "sportybet"
   },
   {
@@ -186,15 +186,15 @@
  ],
  "byMarket": [
   {
-   "n": 1172,
+   "n": 1173,
    "won": 190,
-   "lost": 982,
+   "lost": 983,
    "winRate": 16.2,
    "stake": 10.0,
-   "staked": 11720.0,
+   "staked": 11730.0,
    "returned": 9163.1,
-   "profit": -2556.9,
-   "roi": -21.8,
+   "profit": -2566.9,
+   "roi": -21.9,
    "key": "Over 1.5"
   },
   {
@@ -404,14 +404,14 @@
    "key": "2026-12-18"
   },
   {
-   "n": 10,
+   "n": 11,
    "won": 0,
-   "lost": 10,
+   "lost": 11,
    "winRate": 0.0,
    "stake": 10.0,
-   "staked": 100.0,
+   "staked": 110.0,
    "returned": 0,
-   "profit": -100.0,
+   "profit": -110.0,
    "roi": -100.0,
    "key": "2026-12-17"
   },
@@ -945,10 +945,10 @@
   }
  ],
  "picks": {
-  "settled": 8511,
-  "won": 6304,
-  "lost": 2207,
-  "winRate": 74.1
+  "settled": 8513,
+  "won": 6303,
+  "lost": 2210,
+  "winRate": 74.0
  },
  "recent": [
   {
@@ -3591,7 +3591,7 @@
     {
      "match": "Union Berlin v Hoffenheim",
      "selection": "Over 0.5",
-     "odds": 1.25,
+     "odds": 1.24,
      "result": "pending",
      "score": null
     },
@@ -7162,7 +7162,7 @@
      "match": "Semen Padang FC v PSGC Ciamis",
      "selection": "Over 1.5",
      "odds": 1.6,
-     "result": "won",
+     "result": "pending",
      "score": "2:1"
     },
     {
@@ -7253,7 +7253,7 @@
      "match": "Throttur v Víkingur",
      "selection": "Yes",
      "odds": 6.5,
-     "result": "lost",
+     "result": "pending",
      "score": "0:2"
     },
     {
@@ -7806,7 +7806,7 @@
      "match": "FC Twente Enschede v FC Kairat Almaty",
      "selection": "Over 1.5",
      "odds": 7.25,
-     "result": "pending",
+     "result": "lost",
      "score": "1:0"
     },
     {
@@ -7869,7 +7869,7 @@
      "match": "Sepahan SC v Aluminium Arak",
      "selection": "Sepahan SC",
      "odds": 1.11,
-     "result": "pending",
+     "result": "lost",
      "score": "0:1"
     },
     {
