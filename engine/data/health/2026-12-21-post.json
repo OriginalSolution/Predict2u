@@ -1,39 +1,25 @@
 {
- "checkedAt": "2026-12-07T23:15:31Z",
+ "checkedAt": "2026-12-21T07:30:42Z",
  "mode": "post",
  "ok": false,
  "problems": [
   {
    "area": "site",
-   "msg": "data-meta.json is stale: last updated 2026-12-02 15:20 GMT (128h ago, limit 8h)"
-  },
-  {
-   "area": "site",
-   "msg": "fixtures.js is stale: last updated 2026-12-02 15:19 GMT (128h ago, limit 8h)"
-  },
-  {
-   "area": "site",
-   "msg": "sportybet-odds.js is stale: last updated 2026-12-02 15:19 GMT (128h ago, limit 8h)"
-  },
-  {
-   "area": "site",
-   "msg": "current-data.js is stale: last updated 2026-12-02 15:20 GMT (128h ago, limit 8h)"
+   "msg": "live-scores.json is stale: last updated 2026-12-20 22:25 GMT (9h ago, limit 4h)"
   },
   {
    "area": "actions",
-   "msg": "sportybet-odds.yml failed for its 21:19 GMT slot (https://github.com/OriginalSolution/Predict2u/actions/runs/47921486897)",
-   "healed": true
+   "msg": "weekly-digest.yml failed for its 18:00 GMT slot (https://github.com/OriginalSolution/Predict2u/actions/runs/50678204566)"
   }
  ],
  "warnings": [
   {
    "area": "codes",
-   "msg": "4 of 302 published live codes no longer load or have no match left; hidden via dead-codes.json: sportybet C1WQAS (every match has started), footballcom C1WQAS (every match has started), betika NsG47h (Sorry. The picks in this betslip are unavailable.), betpawa UERGT5S (every match has started)"
+   "msg": "6 of 103 published live codes no longer load or have no match left; hidden via dead-codes.json: betpawa missing (BOOKING_CODE_NOT_FOUND), betpawa None (BOOKING_CODE_INVALID), sportybet None (The code is invalid.), footballcom None (The code is invalid.), msport None (The code is invalid.), betika None (Sorry. We can't find this betslip.)"
   }
  ],
  "healed": [
-  "hid 4 dead codes on the site (dead-codes.json)",
-  "re-ran sportybet-odds.yml"
+  "hid 6 dead codes on the site (dead-codes.json)"
  ],
  "passed": [
   {
@@ -54,39 +40,51 @@
   },
   {
    "area": "site",
-   "msg": "home-picks.json fresh (1.2h old)"
+   "msg": "home-picks.json fresh (0.5h old)"
   },
   {
    "area": "site",
-   "msg": "picks.json fresh (1.2h old)"
+   "msg": "picks.json fresh (9.4h old)"
   },
   {
    "area": "site",
-   "msg": "high_odds.json fresh (1.0h old)"
+   "msg": "high_odds.json fresh (0.5h old)"
   },
   {
    "area": "site",
-   "msg": "hot-picks.json fresh (1.2h old)"
+   "msg": "hot-picks.json fresh (7.0h old)"
   },
   {
    "area": "site",
-   "msg": "record.json fresh (1.0h old)"
+   "msg": "record.json fresh (1.2h old)"
   },
   {
    "area": "site",
-   "msg": "news-hub.json fresh (0.2h old)"
+   "msg": "news-hub.json fresh (0.1h old)"
   },
   {
    "area": "site",
-   "msg": "live-scores.json fresh (0.8h old)"
+   "msg": "data-meta.json fresh (1.2h old)"
   },
   {
    "area": "site",
-   "msg": "staked-codes.json fresh (0.2h old)"
+   "msg": "staked-codes.json fresh (0.1h old)"
+  },
+  {
+   "area": "site",
+   "msg": "fixtures.js fresh (1.2h old)"
+  },
+  {
+   "area": "site",
+   "msg": "sportybet-odds.js fresh (1.2h old)"
+  },
+  {
+   "area": "site",
+   "msg": "current-data.js fresh (1.2h old)"
   },
   {
    "area": "favourites",
-   "msg": "favourites by league: 6 leagues, 28 fixtures on the site"
+   "msg": "favourites by league: 17 leagues, 36 fixtures on the site"
   },
   {
    "area": "actions",
@@ -146,19 +144,23 @@
   },
   {
    "area": "actions",
-   "msg": "engine-settle.yml 22:15 slot succeeded"
+   "msg": "engine-settle.yml 06:15 slot succeeded"
   },
   {
    "area": "actions",
-   "msg": "engine-self-heal.yml 22:15 slot succeeded"
+   "msg": "sportybet-odds.yml 06:19 slot succeeded"
   },
   {
    "area": "actions",
-   "msg": "daymasters-guard.yml 22:40 slot succeeded"
+   "msg": "engine-self-heal.yml 06:15 slot succeeded"
   },
   {
    "area": "actions",
-   "msg": "engine-refresh.yml 22:25 slot succeeded"
+   "msg": "daymasters-guard.yml 07:10 slot succeeded"
+  },
+  {
+   "area": "actions",
+   "msg": "engine-refresh.yml 06:25 slot succeeded"
   },
   {
    "area": "actions",
@@ -178,15 +180,15 @@
   },
   {
    "area": "actions",
-   "msg": "engine-health.yml 18:00 slot succeeded"
+   "msg": "engine-health.yml 23:15 slot succeeded"
   },
   {
    "area": "actions",
-   "msg": "engine-watchdog.yml 22:35 slot succeeded"
+   "msg": "engine-watchdog.yml 07:05 slot succeeded"
   },
   {
    "area": "actions",
-   "msg": "monitor.yml 19:17 slot is running"
+   "msg": "monitor.yml 01:17 slot succeeded"
   },
   {
    "area": "registry",
@@ -195,38 +197,54 @@
  ],
  "sections": {
   "codes": {
-   "checked": 302,
+   "checked": 103,
    "dead": [
     {
-     "book": "sportybet",
-     "code": "C1WQAS",
-     "reason": "every match has started",
+     "book": "betpawa",
+     "code": "missing",
+     "reason": "BOOKING_CODE_NOT_FOUND",
      "in": [
-      "high_odds.json"
-     ]
-    },
-    {
-     "book": "footballcom",
-     "code": "C1WQAS",
-     "reason": "every match has started",
-     "in": [
-      "high_odds.json"
-     ]
-    },
-    {
-     "book": "betika",
-     "code": "NsG47h",
-     "reason": "Sorry. The picks in this betslip are unavailable.",
-     "in": [
-      "high_odds.json"
+      "home-picks.json"
      ]
     },
     {
      "book": "betpawa",
-     "code": "UERGT5S",
-     "reason": "every match has started",
+     "code": "None",
+     "reason": "BOOKING_CODE_INVALID",
      "in": [
-      "high_odds.json"
+      "home-picks.json"
+     ]
+    },
+    {
+     "book": "sportybet",
+     "code": "None",
+     "reason": "The code is invalid.",
+     "in": [
+      "home-picks.json"
+     ]
+    },
+    {
+     "book": "footballcom",
+     "code": "None",
+     "reason": "The code is invalid.",
+     "in": [
+      "home-picks.json"
+     ]
+    },
+    {
+     "book": "msport",
+     "code": "None",
+     "reason": "The code is invalid.",
+     "in": [
+      "home-picks.json"
+     ]
+    },
+    {
+     "book": "betika",
+     "code": "None",
+     "reason": "Sorry. We can't find this betslip.",
+     "in": [
+      "home-picks.json"
      ]
     }
    ],
