@@ -4349,6 +4349,105 @@
     }
    ],
    "mixed": "built"
+  },
+  "2026-12-21": {
+   "built": "2026-12-21 21:46 GMT",
+   "slips": {
+    "M1": {
+     "name": "M1 Team or Over 2.5",
+     "codes": {
+      "sportybet": "EPYLLN",
+      "footballcom": "EPYLLN",
+      "msport": "B3Z58WK"
+     },
+     "total": 1.09,
+     "legs": 1,
+     "meetsFloor": false,
+     "result": "pending"
+    },
+    "MIXED": {
+     "name": "M1/M2 team 2+",
+     "codes": {
+      "sportybet": "9DDK1B",
+      "footballcom": "9DDK1B",
+      "msport": "B3Z58WY",
+      "betika": "NERvNh"
+     },
+     "total": 1.5,
+     "legs": 2,
+     "meetsFloor": false,
+     "result": "pending"
+    }
+   },
+   "dropped": [
+    {
+     "match": "Kasimpasa Istanbul v Malatya Yesilyurt Belediyespor",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Turkiye - Turkiye Kupasi: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "Kasimpasa Istanbul v Malatya Yesilyurt Belediyespor",
+     "rule": "T2",
+     "selection": "Home over 1.5 goals",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Adana 1954 FK v Amed Sportif Faaliyetler",
+     "rule": "M1",
+     "selection": "Away or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Turkiye - Turkiye Kupasi: non-goals market Away or Over 2.5 not allowed"
+    },
+    {
+     "match": "Adana 1954 FK v Amed Sportif Faaliyetler",
+     "rule": "T2",
+     "selection": "Away over 1.5 goals",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Fenerbahce Istanbul v 24Erzincanspor",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Turkiye - Turkiye Kupasi: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "Fenerbahce Istanbul v 24Erzincanspor",
+     "rule": "M2",
+     "selection": "Home/Draw & Over 1.5",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Fenerbahce Istanbul v 24Erzincanspor",
+     "rule": "T2",
+     "selection": "Home over 1.5 goals",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Ross County FC v Montrose FC",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Scotland - League 1: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "Ross County FC v Montrose FC",
+     "rule": "M2",
+     "selection": "Home/Draw & Over 1.5",
+     "reason": "both teams in league top 5 (1 v 4/10)"
+    },
+    {
+     "match": "Aris Thessaloniki v Niki Volou 1924 PAE",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Greece - Greece Cup: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "PAOK v AE Larissa FC",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Greece - Greece Cup: non-goals market Home Team or Over 2.5 not allowed"
+    }
+   ],
+   "mixed": "built"
   }
  }
 }
