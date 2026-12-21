@@ -1,22 +1,22 @@
 {
- "DATA_UPDATED": "2026-12-21T06:16:29Z",
+ "DATA_UPDATED": "2026-12-21T07:52:37Z",
  "stakeCurrency": "GHS",
  "flatStake": 10.0,
  "note": "Figures use only settled booking codes from our published slips. Pending codes are excluded. ROI assumes a flat GH₵10 stake on every settled code (no cash-out). The same slip booked on several sites is counted once in the headline, and once per site in the by-site table.",
  "overall": {
-  "n": 1394,
+  "n": 1398,
   "won": 183,
-  "lost": 1211,
+  "lost": 1215,
   "winRate": 13.1,
   "stake": 10.0,
-  "staked": 13940.0,
+  "staked": 13980.0,
   "returned": 22232.4,
-  "profit": 8292.4,
-  "roi": 59.5,
-  "pending": 1456,
-  "codesSettled": 3807,
+  "profit": 8252.4,
+  "roi": 59.0,
+  "pending": 1440,
+  "codesSettled": 3823,
   "codesWon": 702,
-  "codesLost": 3105
+  "codesLost": 3121
  },
  "streak": {
   "current": "lost",
@@ -26,15 +26,15 @@
  },
  "byType": [
   {
-   "n": 555,
+   "n": 558,
    "won": 142,
-   "lost": 413,
-   "winRate": 25.6,
+   "lost": 416,
+   "winRate": 25.4,
    "stake": 10.0,
-   "staked": 5550.0,
+   "staked": 5580.0,
    "returned": 20463.2,
-   "profit": 14913.2,
-   "roi": 268.7,
+   "profit": 14883.2,
+   "roi": 266.7,
    "key": "hot"
   },
   {
@@ -50,15 +50,15 @@
    "key": "high-odds"
   },
   {
-   "n": 250,
+   "n": 251,
    "won": 21,
-   "lost": 229,
+   "lost": 230,
    "winRate": 8.4,
    "stake": 10.0,
-   "staked": 2500.0,
+   "staked": 2510.0,
    "returned": 647.2,
-   "profit": -1852.8,
-   "roi": -74.1,
+   "profit": -1862.8,
+   "roi": -74.2,
    "key": "slip"
   },
   {
@@ -124,63 +124,63 @@
  ],
  "bySite": [
   {
-   "n": 1357,
+   "n": 1361,
    "won": 156,
-   "lost": 1201,
+   "lost": 1205,
    "winRate": 11.5,
    "stake": 10.0,
-   "staked": 13570.0,
+   "staked": 13610.0,
    "returned": 16799.7,
-   "profit": 3229.7,
-   "roi": 23.8,
+   "profit": 3189.7,
+   "roi": 23.4,
    "key": "sportybet"
   },
   {
-   "n": 629,
+   "n": 632,
    "won": 139,
-   "lost": 490,
-   "winRate": 22.1,
+   "lost": 493,
+   "winRate": 22.0,
    "stake": 10.0,
-   "staked": 6290.0,
+   "staked": 6320.0,
    "returned": 11841.9,
-   "profit": 5551.9,
-   "roi": 88.3,
+   "profit": 5521.9,
+   "roi": 87.4,
    "key": "betika"
   },
   {
-   "n": 618,
+   "n": 621,
    "won": 135,
-   "lost": 483,
-   "winRate": 21.8,
+   "lost": 486,
+   "winRate": 21.7,
    "stake": 10.0,
-   "staked": 6180.0,
+   "staked": 6210.0,
    "returned": 11097.5,
-   "profit": 4917.5,
-   "roi": 79.6,
+   "profit": 4887.5,
+   "roi": 78.7,
    "key": "msport"
   },
   {
-   "n": 612,
+   "n": 615,
    "won": 135,
-   "lost": 477,
-   "winRate": 22.1,
+   "lost": 480,
+   "winRate": 22.0,
    "stake": 10.0,
-   "staked": 6120.0,
+   "staked": 6150.0,
    "returned": 16059.3,
-   "profit": 9939.3,
-   "roi": 162.4,
+   "profit": 9909.3,
+   "roi": 161.1,
    "key": "betpawa"
   },
   {
-   "n": 591,
+   "n": 594,
    "won": 137,
-   "lost": 454,
-   "winRate": 23.2,
+   "lost": 457,
+   "winRate": 23.1,
    "stake": 10.0,
-   "staked": 5910.0,
+   "staked": 5940.0,
    "returned": 21459.2,
-   "profit": 15549.2,
-   "roi": 263.1,
+   "profit": 15519.2,
+   "roi": 261.3,
    "key": "footballcom"
   }
  ],
@@ -246,15 +246,15 @@
    "key": "Under 3.5"
   },
   {
-   "n": 116,
+   "n": 132,
    "won": 15,
-   "lost": 101,
-   "winRate": 12.9,
+   "lost": 117,
+   "winRate": 11.4,
    "stake": 10.0,
-   "staked": 1160.0,
+   "staked": 1320.0,
    "returned": 225.5,
-   "profit": -934.5,
-   "roi": -80.6,
+   "profit": -1094.5,
+   "roi": -82.9,
    "key": "BTTS"
   },
   {
@@ -392,38 +392,38 @@
    "key": "2026-12-20"
   },
   {
-   "n": 28,
+   "n": 33,
    "won": 1,
-   "lost": 27,
-   "winRate": 3.6,
+   "lost": 32,
+   "winRate": 3.0,
    "stake": 10.0,
-   "staked": 280.0,
+   "staked": 330.0,
    "returned": 16.1,
-   "profit": -263.9,
-   "roi": -94.2,
+   "profit": -313.9,
+   "roi": -95.1,
    "key": "2026-12-19"
   },
   {
-   "n": 24,
+   "n": 29,
    "won": 1,
-   "lost": 23,
-   "winRate": 4.2,
+   "lost": 28,
+   "winRate": 3.4,
    "stake": 10.0,
-   "staked": 240.0,
+   "staked": 290.0,
    "returned": 20.8,
-   "profit": -219.2,
-   "roi": -91.3,
+   "profit": -269.2,
+   "roi": -92.8,
    "key": "2026-12-18"
   },
   {
-   "n": 11,
+   "n": 17,
    "won": 0,
-   "lost": 11,
+   "lost": 17,
    "winRate": 0.0,
    "stake": 10.0,
-   "staked": 110.0,
+   "staked": 170.0,
    "returned": 0,
-   "profit": -110.0,
+   "profit": -170.0,
    "roi": -100.0,
    "key": "2026-12-17"
   },
@@ -957,10 +957,10 @@
   }
  ],
  "picks": {
-  "settled": 8584,
-  "won": 6375,
-  "lost": 2209,
-  "winRate": 74.3
+  "settled": 8585,
+  "won": 6374,
+  "lost": 2211,
+  "winRate": 74.2
  },
  "recent": [
   {
@@ -3120,7 +3120,7 @@
    "kind": "hot",
    "odds": 337.28,
    "status": "lost",
-   "hit": 1,
+   "hit": 0,
    "total": 30,
    "profit": -10.0,
    "legs": [
@@ -3233,7 +3233,7 @@
      "match": "Nacional da Madeira v Moreirense FC",
      "selection": "Under 3.5",
      "odds": 1.01,
-     "result": "won",
+     "result": "pending",
      "score": "1:1"
     },
     {
@@ -3458,7 +3458,7 @@
      "selection": "Under 3.5",
      "odds": 1.21,
      "result": "won",
-     "score": "1:1"
+     "score": null
     },
     {
      "match": "Santa Clara Azores v Vitoria SC Guimaraes",
@@ -3682,7 +3682,7 @@
      "selection": "Under 3.5",
      "odds": 1.01,
      "result": "won",
-     "score": "1:1"
+     "score": null
     },
     {
      "match": "Santa Clara Azores v Vitoria SC Guimaraes",
@@ -3792,7 +3792,7 @@
    "kind": "hot",
    "odds": 381.22,
    "status": "lost",
-   "hit": 1,
+   "hit": 0,
    "total": 29,
    "profit": -10.0,
    "legs": [
@@ -3898,7 +3898,7 @@
      "match": "Nacional da Madeira v Moreirense FC",
      "selection": "Over 1.5",
      "odds": 1.88,
-     "result": "won",
+     "result": "pending",
      "score": "1:1"
     },
     {
@@ -4123,7 +4123,7 @@
      "selection": "Under 3.5",
      "odds": 1.21,
      "result": "won",
-     "score": "1:1"
+     "score": null
     },
     {
      "match": "Santa Clara Azores v Vitoria SC Guimaraes",
@@ -6858,7 +6858,7 @@
    "kind": "hot",
    "odds": 74.43,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 30,
    "profit": -10.0,
    "legs": [
@@ -7034,7 +7034,7 @@
      "match": "Leeds United v Fulham",
      "selection": "Over 1.5",
      "odds": 3.0,
-     "result": "pending",
+     "result": "won",
      "score": "3:0"
     },
     {
@@ -7292,7 +7292,7 @@
     {
      "match": "Rio Ave FC v Benfica",
      "selection": "Benfica",
-     "odds": 1.12,
+     "odds": 1.11,
      "result": "pending",
      "score": null
     }
@@ -7306,7 +7306,7 @@
    "kind": "hot",
    "odds": 61.97,
    "status": "lost",
-   "hit": 4,
+   "hit": 5,
    "total": 30,
    "profit": -10.0,
    "legs": [
@@ -7482,8 +7482,8 @@
      "match": "Leeds United v Fulham",
      "selection": "Over 1.5",
      "odds": 1.32,
-     "result": "pending",
-     "score": null
+     "result": "won",
+     "score": "3:0"
     },
     {
      "match": "Venezia FC v Monza",
@@ -7754,7 +7754,7 @@
    "kind": "hot",
    "odds": 61.45,
    "status": "lost",
-   "hit": 3,
+   "hit": 4,
    "total": 30,
    "profit": -10.0,
    "legs": [
@@ -7930,8 +7930,8 @@
      "match": "Leeds United v Fulham",
      "selection": "Over 1.5",
      "odds": 3.0,
-     "result": "pending",
-     "score": null
+     "result": "won",
+     "score": "3:0"
     },
     {
      "match": "Venezia FC v Monza",
