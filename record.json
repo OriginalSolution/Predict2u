@@ -1,5 +1,5 @@
 {
- "DATA_UPDATED": "2026-12-22T15:52:39Z",
+ "DATA_UPDATED": "2026-12-22T16:16:28Z",
  "stakeCurrency": "GHS",
  "flatStake": 10.0,
  "note": "Figures use only settled booking codes from our published slips. Pending codes are excluded. ROI assumes a flat GH₵10 stake on every settled code (no cash-out). The same slip booked on several sites is counted once in the headline, and once per site in the by-site table.",
@@ -981,82 +981,12 @@
   }
  ],
  "picks": {
-  "settled": 8636,
-  "won": 6416,
-  "lost": 2220,
+  "settled": 8633,
+  "won": 6415,
+  "lost": 2218,
   "winRate": 74.3
  },
  "recent": [
-  {
-   "code": "BP5PD0",
-   "book": "sportybet",
-   "date": "2026-12-22",
-   "name": "Code of the Day · 2026-12-22 · HIGH RISK",
-   "kind": "high-odds",
-   "odds": 119.58,
-   "status": "lost",
-   "hit": 2,
-   "total": 8,
-   "profit": -10.0,
-   "legs": [
-    {
-     "match": "Sanat Mes Kerman FC v FC Pars Jonoubi Jam",
-     "selection": "Away",
-     "odds": 1.66,
-     "result": "won",
-     "score": "0:2"
-    },
-    {
-     "match": "CS Redeyef v AS Ariana",
-     "selection": "Away",
-     "odds": 2.7,
-     "result": "lost",
-     "score": "0:0"
-    },
-    {
-     "match": "Maroons FC v Express FC",
-     "selection": "Away",
-     "odds": 2.2,
-     "result": "lost",
-     "score": "2:1"
-    },
-    {
-     "match": "Uganda Police FC v URA FC",
-     "selection": "Away",
-     "odds": 2.05,
-     "result": "won",
-     "score": "0:1"
-    },
-    {
-     "match": "Dhofar SCSC v Bahla Club",
-     "selection": "Home",
-     "odds": 1.85,
-     "result": "void",
-     "score": "3:3"
-    },
-    {
-     "match": "Santa Clara v Rio Ave",
-     "selection": "Away",
-     "odds": 1.69,
-     "result": "pending",
-     "score": "1:0"
-    },
-    {
-     "match": "Estoril Praia v FC Vizela",
-     "selection": "Home",
-     "odds": 1.48,
-     "result": "pending",
-     "score": "2:1"
-    },
-    {
-     "match": "Mansfield Town v Leyton Orient London",
-     "selection": "Over 2.5",
-     "odds": 1.64,
-     "result": "pending",
-     "score": null
-    }
-   ]
-  },
   {
    "code": "DZGHQ7",
    "book": "sportybet",
@@ -1116,7 +1046,7 @@
      "selection": "Over 2.5",
      "odds": 1.36,
      "result": "pending",
-     "score": "1:1"
+     "score": "3:1"
     },
     {
      "match": "Taunton Town v Frome Town",
@@ -1130,7 +1060,7 @@
      "selection": "Over 2.5",
      "odds": 1.44,
      "result": "pending",
-     "score": "0:0"
+     "score": "1:0"
     },
     {
      "match": "Sporting Braga v Estrela Amadora",
@@ -1158,7 +1088,7 @@
      "selection": "Over 2.5",
      "odds": 1.62,
      "result": "pending",
-     "score": "0:0"
+     "score": "1:0"
     },
     {
      "match": "Mansfield Town v Leyton Orient London",
@@ -1836,6 +1766,76 @@
      "match": "SaiPa FC v FC Fard Alborz",
      "selection": "Over 0.5",
      "odds": 1.12,
+     "result": "pending",
+     "score": null
+    }
+   ]
+  },
+  {
+   "code": "BP5PD0",
+   "book": "sportybet",
+   "date": "2026-12-22",
+   "name": "Code of the Day · 2026-12-22 · HIGH RISK",
+   "kind": "high-odds",
+   "odds": 119.58,
+   "status": "lost",
+   "hit": 0,
+   "total": 8,
+   "profit": -10.0,
+   "legs": [
+    {
+     "match": "Sanat Mes Kerman FC v FC Pars Jonoubi Jam",
+     "selection": "FC Pars Jonoubi Jam",
+     "odds": 1.66,
+     "result": "pending",
+     "score": "0:2"
+    },
+    {
+     "match": "CS Redeyef v AS Ariana",
+     "selection": "AS Ariana",
+     "odds": 11.5,
+     "result": "pending",
+     "score": "0:0"
+    },
+    {
+     "match": "Maroons FC v Express FC",
+     "selection": "Express FC",
+     "odds": 10.0,
+     "result": "pending",
+     "score": "2:1"
+    },
+    {
+     "match": "Uganda Police FC v URA FC",
+     "selection": "URA FC",
+     "odds": 1.8,
+     "result": "pending",
+     "score": "0:1"
+    },
+    {
+     "match": "Dhofar SCSC v Bahla Club",
+     "selection": "Dhofar SCSC",
+     "odds": 1.9,
+     "result": "pending",
+     "score": "3:3"
+    },
+    {
+     "match": "Santa Clara v Rio Ave",
+     "selection": "Rio Ave",
+     "odds": 2.45,
+     "result": "pending",
+     "score": "0:0"
+    },
+    {
+     "match": "Estoril Praia v FC Vizela",
+     "selection": "Estoril Praia",
+     "odds": 1.57,
+     "result": "pending",
+     "score": "1:1"
+    },
+    {
+     "match": "Mansfield Town v Leyton Orient London",
+     "selection": "Over 2.5",
+     "odds": 1.61,
      "result": "pending",
      "score": null
     }
