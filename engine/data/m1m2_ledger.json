@@ -4448,6 +4448,63 @@
     }
    ],
    "mixed": "built"
+  },
+  "2026-12-22": {
+   "built": "2026-12-22 21:46 GMT",
+   "slips": {
+    "M1": {
+     "name": "M1 Team or Over 2.5",
+     "codes": {
+      "sportybet": "ARBZZ8",
+      "footballcom": "ARBZZ8",
+      "msport": "B3ZCLGS"
+     },
+     "total": 1.08,
+     "legs": 1,
+     "meetsFloor": false,
+     "result": "pending"
+    },
+    "MIXED": {
+     "name": "M1/M2 team 2+",
+     "codes": {
+      "sportybet": "83WDWB",
+      "footballcom": "83WDWB",
+      "msport": "B3ZCLH6",
+      "betika": "bDkWyG"
+     },
+     "total": 1.2,
+     "legs": 1,
+     "meetsFloor": false,
+     "result": "pending"
+    }
+   },
+   "dropped": [
+    {
+     "match": "Sivasspor v Samsunspor",
+     "rule": "M1",
+     "selection": "Away or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Turkiye - Turkiye Kupasi: non-goals market Away or Over 2.5 not allowed"
+    },
+    {
+     "match": "Sivasspor v Samsunspor",
+     "rule": "M2",
+     "selection": "Draw/Away & Over 1.5",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Galatasaray Istanbul v Mus 1984 Musspor",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Turkiye - Turkiye Kupasi: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "Galatasaray Istanbul v Mus 1984 Musspor",
+     "rule": "T2",
+     "selection": "Home over 1.5 goals",
+     "reason": "no league table to verify the matchup"
+    }
+   ],
+   "mixed": "built"
   }
  }
 }
