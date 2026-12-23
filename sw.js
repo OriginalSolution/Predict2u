@@ -35,6 +35,7 @@ const CORE_SHELL=[
 
 // Listed for release validation and optional idle prefetch. These do not block install.
 const OPTIONAL_SHELL=[
+  './p2u-betagree-v367.js','./p2u-betagree-v367.css',
   './board-redesign-v220.css',
   './theme-refresh-v224.css',
   './phase3-polish-v226.css',
@@ -219,6 +220,19 @@ self.addEventListener('fetch',event=>{
 
   if(request.destination==='image'){
     event.respondWith(imageResponse(request));
+    return;
+  }
+
+  // BetAgree public JSON is optional. A 404 before the next BetAgree deploy must not
+  // surface as a page console error; return an empty JSON payload instead.
+  if(url.hostname==='betagree.com' && /\/data\/(?:feeds-lite|high-odds-intel)\.json$/.test(url.pathname)){
+    event.respondWith((async()=>{
+      try{
+        const response=await fetch(request);
+        if(response && response.ok) return response;
+      }catch(_){/* offline or blocked */}
+      return new Response('null',{status:200,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'}});
+    })());
     return;
   }
 
