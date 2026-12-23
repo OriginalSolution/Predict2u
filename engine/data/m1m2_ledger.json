@@ -4505,6 +4505,31 @@
     }
    ],
    "mixed": "built"
+  },
+  "2026-12-23": {
+   "built": "2026-12-23 21:46 GMT",
+   "slips": {},
+   "dropped": [
+    {
+     "match": "Gaziantep FK v Balikesirspor",
+     "rule": "M1",
+     "selection": "Home Team or Over 2.5",
+     "reason": "HARD VETO: obscure league goals-only — Turkiye - Turkiye Kupasi: non-goals market Home Team or Over 2.5 not allowed"
+    },
+    {
+     "match": "Gaziantep FK v Balikesirspor",
+     "rule": "M2",
+     "selection": "Home/Draw & Over 1.5",
+     "reason": "no league table to verify the matchup"
+    },
+    {
+     "match": "Gaziantep FK v Balikesirspor",
+     "rule": "T2",
+     "selection": "Home over 1.5 goals",
+     "reason": "no league table to verify the matchup"
+    }
+   ],
+   "mixed": "not built (no team-2+ leg cleared the gates)"
   }
  }
 }
