@@ -1,0 +1,336 @@
+{
+ "strategy": "nt",
+ "date": "2026-12-25",
+ "anonymous": "Fetched the public Tomorrow board and public match pages with no account. tz_offset_v2=0 is a timezone cookie so kickoffs stay on GMT, not a login. A match page with no /10 confidence is skipped. No password or session cookie is stored. If NerdyTips starts hiding confidence, xG or form behind a signed-in account, this job books nothing.",
+ "listed": 63,
+ "details": 63,
+ "fixtures": 56,
+ "seen": 56,
+ "pooled": 28,
+ "skipped": {
+  "no SportyBet match": 11,
+  "NT trust below 5.0": 24
+ },
+ "agree": 0,
+ "chosen": 0,
+ "relaxed": false,
+ "qualifying": [
+  {
+   "eventId": "sr:match:76061514",
+   "marketId": "29",
+   "specifier": null,
+   "outcomeId": "74",
+   "market": "GG (BTTS Yes)",
+   "selection": "Yes",
+   "odds": 1.43,
+   "match": "Tai Po FC v Eastern SC",
+   "league": "Senior Shield",
+   "date": "2026-12-25",
+   "ko": "07:00",
+   "kickoff": "2026-12-25T07:00:00Z",
+   "result": "pending",
+   "matchStatus": "Not start",
+   "tableChecked": false,
+   "trust": 6.0,
+   "strategy": "nt",
+   "converted": true
+  }
+ ],
+ "booked": {
+  "code": null,
+  "reason": "product 1.4300 under 25",
+  "n": 0,
+  "total": 0
+ },
+ "legs": [],
+ "verdicts": [
+  {
+   "m": "Ironi Modiin v Hapoel Ramat Gan Givatayim FC",
+   "trust": 8.0,
+   "verdict": "Disagree",
+   "tip": null,
+   "od": null,
+   "cls": null,
+   "skipwhy": null,
+   "key": null
+  },
+  {
+   "m": "Maccabi Netanya FC v Hapoel Kfar Saba FC",
+   "trust": 8.0,
+   "verdict": "Disagree",
+   "tip": null,
+   "od": null,
+   "cls": null,
+   "skipwhy": null,
+   "key": null
+  },
+  {
+   "m": "Chainat Hornbill FC v Police Tero FC",
+   "trust": 8.0,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "middle",
+   "skipwhy": "rule: Over 1.5 not allowed in middle game",
+   "key": null
+  },
+  {
+   "m": "Irb Sidi M Hamed Benali v RC Kouba",
+   "trust": 6.6,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "middle",
+   "skipwhy": "rule: Under 3.5 not allowed in middle game",
+   "key": null
+  },
+  {
+   "m": "USM Alger v MC Alger",
+   "trust": 6.4,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "even",
+   "skipwhy": "both teams in league top 5",
+   "key": null
+  },
+  {
+   "m": "CA Batna v CR Beni Thour",
+   "trust": 6.6,
+   "verdict": "Disagree",
+   "tip": "GG (BTTS Yes)",
+   "od": 2.75,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "JSM Skikda v MO Constantine",
+   "trust": 5.0,
+   "verdict": "Disagree",
+   "tip": "GG (BTTS Yes)",
+   "od": 2.5,
+   "cls": "middle",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "ES Mostaganem v RC Arbaa",
+   "trust": 5.0,
+   "verdict": "Disagree",
+   "tip": "Over 1.5",
+   "od": 1.23,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "18|total=1.5|Over 1.5"
+  },
+  {
+   "m": "Paradou AC v NC Magra",
+   "trust": 8.0,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "mismatch",
+   "skipwhy": "rule: Under 3.5 not allowed in mismatch game",
+   "key": null
+  },
+  {
+   "m": "Nrb Teleghma v Nrb Nezla",
+   "trust": 5.0,
+   "verdict": "Disagree",
+   "tip": "GG (BTTS Yes)",
+   "od": 2.15,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "US Chaouia v JS Azazga",
+   "trust": 5.0,
+   "verdict": "Disagree",
+   "tip": "GG (BTTS Yes)",
+   "od": 2.25,
+   "cls": "middle",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "Al Ittifaq BHR v Aali",
+   "trust": 7.5,
+   "verdict": "Disagree",
+   "tip": "GG (BTTS Yes)",
+   "od": 1.85,
+   "cls": "middle",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "Dayrout v El Terasanah",
+   "trust": 5.7,
+   "verdict": "Disagree",
+   "tip": "Over 1.5",
+   "od": 1.49,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "18|total=1.5|Over 1.5"
+  },
+  {
+   "m": "El Sekka El Hadid v Pharco FC",
+   "trust": 5.0,
+   "verdict": "Disagree",
+   "tip": "GG (BTTS Yes)",
+   "od": 2.45,
+   "cls": "middle",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "Proxy SC v El Dakhleya Sc",
+   "trust": 7.3,
+   "verdict": "Disagree",
+   "tip": null,
+   "od": null,
+   "cls": "even",
+   "skipwhy": "no market on SportyBet",
+   "key": null
+  },
+  {
+   "m": "Tai Po FC v Eastern SC",
+   "trust": 6.0,
+   "verdict": "Lean",
+   "tip": "GG (BTTS Yes)",
+   "od": 1.43,
+   "cls": "middle",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "Persepolis FC v Chador Malu Yazd",
+   "trust": 6.1,
+   "verdict": "Disagree",
+   "tip": "Over 1.5",
+   "od": 1.32,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "18|total=1.5|Over 1.5"
+  },
+  {
+   "m": "Foolad Khuzestan FC v Gol Gohar Sirjan FC",
+   "trust": 8.0,
+   "verdict": "Disagree",
+   "tip": null,
+   "od": null,
+   "cls": "even",
+   "skipwhy": "no market on SportyBet",
+   "key": null
+  },
+  {
+   "m": "Ghaz Al-Shamal SC v AL Naft",
+   "trust": 9.1,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "middle",
+   "skipwhy": "rule: Under 3.5 not allowed in middle game",
+   "key": null
+  },
+  {
+   "m": "Hapoel Jerusalem FC v Hapoel Haifa FC",
+   "trust": 5.8,
+   "verdict": "Disagree",
+   "tip": null,
+   "od": null,
+   "cls": null,
+   "skipwhy": null,
+   "key": null
+  },
+  {
+   "m": "FC Kafr Qasim v Maccabi Petah Tikva FC",
+   "trust": 5.0,
+   "verdict": "Disagree",
+   "tip": null,
+   "od": null,
+   "cls": null,
+   "skipwhy": null,
+   "key": null
+  },
+  {
+   "m": "Ramtha SC v Al Wehdat",
+   "trust": 5.2,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "middle",
+   "skipwhy": "both teams in league top 5",
+   "key": null
+  },
+  {
+   "m": "AL Sahel SC v AL Qala",
+   "trust": 5.5,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "middle",
+   "skipwhy": "rule: Under 3.5 not allowed in middle game",
+   "key": null
+  },
+  {
+   "m": "CA Bizertin v A Sakiet Edayer",
+   "trust": 6.8,
+   "verdict": "Disagree",
+   "tip": "GG (BTTS Yes)",
+   "od": 2.4,
+   "cls": "even",
+   "skipwhy": null,
+   "key": "29||Yes"
+  },
+  {
+   "m": "Stade Tunisien v JS Omrane",
+   "trust": 6.5,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "mismatch",
+   "skipwhy": "rule: Under 3.5 not allowed in mismatch game",
+   "key": null
+  },
+  {
+   "m": "Al Jazira (UAE) v Al Dhafra SSC",
+   "trust": 7.6,
+   "verdict": "Agree",
+   "tip": "Over 1.5",
+   "od": 1.13,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "18|total=1.5|Over 1.5"
+  },
+  {
+   "m": "Shabab Al Ahli Dubai v Al Wahda FC (UAE)",
+   "trust": 5.4,
+   "verdict": "Skip",
+   "tip": null,
+   "od": null,
+   "cls": "middle",
+   "skipwhy": "rule: Over 1.5 not allowed in middle game",
+   "key": null
+  },
+  {
+   "m": "Cong An Ha Noi FC v Bac Ninh",
+   "trust": 7.6,
+   "verdict": "Lean",
+   "tip": "Over 1.5",
+   "od": 1.17,
+   "cls": "mismatch",
+   "skipwhy": null,
+   "key": "18|total=1.5|Over 1.5"
+  }
+ ],
+ "conflicts": [
+  "1X2 picks become GG or Over 1.5. That follows this strategy. It can ignore a straight win the site would book in a major league.",
+  "1X/X2 is allowed by the verdict table at whatever price SportyBet shows, including above 1.35. Flagged. The card is marked strategySpec so prune does not delete it for that cap.",
+  "Over 1.5 / Under 3.5 are not held to the 1.30 cap, and GG is capped by this strategy at 1.50 rather than the site 1.60 cap.",
+  "Obscure leagues are not forced to goals-only beyond the mismatch/middle/even market list. 1X/X2 in an obscure league is a non-goals leg. Flagged.",
+  "SportyBet GH only. Under 25 books nothing (this strategy already refused a short ticket; the site would combine it).",
+  "At most 30 Agree legs, matching the source booker, not the site 50-leg split onto every bookmaker."
+ ]
+}
