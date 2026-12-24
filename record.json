@@ -1,26 +1,26 @@
 {
- "DATA_UPDATED": "2026-12-24T10:16:24Z",
+ "DATA_UPDATED": "2026-12-24T12:16:34Z",
  "stakeCurrency": "GHS",
  "flatStake": 10.0,
  "note": "Figures use only settled booking codes from our published slips. Pending codes are excluded. ROI assumes a flat GH₵10 stake on every settled code (no cash-out). The same slip booked on several sites is counted once in the headline, and once per site in the by-site table.",
  "overall": {
-  "n": 1453,
+  "n": 1454,
   "won": 187,
-  "lost": 1266,
+  "lost": 1267,
   "winRate": 12.9,
   "stake": 10.0,
-  "staked": 14530.0,
+  "staked": 14540.0,
   "returned": 22297.2,
-  "profit": 7767.2,
-  "roi": 53.5,
-  "pending": 1482,
-  "codesSettled": 3922,
+  "profit": 7757.2,
+  "roi": 53.4,
+  "pending": 1481,
+  "codesSettled": 3923,
   "codesWon": 706,
-  "codesLost": 3216
+  "codesLost": 3217
  },
  "streak": {
   "current": "lost",
-  "currentLen": 22,
+  "currentLen": 23,
   "bestWin": 4,
   "bestLoss": 63
  },
@@ -38,14 +38,14 @@
    "key": "hot"
   },
   {
-   "n": 574,
+   "n": 575,
    "won": 23,
-   "lost": 551,
+   "lost": 552,
    "winRate": 4.0,
    "stake": 10.0,
-   "staked": 5740.0,
+   "staked": 5750.0,
    "returned": 1164.6,
-   "profit": -4575.4,
+   "profit": -4585.4,
    "roi": -79.7,
    "key": "high-odds"
   },
@@ -124,15 +124,15 @@
  ],
  "bySite": [
   {
-   "n": 1410,
+   "n": 1411,
    "won": 160,
-   "lost": 1250,
+   "lost": 1251,
    "winRate": 11.3,
    "stake": 10.0,
-   "staked": 14100.0,
+   "staked": 14110.0,
    "returned": 16864.5,
-   "profit": 2764.5,
-   "roi": 19.6,
+   "profit": 2754.5,
+   "roi": 19.5,
    "key": "sportybet"
   },
   {
@@ -198,14 +198,14 @@
    "key": "Over 1.5"
   },
   {
-   "n": 966,
+   "n": 967,
    "won": 101,
-   "lost": 865,
-   "winRate": 10.5,
+   "lost": 866,
+   "winRate": 10.4,
    "stake": 10.0,
-   "staked": 9660.0,
+   "staked": 9670.0,
    "returned": 2978.7,
-   "profit": -6681.3,
+   "profit": -6691.3,
    "roi": -69.2,
    "key": "Match result / other"
   },
@@ -379,6 +379,18 @@
   }
  ],
  "byDay": [
+  {
+   "n": 1,
+   "won": 0,
+   "lost": 1,
+   "winRate": 0.0,
+   "stake": 10.0,
+   "staked": 10.0,
+   "returned": 0,
+   "profit": -10.0,
+   "roi": -100.0,
+   "key": "2026-12-24"
+  },
   {
    "n": 6,
    "won": 0,
@@ -993,12 +1005,166 @@
   }
  ],
  "picks": {
-  "settled": 8655,
+  "settled": 8657,
   "won": 6444,
-  "lost": 2211,
-  "winRate": 74.5
+  "lost": 2213,
+  "winRate": 74.4
  },
  "recent": [
+  {
+   "code": "EVSSRP",
+   "book": "sportybet",
+   "date": "2026-12-24",
+   "name": "80% Form · HIGH RISK",
+   "kind": "high-odds",
+   "odds": 413252.86,
+   "status": "lost",
+   "hit": 2,
+   "total": 20,
+   "profit": -10.0,
+   "legs": [
+    {
+     "match": "Olympique de Beja v CS Sfaxien",
+     "selection": "Away",
+     "odds": 1.39,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Ankara Keciorengucu v Kocaelispor",
+     "selection": "Away",
+     "odds": 1.45,
+     "result": "pending",
+     "score": "0:2"
+    },
+    {
+     "match": "Waterhouse FC v Humble Lions FC",
+     "selection": "Home",
+     "odds": 1.04,
+     "result": "won",
+     "score": "6:0"
+    },
+    {
+     "match": "Fajr Sepasi FC v Shams Azar Qazvin",
+     "selection": "Home",
+     "odds": 1.16,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Racing United FC v Mount Pleasant FC",
+     "selection": "Away",
+     "odds": 1.24,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Dunbeholden FC v Arnett Gardens FC",
+     "selection": "Away",
+     "odds": 1.35,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Dodoma FC v Young Africans SC",
+     "selection": "Home",
+     "odds": 7.7,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Qalali Club v AL Budaiya",
+     "selection": "Away",
+     "odds": 1.05,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Maccabi Tel Aviv WFC v Bnot Netanya FC",
+     "selection": "Home",
+     "odds": 1.08,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Paykan FC v Sepahan SC",
+     "selection": "Away",
+     "odds": 1.2,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "El Entag El Harby v FC Masar",
+     "selection": "Away",
+     "odds": 1.39,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Baku SC v Cabrayil",
+     "selection": "Away",
+     "odds": 1.4,
+     "result": "won",
+     "score": "1:2"
+    },
+    {
+     "match": "Raja Casablanca Athletic v Wydad AC",
+     "selection": "Away",
+     "odds": 1.73,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "La Viena FC v Baladiyyat AL Mehalla",
+     "selection": "Home",
+     "odds": 1.84,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Pattani FC v Chonburi FC",
+     "selection": "Away",
+     "odds": 1.97,
+     "result": "pending",
+     "score": "0:1"
+    },
+    {
+     "match": "Baniyas v AL Ittihad Kalba",
+     "selection": "Away",
+     "odds": 2.0,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "AL Talaba v Erbil SC",
+     "selection": "Home",
+     "odds": 2.05,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Tanta FC v Kahrabaa Ismailia",
+     "selection": "Home",
+     "odds": 2.65,
+     "result": "pending",
+     "score": "0:0"
+    },
+    {
+     "match": "Gaziantep FK v Balikesirspor",
+     "selection": "Away",
+     "odds": 8.4,
+     "result": "lost",
+     "score": "5:0"
+    },
+    {
+     "match": "Trabzonspor v Sebat Genclik Spor",
+     "selection": "Away",
+     "odds": 8.7,
+     "result": "pending",
+     "score": null
+    }
+   ]
+  },
   {
    "code": "EZGC7R",
    "book": "sportybet",
@@ -2211,7 +2377,7 @@
    "kind": "slip",
    "odds": 74.48,
    "status": "lost",
-   "hit": 1,
+   "hit": 0,
    "total": 22,
    "profit": -10.0,
    "legs": [
@@ -2282,7 +2448,7 @@
      "match": "Kalaa Sport v Olympique Du Kef",
      "selection": "Under 3.5",
      "odds": 1.19,
-     "result": "won",
+     "result": "pending",
      "score": "1:2"
     },
     {
@@ -2534,7 +2700,7 @@
      "match": "Rayong FC v Sisaket United FC",
      "selection": "Sisaket United FC",
      "odds": 11.0,
-     "result": "pending",
+     "result": "lost",
      "score": "4:1"
     },
     {
@@ -2625,7 +2791,7 @@
      "match": "Kalaa Sport v Olympique Du Kef",
      "selection": "Kalaa Sport",
      "odds": 57.0,
-     "result": "lost",
+     "result": "pending",
      "score": "1:2"
     },
     {
@@ -2680,7 +2846,7 @@
    "kind": "high-odds",
    "odds": 81.09,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 19,
    "profit": -10.0,
    "legs": [
@@ -2716,7 +2882,7 @@
      "match": "Rayong FC v Sisaket United FC",
      "selection": "Over 0.5",
      "odds": 1.55,
-     "result": "pending",
+     "result": "won",
      "score": "4:1"
     },
     {
@@ -2946,7 +3112,7 @@
    "kind": "high-odds",
    "odds": 419.24,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 30,
    "profit": -10.0,
    "legs": [
@@ -3087,7 +3253,7 @@
      "match": "Rayong FC v Sisaket United FC",
      "selection": "Over 0.5",
      "odds": 1.55,
-     "result": "pending",
+     "result": "won",
      "score": "4:1"
     },
     {
@@ -3170,7 +3336,7 @@
    "kind": "high-odds",
    "odds": 91.42,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 16,
    "profit": -10.0,
    "legs": [
@@ -3262,7 +3428,7 @@
      "match": "Rayong FC v Sisaket United FC",
      "selection": "Over 0.5",
      "odds": 1.55,
-     "result": "pending",
+     "result": "won",
      "score": "4:1"
     },
     {
@@ -3422,7 +3588,7 @@
    "kind": "high-odds",
    "odds": 26.59,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 16,
    "profit": -10.0,
    "legs": [
@@ -3451,7 +3617,7 @@
      "match": "Rayong FC v Sisaket United FC",
      "selection": "Over 0.5",
      "odds": 1.55,
-     "result": "pending",
+     "result": "won",
      "score": "4:1"
     },
     {
@@ -3647,7 +3813,7 @@
      "match": "Rayong FC v Sisaket United FC",
      "selection": "Over 1.5",
      "odds": 1.12,
-     "result": "pending",
+     "result": "won",
      "score": "4:1"
     },
     {
@@ -3759,7 +3925,7 @@
      "match": "SaiPa FC v FC Fard Alborz",
      "selection": "Over 0.5",
      "odds": 1.14,
-     "result": "won",
+     "result": "pending",
      "score": "4:0"
     }
    ]
@@ -4019,7 +4185,7 @@
      "selection": "Over 1.5",
      "odds": 1.21,
      "result": "won",
-     "score": null
+     "score": "4:1"
     },
     {
      "match": "Brothers Union v Fortis FC",
@@ -4131,7 +4297,7 @@
      "selection": "Over 0.5",
      "odds": 1.12,
      "result": "won",
-     "score": "4:0"
+     "score": null
     }
    ]
   },
@@ -4390,7 +4556,7 @@
      "selection": "Over 1.5",
      "odds": 1.12,
      "result": "won",
-     "score": null
+     "score": "4:1"
     },
     {
      "match": "Brothers Union v Fortis FC",
@@ -4502,7 +4668,7 @@
      "selection": "Over 0.5",
      "odds": 1.14,
      "result": "won",
-     "score": "4:0"
+     "score": null
     }
    ]
   },
@@ -4760,7 +4926,7 @@
      "match": "Rayong FC v Sisaket United FC",
      "selection": "Over 1.5",
      "odds": 1.12,
-     "result": "pending",
+     "result": "won",
      "score": "4:1"
     },
     {
@@ -4872,7 +5038,7 @@
      "match": "SaiPa FC v FC Fard Alborz",
      "selection": "Over 0.5",
      "odds": 1.13,
-     "result": "won",
+     "result": "pending",
      "score": "4:0"
     }
    ]
@@ -5125,7 +5291,7 @@
      "selection": "Over 1.5",
      "odds": 1.21,
      "result": "won",
-     "score": null
+     "score": "4:1"
     },
     {
      "match": "Brothers Union v Fortis FC",
@@ -5237,7 +5403,7 @@
      "selection": "Over 0.5",
      "odds": 1.12,
      "result": "won",
-     "score": "4:0"
+     "score": null
     }
    ]
   },
@@ -6887,7 +7053,7 @@
    "kind": "slip",
    "odds": 304.81,
    "status": "lost",
-   "hit": 1,
+   "hit": 0,
    "total": 27,
    "profit": -10.0,
    "legs": [
@@ -6916,7 +7082,7 @@
      "match": "SHB Da Nang v Cong An Ha Noi FC",
      "selection": "Over 1.5",
      "odds": 1.12,
-     "result": "won",
+     "result": "pending",
      "score": "2:3"
     },
     {
@@ -7079,69 +7245,6 @@
      "odds": 1.06,
      "result": "pending",
      "score": "2:1"
-    }
-   ]
-  },
-  {
-   "code": "EH5FAC",
-   "book": "sportybet",
-   "date": "2026-12-21",
-   "name": "Slip 1",
-   "kind": "slip",
-   "odds": 4.68,
-   "status": "lost",
-   "hit": 1,
-   "total": 7,
-   "profit": -10.0,
-   "legs": [
-    {
-     "match": "Chinland FC v Shan United",
-     "selection": "Over 2.5",
-     "odds": 1.4,
-     "result": "pending",
-     "score": "1:4"
-    },
-    {
-     "match": "Imisli FK v Sabah Masazir",
-     "selection": "Over 1.5",
-     "odds": 1.02,
-     "result": "pending",
-     "score": "0:5"
-    },
-    {
-     "match": "SHB Da Nang v Cong An Ha Noi FC",
-     "selection": "Over 1.5",
-     "odds": 1.12,
-     "result": "won",
-     "score": "2:3"
-    },
-    {
-     "match": "AL Ula v Al-Tai",
-     "selection": "Over 2.5",
-     "odds": 1.07,
-     "result": "pending",
-     "score": "4:1"
-    },
-    {
-     "match": "Ibri v Al Nahda",
-     "selection": "Over 1.5",
-     "odds": 8.25,
-     "result": "pending",
-     "score": "0:0"
-    },
-    {
-     "match": "AS Agareb v AS Soliman",
-     "selection": "Over 1.5",
-     "odds": 1.62,
-     "result": "pending",
-     "score": "1:1"
-    },
-    {
-     "match": "CS Universitatea Craiova v ASC Otelul Galati",
-     "selection": "Over 1.5",
-     "odds": 1.35,
-     "result": "pending",
-     "score": "6:0"
     }
    ]
   }
