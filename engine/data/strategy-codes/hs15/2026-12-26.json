@@ -1,0 +1,1027 @@
+{
+ "strategy": "hs15",
+ "name": "High-Scoring O1.5/O2.5",
+ "date": "2026-12-26",
+ "seen": 234,
+ "qualifying": 9,
+ "removed": {
+  "Over 1.5 above 1.30": 46,
+  "Over 1.5 under 1.20, no Over 2.5 under 1.55": 31,
+  "no Over 1.5 price": 23,
+  "team averages under 1.5": 122,
+  "no stats": 3
+ },
+ "rules": {
+  "min_scored": 1.5,
+  "min_conceded": 1.5,
+  "combine": "mean",
+  "min_season_games": 3,
+  "min_last_games": 5,
+  "last_n": 10,
+  "o15_min": 1.2,
+  "o15_max": 1.3,
+  "o25_max": 1.55,
+  "max_legs": 25,
+  "min_legs_per_code": 2
+ },
+ "booked": [
+  {
+   "id": "hs15-o15",
+   "label": "High-Scoring O1.5/O2.5 · Over 1.5",
+   "code": "9V5YVG",
+   "total": 1.79,
+   "reason": null,
+   "link": "https://www.sportybet.com/gh/?shareCode=9V5YVG",
+   "legs": [
+    {
+     "eventId": "sr:match:72522238",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.21,
+     "match": "Cambrian United v Cardiff Metropolitan University FC",
+     "home": "Cambrian United",
+     "away": "Cardiff Metropolitan University FC",
+     "league": "Wales - Cymru Premier",
+     "country": "Wales",
+     "date": "2026-12-26",
+     "ko": "14:30",
+     "kickoff": "2026-12-26T14:30:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.8,
+       "conceded": 1.93,
+       "seasonGames": 20,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.52,
+       "conceded": 1.5,
+       "seasonGames": 20,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72759616",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.21,
+     "match": "Chorley FC v Morecambe FC",
+     "home": "Chorley FC",
+     "away": "Morecambe FC",
+     "league": "England Amateur - National League North",
+     "country": "England Amateur",
+     "date": "2026-12-26",
+     "ko": "15:00",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.59,
+       "conceded": 1.6,
+       "seasonGames": 22,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.04,
+       "conceded": 1.7,
+       "seasonGames": 22,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72740972",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.22,
+     "match": "Kidderminster Harriers FC v Forest Green Rovers",
+     "home": "Kidderminster Harriers FC",
+     "away": "Forest Green Rovers",
+     "league": "England - National League",
+     "country": "England",
+     "date": "2026-12-26",
+     "ko": "15:00",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.74,
+       "conceded": 1.89,
+       "seasonGames": 22,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.73,
+       "conceded": 1.65,
+       "seasonGames": 20,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    }
+   ]
+  },
+  {
+   "id": "hs15-o25",
+   "label": "High-Scoring O1.5/O2.5 · Over 2.5",
+   "code": "BUBKL5",
+   "total": 10.24,
+   "reason": null,
+   "link": "https://www.sportybet.com/gh/?shareCode=BUBKL5",
+   "legs": [
+    {
+     "eventId": "sr:match:72546774",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.35,
+     "match": "Bala Town FC v Llanuwchllyn",
+     "home": "Bala Town FC",
+     "away": "Llanuwchllyn",
+     "league": "Wales - Cymru Championship, North",
+     "country": "Wales",
+     "date": "2026-12-26",
+     "ko": "14:00",
+     "kickoff": "2026-12-26T14:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.02,
+       "conceded": 1.6,
+       "seasonGames": 18,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.57,
+       "conceded": 2.27,
+       "seasonGames": 17,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:73018842",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.45,
+     "match": "Stockton Town v Workington AFC",
+     "home": "Stockton Town",
+     "away": "Workington AFC",
+     "league": "England Amateur - Northern Premier League Premier",
+     "country": "England Amateur",
+     "date": "2026-12-26",
+     "ko": "13:00",
+     "kickoff": "2026-12-26T13:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.02,
+       "conceded": 1.6,
+       "seasonGames": 23,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.68,
+       "conceded": 2.31,
+       "seasonGames": 23,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72546244",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.47,
+     "match": "Ynyshir Albions v Newport City FC",
+     "home": "Ynyshir Albions",
+     "away": "Newport City FC",
+     "league": "Wales - Cymru Championship South",
+     "country": "Wales",
+     "date": "2026-12-26",
+     "ko": "14:00",
+     "kickoff": "2026-12-26T14:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.33,
+       "conceded": 1.85,
+       "seasonGames": 16,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.08,
+       "conceded": 1.95,
+       "seasonGames": 15,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72758474",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.52,
+     "match": "Slough Town v Maidenhead United FC",
+     "home": "Slough Town",
+     "away": "Maidenhead United FC",
+     "league": "England Amateur - National League South",
+     "country": "England Amateur",
+     "date": "2026-12-26",
+     "ko": "15:00",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.61,
+       "conceded": 2.23,
+       "seasonGames": 22,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.61,
+       "conceded": 2.11,
+       "seasonGames": 22,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:73018844",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.52,
+     "match": "Warrington Rylands 1906 FC v Warrington Town",
+     "home": "Warrington Rylands 1906 FC",
+     "away": "Warrington Town",
+     "league": "England Amateur - Northern Premier League Premier",
+     "country": "England Amateur",
+     "date": "2026-12-26",
+     "ko": "15:00",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.72,
+       "conceded": 1.57,
+       "seasonGames": 24,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.74,
+       "conceded": 1.56,
+       "seasonGames": 23,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:73025306",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.54,
+     "match": "Sholing FC v Havant & Waterlooville",
+     "home": "Sholing FC",
+     "away": "Havant & Waterlooville",
+     "league": "England Amateur - Southern League Premier South",
+     "country": "England Amateur",
+     "date": "2026-12-26",
+     "ko": "15:00",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.81,
+       "conceded": 1.76,
+       "seasonGames": 21,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.6,
+       "conceded": 1.73,
+       "seasonGames": 24,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    }
+   ]
+  },
+  {
+   "id": "hs15-master",
+   "label": "High-Scoring O1.5/O2.5 · Master",
+   "code": "BULTY8",
+   "total": 18.29,
+   "reason": null,
+   "link": "https://www.sportybet.com/gh/?shareCode=BULTY8",
+   "legs": [
+    {
+     "eventId": "sr:match:72522238",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.21,
+     "match": "Cambrian United v Cardiff Metropolitan University FC",
+     "home": "Cambrian United",
+     "away": "Cardiff Metropolitan University FC",
+     "league": "Wales - Cymru Premier",
+     "country": "Wales",
+     "date": "2026-12-26",
+     "ko": "14:30",
+     "kickoff": "2026-12-26T14:30:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.8,
+       "conceded": 1.93,
+       "seasonGames": 20,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.52,
+       "conceded": 1.5,
+       "seasonGames": 20,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72759616",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.21,
+     "match": "Chorley FC v Morecambe FC",
+     "home": "Chorley FC",
+     "away": "Morecambe FC",
+     "league": "England Amateur - National League North",
+     "country": "England Amateur",
+     "date": "2026-12-26",
+     "ko": "15:00",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.59,
+       "conceded": 1.6,
+       "seasonGames": 22,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.04,
+       "conceded": 1.7,
+       "seasonGames": 22,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72740972",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.22,
+     "match": "Kidderminster Harriers FC v Forest Green Rovers",
+     "home": "Kidderminster Harriers FC",
+     "away": "Forest Green Rovers",
+     "league": "England - National League",
+     "country": "England",
+     "date": "2026-12-26",
+     "ko": "15:00",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.74,
+       "conceded": 1.89,
+       "seasonGames": 22,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.73,
+       "conceded": 1.65,
+       "seasonGames": 20,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72546774",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.35,
+     "match": "Bala Town FC v Llanuwchllyn",
+     "home": "Bala Town FC",
+     "away": "Llanuwchllyn",
+     "league": "Wales - Cymru Championship, North",
+     "country": "Wales",
+     "date": "2026-12-26",
+     "ko": "14:00",
+     "kickoff": "2026-12-26T14:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.02,
+       "conceded": 1.6,
+       "seasonGames": 18,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.57,
+       "conceded": 2.27,
+       "seasonGames": 17,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:73018842",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.45,
+     "match": "Stockton Town v Workington AFC",
+     "home": "Stockton Town",
+     "away": "Workington AFC",
+     "league": "England Amateur - Northern Premier League Premier",
+     "country": "England Amateur",
+     "date": "2026-12-26",
+     "ko": "13:00",
+     "kickoff": "2026-12-26T13:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.02,
+       "conceded": 1.6,
+       "seasonGames": 23,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.68,
+       "conceded": 2.31,
+       "seasonGames": 23,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72546244",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.47,
+     "match": "Ynyshir Albions v Newport City FC",
+     "home": "Ynyshir Albions",
+     "away": "Newport City FC",
+     "league": "Wales - Cymru Championship South",
+     "country": "Wales",
+     "date": "2026-12-26",
+     "ko": "14:00",
+     "kickoff": "2026-12-26T14:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.33,
+       "conceded": 1.85,
+       "seasonGames": 16,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.08,
+       "conceded": 1.95,
+       "seasonGames": 15,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72758474",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.52,
+     "match": "Slough Town v Maidenhead United FC",
+     "home": "Slough Town",
+     "away": "Maidenhead United FC",
+     "league": "England Amateur - National League South",
+     "country": "England Amateur",
+     "date": "2026-12-26",
+     "ko": "15:00",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.61,
+       "conceded": 2.23,
+       "seasonGames": 22,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.61,
+       "conceded": 2.11,
+       "seasonGames": 22,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:73018844",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.52,
+     "match": "Warrington Rylands 1906 FC v Warrington Town",
+     "home": "Warrington Rylands 1906 FC",
+     "away": "Warrington Town",
+     "league": "England Amateur - Northern Premier League Premier",
+     "country": "England Amateur",
+     "date": "2026-12-26",
+     "ko": "15:00",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.72,
+       "conceded": 1.57,
+       "seasonGames": 24,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.74,
+       "conceded": 1.56,
+       "seasonGames": 23,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:73025306",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.54,
+     "match": "Sholing FC v Havant & Waterlooville",
+     "home": "Sholing FC",
+     "away": "Havant & Waterlooville",
+     "league": "England Amateur - Southern League Premier South",
+     "country": "England Amateur",
+     "date": "2026-12-26",
+     "ko": "15:00",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.81,
+       "conceded": 1.76,
+       "seasonGames": 21,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.6,
+       "conceded": 1.73,
+       "seasonGames": 24,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    }
+   ]
+  }
+ ],
+ "bankersSlips": [
+  {
+   "codes": {
+    "sportybet": "9V5YVG"
+   },
+   "legs": [
+    {
+     "date": "2026-12-26",
+     "kickoff": "2026-12-26T14:30:00Z",
+     "league": "Wales - Cymru Premier",
+     "match": "Cambrian United v Cardiff Metropolitan University FC",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.21,
+     "score": 0.785,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-26",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "league": "England Amateur - National League North",
+     "match": "Chorley FC v Morecambe FC",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.21,
+     "score": 0.785,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-26",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "league": "England - National League",
+     "match": "Kidderminster Harriers FC v Forest Green Rovers",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.22,
+     "score": 0.779,
+     "result": "pending"
+    }
+   ],
+   "house": true,
+   "name": "High-Scoring O1.5/O2.5 · Over 1.5",
+   "strategy": "High-Scoring O1.5/O2.5",
+   "hsId": "hs15-o15",
+   "floorExempt": true,
+   "dates": [
+    "2026-12-26"
+   ],
+   "date": "2026-12-26",
+   "firstKickoff": "2026-12-26T14:30:00Z",
+   "totalOdds": 1.79,
+   "combined": 0.48,
+   "rating": 0.57,
+   "grade": "A",
+   "picks": 3,
+   "links": {
+    "sportybet": "https://www.sportybet.com/gh/?shareCode=9V5YVG"
+   },
+   "label": "High-Scoring O1.5/O2.5 · Over 1.5",
+   "code": "9V5YVG",
+   "link": "https://www.sportybet.com/gh/?shareCode=9V5YVG"
+  },
+  {
+   "codes": {
+    "sportybet": "BUBKL5"
+   },
+   "legs": [
+    {
+     "date": "2026-12-26",
+     "kickoff": "2026-12-26T13:00:00Z",
+     "league": "England Amateur - Northern Premier League Premier",
+     "match": "Stockton Town v Workington AFC",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.45,
+     "score": 0.655,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-26",
+     "kickoff": "2026-12-26T14:00:00Z",
+     "league": "Wales - Cymru Championship, North",
+     "match": "Bala Town FC v Llanuwchllyn",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.35,
+     "score": 0.704,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-26",
+     "kickoff": "2026-12-26T14:00:00Z",
+     "league": "Wales - Cymru Championship South",
+     "match": "Ynyshir Albions v Newport City FC",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.47,
+     "score": 0.646,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-26",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "league": "England Amateur - National League South",
+     "match": "Slough Town v Maidenhead United FC",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.52,
+     "score": 0.625,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-26",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "league": "England Amateur - Northern Premier League Premier",
+     "match": "Warrington Rylands 1906 FC v Warrington Town",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.52,
+     "score": 0.625,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-26",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "league": "England Amateur - Southern League Premier South",
+     "match": "Sholing FC v Havant & Waterlooville",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.54,
+     "score": 0.617,
+     "result": "pending"
+    }
+   ],
+   "house": true,
+   "name": "High-Scoring O1.5/O2.5 · Over 2.5",
+   "strategy": "High-Scoring O1.5/O2.5",
+   "hsId": "hs15-o25",
+   "floorExempt": true,
+   "dates": [
+    "2026-12-26"
+   ],
+   "date": "2026-12-26",
+   "firstKickoff": "2026-12-26T13:00:00Z",
+   "totalOdds": 10.24,
+   "combined": 0.0718,
+   "rating": 0.278,
+   "grade": "C",
+   "picks": 6,
+   "links": {
+    "sportybet": "https://www.sportybet.com/gh/?shareCode=BUBKL5"
+   },
+   "label": "High-Scoring O1.5/O2.5 · Over 2.5",
+   "code": "BUBKL5",
+   "link": "https://www.sportybet.com/gh/?shareCode=BUBKL5"
+  },
+  {
+   "codes": {
+    "sportybet": "BULTY8"
+   },
+   "legs": [
+    {
+     "date": "2026-12-26",
+     "kickoff": "2026-12-26T13:00:00Z",
+     "league": "England Amateur - Northern Premier League Premier",
+     "match": "Stockton Town v Workington AFC",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.45,
+     "score": 0.655,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-26",
+     "kickoff": "2026-12-26T14:00:00Z",
+     "league": "Wales - Cymru Championship, North",
+     "match": "Bala Town FC v Llanuwchllyn",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.35,
+     "score": 0.704,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-26",
+     "kickoff": "2026-12-26T14:00:00Z",
+     "league": "Wales - Cymru Championship South",
+     "match": "Ynyshir Albions v Newport City FC",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.47,
+     "score": 0.646,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-26",
+     "kickoff": "2026-12-26T14:30:00Z",
+     "league": "Wales - Cymru Premier",
+     "match": "Cambrian United v Cardiff Metropolitan University FC",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.21,
+     "score": 0.785,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-26",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "league": "England Amateur - National League North",
+     "match": "Chorley FC v Morecambe FC",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.21,
+     "score": 0.785,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-26",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "league": "England - National League",
+     "match": "Kidderminster Harriers FC v Forest Green Rovers",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.22,
+     "score": 0.779,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-26",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "league": "England Amateur - National League South",
+     "match": "Slough Town v Maidenhead United FC",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.52,
+     "score": 0.625,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-26",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "league": "England Amateur - Northern Premier League Premier",
+     "match": "Warrington Rylands 1906 FC v Warrington Town",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.52,
+     "score": 0.625,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-26",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "league": "England Amateur - Southern League Premier South",
+     "match": "Sholing FC v Havant & Waterlooville",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.54,
+     "score": 0.617,
+     "result": "pending"
+    }
+   ],
+   "house": true,
+   "name": "High-Scoring O1.5/O2.5 · Master",
+   "strategy": "High-Scoring O1.5/O2.5",
+   "hsId": "hs15-master",
+   "floorExempt": true,
+   "dates": [
+    "2026-12-26"
+   ],
+   "date": "2026-12-26",
+   "firstKickoff": "2026-12-26T13:00:00Z",
+   "totalOdds": 18.29,
+   "combined": 0.0345,
+   "rating": 0.257,
+   "grade": "C",
+   "picks": 9,
+   "links": {
+    "sportybet": "https://www.sportybet.com/gh/?shareCode=BULTY8"
+   },
+   "label": "High-Scoring O1.5/O2.5 · Master",
+   "code": "BULTY8",
+   "link": "https://www.sportybet.com/gh/?shareCode=BULTY8"
+  }
+ ]
+}
