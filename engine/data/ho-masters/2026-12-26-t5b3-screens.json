@@ -1,0 +1,114 @@
+{
+ "key": "t5b3-screens",
+ "name": "Top5 v Bottom3 screens",
+ "date": "2026-12-26",
+ "riskLabel": "HIGH RISK",
+ "waived": false,
+ "meetsFloor": false,
+ "verification": "Bets For The Day. Normal Predict2u gates applied. HIGH RISK, no guarantees.",
+ "parts": [
+  {
+   "name": "Top5 v Bottom3 screens · set",
+   "legs": 2,
+   "events": [
+    "sr:match:72221520",
+    "sr:match:72340244"
+   ],
+   "totalOdds": 2.54,
+   "codes": {
+    "sportybet": [
+     {
+      "code": "BBGF6X",
+      "totalOdds": 2.54,
+      "legs": 2,
+      "link": "https://www.sportybet.com/gh/?shareCode=BBGF6X",
+      "matches": [
+       "sr:match:72221520",
+       "sr:match:72340244"
+      ],
+      "hit": 0,
+      "status": "pending"
+     }
+    ],
+    "footballcom": [
+     {
+      "code": "BBGF6X",
+      "totalOdds": 2.54,
+      "legs": 2,
+      "link": "https://www.football.com/gh/?shareCode=BBGF6X",
+      "matches": [
+       "sr:match:72221520",
+       "sr:match:72340244"
+      ],
+      "hit": 0,
+      "status": "pending"
+     }
+    ]
+   },
+   "missing": {
+    "msport": "not booked",
+    "betika": "not booked",
+    "betpawa": "not booked"
+   },
+   "label": "Top5 v Bottom3 screens · set · HIGH RISK",
+   "source": "t5b3-screens",
+   "meetsFloor": false,
+   "status": "pending"
+  }
+ ],
+ "legList": [
+  {
+   "eventId": "sr:match:72221520",
+   "marketId": "16",
+   "specifier": "hcp=1",
+   "outcomeId": "1715",
+   "date": "2026-12-27",
+   "ko": "19:00",
+   "kickoff": "2026-12-27T19:00:00Z",
+   "league": "England - Premier League",
+   "match": "Crystal Palace v Arsenal",
+   "market": "Asian Handicap 1",
+   "selection": "Away (-1.0)",
+   "odds": 1.6,
+   "liveOdds": 1.6,
+   "result": "pending",
+   "matchStatus": "Not start",
+   "score": null,
+   "played": null,
+   "table": "18 v 1/20",
+   "x12": "7.68/5.38/1.42",
+   "case": "stronger AH-1 @1.6 (top5 v bottom3)",
+   "leagueFavRate": null,
+   "rate": null
+  },
+  {
+   "eventId": "sr:match:72340244",
+   "marketId": "16",
+   "specifier": "hcp=-1",
+   "outcomeId": "1714",
+   "date": "2026-12-29",
+   "ko": "19:45",
+   "kickoff": "2026-12-29T19:45:00Z",
+   "league": "England - Championship",
+   "match": "West Bromwich v Preston North End",
+   "market": "Asian Handicap -1",
+   "selection": "Home (-1.0)",
+   "odds": 1.59,
+   "liveOdds": 1.59,
+   "result": "pending",
+   "matchStatus": "Not start",
+   "score": null,
+   "played": null,
+   "table": "5 v 24/24",
+   "x12": "1.39/4.93/7.84",
+   "case": "stronger AH-1 @1.59 (top5 v bottom3)",
+   "leagueFavRate": null,
+   "rate": null
+  }
+ ],
+ "legs": 2,
+ "totalOdds": 2.54,
+ "hit": 0,
+ "total": 2,
+ "status": "pending"
+}
