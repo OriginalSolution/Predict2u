@@ -1,0 +1,35 @@
+{
+  "_about": "Match Model settings. Agents may add aliases, and blocklist entries marked autoBlock in the weekly report. Change anything else only with the owner's approval. Every other default lives in engine.js (DEFAULTS).",
+  "minEV": 0.05,
+  "kellyFraction": 0.25,
+  "maxStake": 0.02,
+  "aliases": {
+    "_how": "SportyBet name on the left, table name on the right, e.g. \"Spurs\": \"Tottenham\". Keys starting with _ are ignored.",
+    "Wolves": "Wolverhampton",
+    "El Qanah FC": "Al Qanah",
+    "Persija Jakarta": "Persija",
+    "Persita Tangerang": "Persita",
+    "Birmingham City U21": "Birmingham",
+    "Reading U21": "Reading",
+    "Everton U21": "Everton",
+    "West Bromwich Albion FC U21": "West Bromwich",
+    "Leicester City U21": "Leicester",
+    "Chelsea U21": "Chelsea",
+    "Newcastle United U21": "Newcastle",
+    "Bournemouth U21": "Bournemouth",
+    "Sunderland U21": "Sunderland",
+    "Fulham U21": "Fulham",
+    "Tottenham Hotspur U21": "Tottenham",
+    "Brighton & Hove Albion U21": "Brighton and Hove",
+    "Wolverhampton Wanderers U21": "Wolverhampton",
+    "Derby County U21": "Derby",
+    "AL Okhdood U21": "AL Okhdood",
+    "AL Taawoun U21": "AL Taawoun",
+    "VfL Wolfsburg W": "Wolfsburg",
+    "Bristol City WFC": "Bristol"
+  },
+  "blocklist": [],
+  "leagues": {
+    "_how": "Per-league overrides keyed by league id or name, e.g. \"gh-premier\": { \"homeSharePrior\": 0.6, \"minEV\": 0.07 } or { \"disabled\": true }."
+  }
+}
