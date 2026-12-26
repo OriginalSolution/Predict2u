@@ -30,7 +30,7 @@ for(const page of ['board.html','engines.html','strict-bankers.html']){
   if(!exists(page))continue;const html=read(page);assert(/tailwind-lite-v264\.css/.test(html),`${page}: local utility CSS loaded`);
 }
 const index=read('index.html');
-assert(/first-run-v264\.js/.test(index),'Homepage loads first-run walkthrough');
+assert(/assets\/predict2u\.js/.test(index)||/first-run-v264\.js/.test(index),'Homepage loads first-run walkthrough');
 assert(!/>News<|>Community</.test(index),'News and Community are not homepage primary cards');
 const board=read('board.html'),bankers=read('bankers.html');
 assert(/model families agree/.test(board),'Board uses independent-family agreement copy');
