@@ -9,20 +9,30 @@
  "parts": [
   {
    "name": "Ascending odds · set",
-   "legs": 1,
+   "legs": 6,
    "events": [
-    "sr:match:72221544"
+    "sr:match:72741004",
+    "sr:match:72531100",
+    "sr:match:72221546",
+    "sr:match:72340244",
+    "sr:match:72221544",
+    "sr:match:72221548"
    ],
-   "totalOdds": 1.14,
+   "totalOdds": 3.4,
    "codes": {
     "sportybet": [
      {
-      "code": "BACXBY",
-      "totalOdds": 1.14,
-      "legs": 1,
-      "link": "https://www.sportybet.com/gh/?shareCode=BACXBY",
+      "code": "AMJX5P",
+      "totalOdds": 3.4,
+      "legs": 6,
+      "link": "https://www.sportybet.com/gh/?shareCode=AMJX5P",
       "matches": [
-       "sr:match:72221544"
+       "sr:match:72221544",
+       "sr:match:72221546",
+       "sr:match:72221548",
+       "sr:match:72340244",
+       "sr:match:72531100",
+       "sr:match:72741004"
       ],
       "hit": 0,
       "status": "pending"
@@ -30,12 +40,17 @@
     ],
     "footballcom": [
      {
-      "code": "BACXBY",
-      "totalOdds": 1.14,
-      "legs": 1,
-      "link": "https://www.football.com/gh/?shareCode=BACXBY",
+      "code": "AMJX5P",
+      "totalOdds": 3.4,
+      "legs": 6,
+      "link": "https://www.football.com/gh/?shareCode=AMJX5P",
       "matches": [
-       "sr:match:72221544"
+       "sr:match:72221544",
+       "sr:match:72221546",
+       "sr:match:72221548",
+       "sr:match:72340244",
+       "sr:match:72531100",
+       "sr:match:72741004"
       ],
       "hit": 0,
       "status": "pending"
@@ -43,12 +58,17 @@
     ],
     "msport": [
      {
-      "code": "B3B3JK2",
-      "totalOdds": 1.14,
-      "legs": 1,
-      "link": "https://www.msport.com/gh/?shareCode=B3B3JK2",
+      "code": "B3B3MSB",
+      "totalOdds": 3.35,
+      "legs": 6,
+      "link": "https://www.msport.com/gh/?shareCode=B3B3MSB",
       "matches": [
-       "sr:match:72221544"
+       "sr:match:72221544",
+       "sr:match:72221546",
+       "sr:match:72221548",
+       "sr:match:72340244",
+       "sr:match:72531100",
+       "sr:match:72741004"
       ],
       "hit": 0,
       "status": "pending"
@@ -56,12 +76,17 @@
     ],
     "betika": [
      {
-      "code": "cAghSg",
-      "totalOdds": 1.15,
-      "legs": 1,
-      "link": "https://betika.com/en-gh/share/cAghSg",
+      "code": "rkf7Eu",
+      "totalOdds": 3.36,
+      "legs": 6,
+      "link": "https://betika.com/en-gh/share/rkf7Eu",
       "matches": [
-       "sr:match:72221544"
+       "sr:match:72221544",
+       "sr:match:72221546",
+       "sr:match:72221548",
+       "sr:match:72340244",
+       "sr:match:72531100",
+       "sr:match:72741004"
       ],
       "hit": 0,
       "status": "pending"
@@ -69,19 +94,27 @@
     ],
     "betpawa": [
      {
-      "code": "EYVONP0",
-      "totalOdds": 1.14,
-      "legs": 1,
-      "link": "https://www.betpawa.com.gh/share-betslip/EYVONP0",
+      "code": "ZBYX4B3",
+      "totalOdds": 1.77,
+      "legs": 4,
+      "link": "https://www.betpawa.com.gh/share-betslip/ZBYX4B3",
       "matches": [
-       "sr:match:72221544"
+       "sr:match:72221544",
+       "sr:match:72221546",
+       "sr:match:72221548",
+       "sr:match:72340244"
       ],
       "hit": 0,
       "status": "pending"
      }
     ]
    },
-   "missing": {},
+   "missing": {
+    "betpawa": [
+     "Worthing FC v Aldershot Town FC",
+     "Porto v Nacional da Madeira"
+    ]
+   },
    "label": "Ascending odds · set · HIGH RISK",
    "source": "asc",
    "meetsFloor": false,
@@ -89,6 +122,102 @@
   }
  ],
  "legList": [
+  {
+   "eventId": "sr:match:72741004",
+   "marketId": "18",
+   "specifier": "total=2.5",
+   "outcomeId": "12",
+   "date": "2026-12-28",
+   "ko": "15:00",
+   "kickoff": "2026-12-28T15:00:00Z",
+   "league": "England - National League",
+   "match": "Worthing FC v Aldershot Town FC",
+   "market": "Over/Under",
+   "selection": "Over 2.5",
+   "odds": 1.41,
+   "liveOdds": 1.41,
+   "result": "pending",
+   "matchStatus": "Not start",
+   "score": null,
+   "played": null,
+   "table": "6 v 14/24",
+   "x12": "1.58/4.40/4.70",
+   "case": "O2.5 2/3: 1HO1.5@1.97, avgG=3.16/n=189",
+   "leagueFavRate": null,
+   "rate": null
+  },
+  {
+   "eventId": "sr:match:72531100",
+   "marketId": "18",
+   "specifier": "total=2.5",
+   "outcomeId": "12",
+   "date": "2026-12-28",
+   "ko": "20:45",
+   "kickoff": "2026-12-28T20:45:00Z",
+   "league": "Portugal - Liga Portugal",
+   "match": "Porto v Nacional da Madeira",
+   "market": "Over/Under",
+   "selection": "Over 2.5",
+   "odds": 1.37,
+   "liveOdds": 1.37,
+   "result": "pending",
+   "matchStatus": "Not start",
+   "score": null,
+   "played": null,
+   "table": "1 v 15/18",
+   "x12": "1.11/10.93/25.11",
+   "case": "O2.5 3/3: O2.5@1.37, 1HO1.5@1.91, avgG=2.66/n=91",
+   "leagueFavRate": null,
+   "rate": null
+  },
+  {
+   "eventId": "sr:match:72221546",
+   "marketId": "10",
+   "specifier": "",
+   "outcomeId": "11",
+   "date": "2026-12-29",
+   "ko": "19:30",
+   "kickoff": "2026-12-29T19:30:00Z",
+   "league": "England - Premier League",
+   "match": "Hull City v Leeds United",
+   "market": "Double Chance",
+   "selection": "Draw or Away",
+   "odds": 1.21,
+   "liveOdds": 1.21,
+   "result": "pending",
+   "matchStatus": "Not start",
+   "score": null,
+   "played": null,
+   "table": "11 v 12/20",
+   "x12": "4.80/3.72/1.84",
+   "case": "bottom3/form DC against Home @1.21",
+   "leagueFavRate": null,
+   "rate": null
+  },
+  {
+   "eventId": "sr:match:72340244",
+   "marketId": "10",
+   "specifier": "",
+   "outcomeId": "9",
+   "date": "2026-12-29",
+   "ko": "19:45",
+   "kickoff": "2026-12-29T19:45:00Z",
+   "league": "England - Championship",
+   "match": "West Bromwich v Preston North End",
+   "market": "Double Chance",
+   "selection": "Home or Draw",
+   "odds": 1.1,
+   "liveOdds": 1.1,
+   "result": "pending",
+   "matchStatus": "Not start",
+   "score": null,
+   "played": null,
+   "table": "5 v 24/24",
+   "x12": "1.39/5.21/8.43",
+   "case": "bottom3/form DC against Away @1.1",
+   "leagueFavRate": null,
+   "rate": null
+  },
   {
    "eventId": "sr:match:72221544",
    "marketId": "10",
@@ -101,22 +230,46 @@
    "match": "Fulham v Arsenal",
    "market": "Double Chance",
    "selection": "Draw or Away",
-   "odds": 1.14,
+   "odds": 1.13,
    "liveOdds": 1.13,
    "result": "pending",
    "matchStatus": "Not start",
    "score": null,
    "played": null,
    "table": "15 v 1/20",
-   "x12": "6.48/4.71/1.51",
-   "case": "bottom3/form DC against Home @1.14",
+   "x12": "6.71/4.78/1.49",
+   "case": "bottom3/form DC against Home @1.13",
+   "leagueFavRate": null,
+   "rate": null
+  },
+  {
+   "eventId": "sr:match:72221548",
+   "marketId": "10",
+   "specifier": "",
+   "outcomeId": "11",
+   "date": "2026-12-30",
+   "ko": "20:15",
+   "kickoff": "2026-12-30T20:15:00Z",
+   "league": "England - Premier League",
+   "match": "Ipswich Town v Chelsea",
+   "market": "Double Chance",
+   "selection": "Draw or Away",
+   "odds": 1.17,
+   "liveOdds": 1.17,
+   "result": "pending",
+   "matchStatus": "Not start",
+   "score": null,
+   "played": null,
+   "table": "14 v 4/20",
+   "x12": "5.41/4.60/1.59",
+   "case": "bottom3/form DC against Home @1.17",
    "leagueFavRate": null,
    "rate": null
   }
  ],
- "legs": 1,
- "totalOdds": 1.14,
+ "legs": 6,
+ "totalOdds": 3.4,
  "hit": 0,
- "total": 1,
+ "total": 6,
  "status": "pending"
 }
