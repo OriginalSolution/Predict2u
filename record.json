@@ -1,40 +1,40 @@
 {
- "DATA_UPDATED": "2026-12-27T07:46:46Z",
+ "DATA_UPDATED": "2026-12-27T08:16:43Z",
  "stakeCurrency": "GHS",
  "flatStake": 10.0,
  "note": "Figures use only settled booking codes from our published slips. Pending codes are excluded. ROI assumes a flat GH₵10 stake on every settled code (no cash-out). The same slip booked on several sites is counted once in the headline, and once per site in the by-site table.",
  "overall": {
-  "n": 1504,
+  "n": 1506,
   "won": 190,
-  "lost": 1314,
+  "lost": 1316,
   "winRate": 12.6,
   "stake": 10.0,
-  "staked": 15040.0,
+  "staked": 15060.0,
   "returned": 22333.3,
-  "profit": 7293.3,
-  "roi": 48.5,
-  "pending": 1600,
-  "codesSettled": 3995,
+  "profit": 7273.3,
+  "roi": 48.3,
+  "pending": 1598,
+  "codesSettled": 3997,
   "codesWon": 717,
-  "codesLost": 3278
+  "codesLost": 3280
  },
  "streak": {
   "current": "lost",
-  "currentLen": 46,
+  "currentLen": 48,
   "bestWin": 4,
   "bestLoss": 63
  },
  "byType": [
   {
-   "n": 611,
+   "n": 612,
    "won": 24,
-   "lost": 587,
+   "lost": 588,
    "winRate": 3.9,
    "stake": 10.0,
-   "staked": 6110.0,
+   "staked": 6120.0,
    "returned": 1177.8,
-   "profit": -4932.2,
-   "roi": -80.7,
+   "profit": -4942.2,
+   "roi": -80.8,
    "key": "high-odds"
   },
   {
@@ -50,15 +50,15 @@
    "key": "hot"
   },
   {
-   "n": 265,
+   "n": 266,
    "won": 21,
-   "lost": 244,
+   "lost": 245,
    "winRate": 7.9,
    "stake": 10.0,
-   "staked": 2650.0,
+   "staked": 2660.0,
    "returned": 647.2,
-   "profit": -2002.8,
-   "roi": -75.6,
+   "profit": -2012.8,
+   "roi": -75.7,
    "key": "slip"
   },
   {
@@ -124,15 +124,15 @@
  ],
  "bySite": [
   {
-   "n": 1459,
+   "n": 1461,
    "won": 163,
-   "lost": 1296,
+   "lost": 1298,
    "winRate": 11.2,
    "stake": 10.0,
-   "staked": 14590.0,
+   "staked": 14610.0,
    "returned": 16900.6,
-   "profit": 2310.6,
-   "roi": 15.8,
+   "profit": 2290.6,
+   "roi": 15.7,
    "key": "sportybet"
   },
   {
@@ -186,27 +186,27 @@
  ],
  "byMarket": [
   {
-   "n": 1237,
+   "n": 1238,
    "won": 190,
-   "lost": 1047,
-   "winRate": 15.4,
+   "lost": 1048,
+   "winRate": 15.3,
    "stake": 10.0,
-   "staked": 12370.0,
+   "staked": 12380.0,
    "returned": 9163.1,
-   "profit": -3206.9,
-   "roi": -25.9,
+   "profit": -3216.9,
+   "roi": -26.0,
    "key": "Over 1.5"
   },
   {
-   "n": 1002,
+   "n": 1003,
    "won": 111,
-   "lost": 891,
+   "lost": 892,
    "winRate": 11.1,
    "stake": 10.0,
-   "staked": 10020.0,
+   "staked": 10030.0,
    "returned": 3092.8,
-   "profit": -6927.2,
-   "roi": -69.1,
+   "profit": -6937.2,
+   "roi": -69.2,
    "key": "Match result / other"
   },
   {
@@ -380,26 +380,26 @@
  ],
  "byDay": [
   {
-   "n": 4,
+   "n": 5,
    "won": 0,
-   "lost": 4,
+   "lost": 5,
    "winRate": 0.0,
    "stake": 10.0,
-   "staked": 40.0,
+   "staked": 50.0,
    "returned": 0,
-   "profit": -40.0,
+   "profit": -50.0,
    "roi": -100.0,
    "key": "2026-12-27"
   },
   {
-   "n": 32,
+   "n": 33,
    "won": 0,
-   "lost": 32,
+   "lost": 33,
    "winRate": 0.0,
    "stake": 10.0,
-   "staked": 320.0,
+   "staked": 330.0,
    "returned": 0,
-   "profit": -320.0,
+   "profit": -330.0,
    "roi": -100.0,
    "key": "2026-12-26"
   },
@@ -1041,12 +1041,138 @@
   }
  ],
  "picks": {
-  "settled": 8873,
+  "settled": 8876,
   "won": 6588,
-  "lost": 2285,
+  "lost": 2288,
   "winRate": 74.2
  },
  "recent": [
+  {
+   "code": "8XCGSQ",
+   "book": "sportybet",
+   "date": "2026-12-27",
+   "name": "80% Form · HIGH RISK",
+   "kind": "high-odds",
+   "odds": 3029.07,
+   "status": "lost",
+   "hit": 1,
+   "total": 16,
+   "profit": -10.0,
+   "legs": [
+    {
+     "match": "Mutondo Stars v Zesco United",
+     "selection": "Away",
+     "odds": 1.15,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Difaa Hassani d'el-Jadida v Rs Berkane",
+     "selection": "Away",
+     "odds": 1.46,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Chabab Ben Guerir v Olympique Club of Khouribga",
+     "selection": "Away",
+     "odds": 1.77,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Humble Lions FC v Portmore United",
+     "selection": "Away",
+     "odds": 1.06,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Bhayangkara Presisi Indonesia FC v Persik Kediri",
+     "selection": "Home",
+     "odds": 1.48,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Dibba Al Fujairah v Al Urooba (UAE)",
+     "selection": "Away",
+     "odds": 1.49,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Negelle Arsi v Fasil Kenema SC",
+     "selection": "Home",
+     "odds": 1.71,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Nakhon Ratchasima FC v Satun United FC",
+     "selection": "Away",
+     "odds": 2.15,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "US Monastir v Olympique de Beja",
+     "selection": "Home",
+     "odds": 1.12,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Dynamo de Douala v Canon Sportif Yaounde",
+     "selection": "Home",
+     "odds": 1.19,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "US Catanzaro v Empoli",
+     "selection": "Home",
+     "odds": 1.35,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Kelantan Red Warrior FC v Melaka FC",
+     "selection": "Away",
+     "odds": 1.6,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Adelaide United FC v Central Coast Mariners",
+     "selection": "Away",
+     "odds": 1.73,
+     "result": "lost",
+     "score": "2:1"
+    },
+    {
+     "match": "FC Sudtirol Bolzano v Carrarese Calcio",
+     "selection": "Away",
+     "odds": 1.8,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Kashiwa Reysol v Gamba Osaka",
+     "selection": "Away",
+     "odds": 2.45,
+     "result": "won",
+     "score": "1:3"
+    },
+    {
+     "match": "Kuching City FC v Star City FC",
+     "selection": "Away",
+     "odds": 5.4,
+     "result": "pending",
+     "score": null
+    }
+   ]
+  },
   {
    "code": "9Z8R43",
    "book": "sportybet",
@@ -1063,7 +1189,7 @@
      "match": "Kashima Antlers v Yokohama FC",
      "selection": "Over 1.5",
      "odds": 1.21,
-     "result": "pending",
+     "result": "lost",
      "score": "1:0"
     },
     {
@@ -1204,7 +1330,7 @@
      "selection": "Over 1.5",
      "odds": 1.26,
      "result": "pending",
-     "score": "1:0"
+     "score": "2:0"
     },
     {
      "match": "Cesena FC v SC Pisa",
@@ -1322,7 +1448,7 @@
      "match": "Kashima Antlers v Yokohama FC",
      "selection": "Over 1.5",
      "odds": 1.21,
-     "result": "pending",
+     "result": "lost",
      "score": "1:0"
     },
     {
@@ -1386,7 +1512,7 @@
      "selection": "Over 1.5",
      "odds": 1.26,
      "result": "pending",
-     "score": "1:0"
+     "score": "2:0"
     },
     {
      "match": "Ratchaburi FC v Rasisalai United",
@@ -1504,7 +1630,7 @@
      "match": "Kashima Antlers v Yokohama FC",
      "selection": "Over 1.5",
      "odds": 1.21,
-     "result": "pending",
+     "result": "lost",
      "score": "1:0"
     },
     {
@@ -1512,7 +1638,7 @@
      "selection": "Over 1.5",
      "odds": 1.26,
      "result": "pending",
-     "score": "1:0"
+     "score": "2:0"
     },
     {
      "match": "GD Chaves v SCU Torreense",
@@ -1707,7 +1833,7 @@
      "match": "Kashima Antlers v Yokohama FC",
      "selection": "Over 1.5",
      "odds": 1.21,
-     "result": "pending",
+     "result": "lost",
      "score": "1:0"
     },
     {
@@ -5654,6 +5780,188 @@
    ]
   },
   {
+   "code": "BEG4XL",
+   "book": "sportybet",
+   "date": "2026-12-26",
+   "name": "DC Shield Goals",
+   "kind": "slip",
+   "odds": 253.05,
+   "status": "lost",
+   "hit": 0,
+   "total": 24,
+   "profit": -10.0,
+   "legs": [
+    {
+     "match": "Al Gharafa SC v Al Ahli Doha SC",
+     "selection": "Yes",
+     "odds": 1.48,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Gent v Royal Antwerp FC",
+     "selection": "Over 1.5",
+     "odds": 1.24,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Kashima Antlers v Yokohama FC",
+     "selection": "Over 1.5",
+     "odds": 1.21,
+     "result": "lost",
+     "score": "1:0"
+    },
+    {
+     "match": "Crystal Palace SRL v Arsenal SRL",
+     "selection": "Over 1.5",
+     "odds": 1.18,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Ratchaburi FC v Rasisalai United",
+     "selection": "Over 2.5",
+     "odds": 1.24,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Khon Kaen United FC v Uttaradit Saksiam FC",
+     "selection": "Over 1.5",
+     "odds": 1.16,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Sisaket United FC v Pattani FC",
+     "selection": "Over 1.5",
+     "odds": 1.18,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Songkhla FC v Kasetsart FC",
+     "selection": "Over 1.5",
+     "odds": 1.22,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Heart of Midlothian FC v Hibernian FC",
+     "selection": "Over 1.5",
+     "odds": 1.2,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Persib Bandung v Psim Yogyakarta",
+     "selection": "Over 1.5",
+     "odds": 1.17,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "BG Pathum United v Lamphun Warriors FC",
+     "selection": "Over 1.5",
+     "odds": 1.25,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Kuching City FC v Star City FC",
+     "selection": "Over 2.5",
+     "odds": 1.48,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "CS Sfaxien v ES Metlaoui",
+     "selection": "Over 1.5",
+     "odds": 1.37,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Mutondo Stars v Zesco United",
+     "selection": "Over 1.5",
+     "odds": 1.39,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Mantova 1911 v Calcio Padova",
+     "selection": "Over 1.5",
+     "odds": 1.21,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Dynamo de Douala v Canon Sportif Yaounde",
+     "selection": "Over 1.5",
+     "odds": 1.2,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Union Sportive D Abong Mbang v Coton Sport de Garoua",
+     "selection": "Over 2.5",
+     "odds": 1.52,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Genk v Lommel SK",
+     "selection": "Over 1.5",
+     "odds": 1.13,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Al-Sailiya SC v Muaither SC",
+     "selection": "Over 2.5",
+     "odds": 1.38,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "AL-Khaldiya SC v Sitra Club",
+     "selection": "Over 1.5",
+     "odds": 1.19,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Al-Muharraq SC v Al Hidd",
+     "selection": "Over 1.5",
+     "odds": 1.21,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Wydad AC v Hassania Union Sport Agadir",
+     "selection": "Over 1.5",
+     "odds": 1.39,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Crystal Palace v Arsenal",
+     "selection": "Over 1.5",
+     "odds": 1.18,
+     "result": "pending",
+     "score": null
+    },
+    {
+     "match": "Mount Pleasant FC v Dunbeholden FC",
+     "selection": "Over 1.5",
+     "odds": 1.16,
+     "result": "pending",
+     "score": null
+    }
+   ]
+  },
+  {
    "code": "99B4ZS",
    "book": "sportybet",
    "date": "2026-12-26",
@@ -7162,356 +7470,6 @@
      "odds": 8.25,
      "result": "pending",
      "score": "0:0"
-    }
-   ]
-  },
-  {
-   "code": "8NXS0M",
-   "book": "sportybet",
-   "date": "2026-12-25",
-   "name": "80% Form · HIGH RISK",
-   "kind": "high-odds",
-   "odds": 427.92,
-   "status": "lost",
-   "hit": 1,
-   "total": 23,
-   "profit": -10.0,
-   "legs": [
-    {
-     "match": "AL Tadamun Buri v Al-Shabab",
-     "selection": "Al-Shabab",
-     "odds": 1.11,
-     "result": "pending",
-     "score": "0:3"
-    },
-    {
-     "match": "Foolad Khuzestan FC v Gol Gohar Sirjan FC",
-     "selection": "Foolad Khuzestan FC",
-     "odds": 1.41,
-     "result": "pending",
-     "score": "0:0"
-    },
-    {
-     "match": "Irb Sidi M Hamed Benali v RC Kouba",
-     "selection": "RC Kouba",
-     "odds": 1.01,
-     "result": "pending",
-     "score": "0:1"
-    },
-    {
-     "match": "Mohammedan SC Dhaka v Chattogram City Football Club",
-     "selection": "Mohammedan SC Dhaka",
-     "odds": 1.03,
-     "result": "pending",
-     "score": "2:0"
-    },
-    {
-     "match": "ES Mostaganem v RC Arbaa",
-     "selection": "ES Mostaganem",
-     "odds": 1.14,
-     "result": "pending",
-     "score": "3:0"
-    },
-    {
-     "match": "Zaqatala FK v Shahdagh-Samur Gusar",
-     "selection": "Shahdagh-Samur Gusar",
-     "odds": 1.08,
-     "result": "pending",
-     "score": "0:3"
-    },
-    {
-     "match": "Pwd SC v Bashundhara Kings",
-     "selection": "Bashundhara Kings",
-     "odds": 1.02,
-     "result": "pending",
-     "score": "0:1"
-    },
-    {
-     "match": "CA Batna v CR Beni Thour",
-     "selection": "CA Batna",
-     "odds": 1.03,
-     "result": "pending",
-     "score": "2:1"
-    },
-    {
-     "match": "Al Jazira (UAE) v Al Dhafra SSC",
-     "selection": "Al Jazira (UAE)",
-     "odds": 1.04,
-     "result": "pending",
-     "score": "2:0"
-    },
-    {
-     "match": "GC Mascara v Jrb Taghit",
-     "selection": "GC Mascara",
-     "odds": 1.01,
-     "result": "pending",
-     "score": "5:0"
-    },
-    {
-     "match": "Cong An Ha Noi FC v Bac Ninh",
-     "selection": "Cong An Ha Noi FC",
-     "odds": 1.01,
-     "result": "pending",
-     "score": "5:2"
-    },
-    {
-     "match": "Nrb Teleghma v Nrb Nezla",
-     "selection": "Nrb Teleghma",
-     "odds": 1.17,
-     "result": "pending",
-     "score": "1:0"
-    },
-    {
-     "match": "Stade Tunisien v JS Omrane",
-     "selection": "Stade Tunisien",
-     "odds": 1.01,
-     "result": "pending",
-     "score": "1:0"
-    },
-    {
-     "match": "Etehad Alreef v AL Hala",
-     "selection": "AL Hala",
-     "odds": 1.05,
-     "result": "won",
-     "score": "1:3"
-    },
-    {
-     "match": "Al Shabab v Majees",
-     "selection": "Al Shabab",
-     "odds": 1.05,
-     "result": "pending",
-     "score": "2:0"
-    },
-    {
-     "match": "Al Ittifaq BHR v Aali",
-     "selection": "Al Ittifaq BHR",
-     "odds": 9.75,
-     "result": "pending",
-     "score": "0:1"
-    },
-    {
-     "match": "Delta United FC v El Mansurah",
-     "selection": "El Mansurah",
-     "odds": 1.04,
-     "result": "pending",
-     "score": "0:2"
-    },
-    {
-     "match": "Hetten FC v AL Qwarah",
-     "selection": "AL Qwarah",
-     "odds": 13.0,
-     "result": "pending",
-     "score": "2:1"
-    },
-    {
-     "match": "Mudhar v Afief",
-     "selection": "Mudhar",
-     "odds": 2.02,
-     "result": "pending",
-     "score": "1:1"
-    },
-    {
-     "match": "El Sekka El Hadid v Pharco FC",
-     "selection": "Pharco FC",
-     "odds": 1.01,
-     "result": "pending",
-     "score": "1:2"
-    },
-    {
-     "match": "Ghaz Al-Shamal SC v AL Naft",
-     "selection": "Ghaz Al-Shamal SC",
-     "odds": 10.0,
-     "result": "pending",
-     "score": "1:1"
-    },
-    {
-     "match": "Kawkab Athletic Club of Marrakech v FUS Rabat",
-     "selection": "Kawkab Athletic Club of Marrakech",
-     "odds": 1.47,
-     "result": "pending",
-     "score": "0:0"
-    },
-    {
-     "match": "AL Sahel SC v AL Qala",
-     "selection": "AL Qala",
-     "odds": 2.3,
-     "result": "pending",
-     "score": "1:0"
-    }
-   ]
-  },
-  {
-   "code": "9QJRYB",
-   "book": "sportybet",
-   "date": "2026-12-25",
-   "name": "Master <=1.42 · HIGH RISK",
-   "kind": "high-odds",
-   "odds": 51.78,
-   "status": "lost",
-   "hit": 1,
-   "total": 23,
-   "profit": -10.0,
-   "legs": [
-    {
-     "match": "Mohammedan SC Dhaka v Chattogram City Football Club",
-     "selection": "Mohammedan SC Dhaka",
-     "odds": 1.03,
-     "result": "pending",
-     "score": "2:0"
-    },
-    {
-     "match": "GC Mascara v Jrb Taghit",
-     "selection": "GC Mascara",
-     "odds": 1.01,
-     "result": "pending",
-     "score": "5:0"
-    },
-    {
-     "match": "ES Mostaganem v RC Arbaa",
-     "selection": "ES Mostaganem",
-     "odds": 1.14,
-     "result": "pending",
-     "score": "3:0"
-    },
-    {
-     "match": "Cong An Ha Noi FC v Bac Ninh",
-     "selection": "Cong An Ha Noi FC",
-     "odds": 1.01,
-     "result": "pending",
-     "score": "5:2"
-    },
-    {
-     "match": "Nrb Teleghma v Nrb Nezla",
-     "selection": "Nrb Teleghma",
-     "odds": 1.17,
-     "result": "pending",
-     "score": "1:0"
-    },
-    {
-     "match": "Zaqatala FK v Shahdagh-Samur Gusar",
-     "selection": "Shahdagh-Samur Gusar",
-     "odds": 1.08,
-     "result": "pending",
-     "score": "0:3"
-    },
-    {
-     "match": "Pwd SC v Bashundhara Kings",
-     "selection": "Bashundhara Kings",
-     "odds": 1.02,
-     "result": "pending",
-     "score": "0:1"
-    },
-    {
-     "match": "Stade Tunisien v JS Omrane",
-     "selection": "Stade Tunisien",
-     "odds": 1.01,
-     "result": "pending",
-     "score": "1:0"
-    },
-    {
-     "match": "AL Tadamun Buri v Al-Shabab",
-     "selection": "Al-Shabab",
-     "odds": 1.11,
-     "result": "pending",
-     "score": "0:3"
-    },
-    {
-     "match": "Etehad Alreef v AL Hala",
-     "selection": "AL Hala",
-     "odds": 1.05,
-     "result": "won",
-     "score": "1:3"
-    },
-    {
-     "match": "MS Football Hapoel Kiryat Yam v Hapoel Ironi Kiryat Shmona FC",
-     "selection": "Over 1.5",
-     "odds": 13.0,
-     "result": "pending",
-     "score": "5:6"
-    },
-    {
-     "match": "FC Kafr Qasim v Maccabi Petah Tikva FC",
-     "selection": "Over 1.5",
-     "odds": 1.53,
-     "result": "pending",
-     "score": "1:3"
-    },
-    {
-     "match": "CA Batna v CR Beni Thour",
-     "selection": "CA Batna",
-     "odds": 1.03,
-     "result": "pending",
-     "score": "2:1"
-    },
-    {
-     "match": "Persepolis FC v Chador Malu Yazd",
-     "selection": "Persepolis FC",
-     "odds": 1.26,
-     "result": "pending",
-     "score": "1:0"
-    },
-    {
-     "match": "Al Jazira (UAE) v Al Dhafra SSC",
-     "selection": "Al Jazira (UAE)",
-     "odds": 1.04,
-     "result": "pending",
-     "score": "2:0"
-    },
-    {
-     "match": "Mudhar v Afief",
-     "selection": "Over 0.5",
-     "odds": 1.2,
-     "result": "pending",
-     "score": "1:1"
-    },
-    {
-     "match": "Hapoel Rishon Lezion FC v Hapoel Petah Tikva FC",
-     "selection": "Over 1.5",
-     "odds": 1.02,
-     "result": "pending",
-     "score": "5:1"
-    },
-    {
-     "match": "Maccabi Netanya FC v Hapoel Kfar Saba FC",
-     "selection": "Maccabi Netanya FC",
-     "odds": 1.05,
-     "result": "pending",
-     "score": "3:1"
-    },
-    {
-     "match": "Chainat Hornbill FC v Police Tero FC",
-     "selection": "Over 1.5",
-     "odds": 10.0,
-     "result": "pending",
-     "score": "2:0"
-    },
-    {
-     "match": "Al Shabab v Majees",
-     "selection": "Al Shabab",
-     "odds": 1.05,
-     "result": "pending",
-     "score": "2:0"
-    },
-    {
-     "match": "Delta United FC v El Mansurah",
-     "selection": "El Mansurah",
-     "odds": 1.04,
-     "result": "pending",
-     "score": "0:2"
-    },
-    {
-     "match": "Hetten FC v AL Qwarah",
-     "selection": "AL Qwarah",
-     "odds": 13.0,
-     "result": "pending",
-     "score": "2:1"
-    },
-    {
-     "match": "JSM Skikda v MO Constantine",
-     "selection": "JSM Skikda",
-     "odds": 1.1,
-     "result": "pending",
-     "score": "2:0"
     }
    ]
   }
