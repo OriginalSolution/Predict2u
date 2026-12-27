@@ -1,0 +1,303 @@
+{
+ "strategy": "hs15",
+ "name": "High-Scoring O1.5/O2.5",
+ "date": "2026-12-28",
+ "seen": 76,
+ "qualifying": 2,
+ "removed": {
+  "already on 2 codes": 2,
+  "Over 1.5 above 1.30": 16,
+  "no Over 1.5 price": 12,
+  "Over 1.5 under 1.20, no Over 2.5 under 1.55": 10,
+  "team averages under 1.5": 34
+ },
+ "rules": {
+  "min_scored": 1.5,
+  "min_conceded": 1.5,
+  "combine": "mean",
+  "min_season_games": 3,
+  "min_last_games": 5,
+  "last_n": 10,
+  "o15_min": 1.2,
+  "o15_max": 1.3,
+  "o25_max": 1.55,
+  "max_legs": 25,
+  "min_legs_per_code": 2
+ },
+ "booked": [
+  {
+   "id": "hs15-o25",
+   "label": "High-Scoring O1.5/O2.5 · Over 2.5",
+   "code": "AUWJCR",
+   "total": 2.25,
+   "reason": null,
+   "link": "https://www.sportybet.com/gh/?shareCode=AUWJCR",
+   "legs": [
+    {
+     "eventId": "sr:match:73026226",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.49,
+     "match": "Brentwood Town FC v Aveley FC",
+     "home": "Brentwood Town FC",
+     "away": "Aveley FC",
+     "league": "England Amateur - Isthmian League, Pr. Div",
+     "country": "England Amateur",
+     "date": "2026-12-28",
+     "ko": "15:00",
+     "kickoff": "2026-12-28T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.58,
+       "conceded": 1.91,
+       "seasonGames": 23,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.77,
+       "conceded": 1.53,
+       "seasonGames": 23,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72741002",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.51,
+     "match": "Woking FC v Yeovil Town",
+     "home": "Woking FC",
+     "away": "Yeovil Town",
+     "league": "England - National League",
+     "country": "England",
+     "date": "2026-12-28",
+     "ko": "15:00",
+     "kickoff": "2026-12-28T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.9,
+       "conceded": 1.92,
+       "seasonGames": 23,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.99,
+       "conceded": 1.5,
+       "seasonGames": 23,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    }
+   ]
+  },
+  {
+   "id": "hs15-master",
+   "label": "High-Scoring O1.5/O2.5 · Master",
+   "code": "AUWJCR",
+   "total": 2.25,
+   "reason": null,
+   "link": "https://www.sportybet.com/gh/?shareCode=AUWJCR",
+   "legs": [
+    {
+     "eventId": "sr:match:73026226",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.49,
+     "match": "Brentwood Town FC v Aveley FC",
+     "home": "Brentwood Town FC",
+     "away": "Aveley FC",
+     "league": "England Amateur - Isthmian League, Pr. Div",
+     "country": "England Amateur",
+     "date": "2026-12-28",
+     "ko": "15:00",
+     "kickoff": "2026-12-28T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.58,
+       "conceded": 1.91,
+       "seasonGames": 23,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.77,
+       "conceded": 1.53,
+       "seasonGames": 23,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72741002",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.51,
+     "match": "Woking FC v Yeovil Town",
+     "home": "Woking FC",
+     "away": "Yeovil Town",
+     "league": "England - National League",
+     "country": "England",
+     "date": "2026-12-28",
+     "ko": "15:00",
+     "kickoff": "2026-12-28T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.9,
+       "conceded": 1.92,
+       "seasonGames": 23,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.99,
+       "conceded": 1.5,
+       "seasonGames": 23,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    }
+   ]
+  }
+ ],
+ "bankersSlips": [
+  {
+   "codes": {
+    "sportybet": "AUWJCR"
+   },
+   "legs": [
+    {
+     "date": "2026-12-28",
+     "kickoff": "2026-12-28T15:00:00Z",
+     "league": "England Amateur - Isthmian League, Pr. Div",
+     "match": "Brentwood Town FC v Aveley FC",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.49,
+     "score": 0.638,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-28",
+     "kickoff": "2026-12-28T15:00:00Z",
+     "league": "England - National League",
+     "match": "Woking FC v Yeovil Town",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.51,
+     "score": 0.629,
+     "result": "pending"
+    }
+   ],
+   "house": true,
+   "name": "High-Scoring O1.5/O2.5 · Over 2.5",
+   "strategy": "High-Scoring O1.5/O2.5",
+   "hsId": "hs15-o25",
+   "floorExempt": true,
+   "dates": [
+    "2026-12-28"
+   ],
+   "date": "2026-12-28",
+   "firstKickoff": "2026-12-28T15:00:00Z",
+   "totalOdds": 2.25,
+   "combined": 0.4013,
+   "rating": 0.489,
+   "grade": "B",
+   "picks": 2,
+   "links": {
+    "sportybet": "https://www.sportybet.com/gh/?shareCode=AUWJCR"
+   },
+   "label": "High-Scoring O1.5/O2.5 · Over 2.5",
+   "code": "AUWJCR",
+   "link": "https://www.sportybet.com/gh/?shareCode=AUWJCR"
+  },
+  {
+   "codes": {
+    "sportybet": "AUWJCR"
+   },
+   "legs": [
+    {
+     "date": "2026-12-28",
+     "kickoff": "2026-12-28T15:00:00Z",
+     "league": "England Amateur - Isthmian League, Pr. Div",
+     "match": "Brentwood Town FC v Aveley FC",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.49,
+     "score": 0.638,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-28",
+     "kickoff": "2026-12-28T15:00:00Z",
+     "league": "England - National League",
+     "match": "Woking FC v Yeovil Town",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.51,
+     "score": 0.629,
+     "result": "pending"
+    }
+   ],
+   "house": true,
+   "name": "High-Scoring O1.5/O2.5 · Master",
+   "strategy": "High-Scoring O1.5/O2.5",
+   "hsId": "hs15-master",
+   "floorExempt": true,
+   "dates": [
+    "2026-12-28"
+   ],
+   "date": "2026-12-28",
+   "firstKickoff": "2026-12-28T15:00:00Z",
+   "totalOdds": 2.25,
+   "combined": 0.4013,
+   "rating": 0.489,
+   "grade": "B",
+   "picks": 2,
+   "links": {
+    "sportybet": "https://www.sportybet.com/gh/?shareCode=AUWJCR"
+   },
+   "label": "High-Scoring O1.5/O2.5 · Master",
+   "code": "AUWJCR",
+   "link": "https://www.sportybet.com/gh/?shareCode=AUWJCR"
+  }
+ ]
+}
