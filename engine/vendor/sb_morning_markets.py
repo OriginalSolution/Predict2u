@@ -543,6 +543,17 @@ def score_event(e, ev, info):
             })
     if not cands:
         return None, "no 1.20–1.60 market with an edge"
+    # Obscure leagues are goals-only. A non-goals pick here is booked, then
+    # prune_live drops the whole slip, which removed today's Stats part 2 and master.
+    try:
+        import matchup_rules as _mr
+        kept = [c for c in cands if not _mr.is_obscure_league_non_goals(c)]
+        if kept:
+            cands = kept
+        elif any(_mr.is_obscure_league_non_goals(c) for c in cands):
+            return None, "obscure league goals-only"
+    except Exception:
+        pass
     cands.sort(key=lambda c: (-c["ev"], -c["true_p"], MARKET_RANK.get(c["marketId"], 99), c["odds"]))
     best = cands[0]
     best["alternatives"] = [
