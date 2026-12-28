@@ -1,15 +1,34 @@
 {
  "source": "nerdytips-strategies",
- "generated": "2026-12-27T22:32:05.035755+00:00",
+ "generated": "2026-12-28T22:31:32.201117+00:00",
  "strategies": {
   "streak_2plus": 0,
   "team_win_lt_150": 0,
-  "draw_rules": 0,
+  "draw_rules": 1,
   "heavy_home_fav": 0,
   "team_total_o25": 0,
   "exclusive_o25": 0,
   "betmines_trends": 0
  },
- "picks": [],
+ "picks": [
+  {
+   "eventId": "sr:match:72221546",
+   "match": "Hull City v Leeds United",
+   "home": "Hull City",
+   "away": "Leeds United",
+   "league": "Premier League",
+   "market": "Over/Under",
+   "marketId": "18",
+   "specifier": "total=1.5",
+   "selection": "Over 1.5",
+   "outcomeId": "12",
+   "odds": 1.35,
+   "kickoff": "2026-12-29T19:30:00+00:00",
+   "ts": 1798572600000,
+   "strategy": "draw_rules_o15",
+   "source": "nerdytips",
+   "x12": "4.53/3.62/1.91"
+  }
+ ],
  "note": "Candidates only — existing Predict2u pipeline applies all standing rules; no padding."
 }

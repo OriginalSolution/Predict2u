@@ -9,20 +9,26 @@
  "parts": [
   {
    "name": "Ascending odds · set",
-   "legs": 1,
+   "legs": 4,
    "events": [
-    "sr:match:72221544"
+    "sr:match:72221546",
+    "sr:match:72340244",
+    "sr:match:72221544",
+    "sr:match:72221548"
    ],
-   "totalOdds": 1.14,
+   "totalOdds": 1.84,
    "codes": {
     "sportybet": [
      {
-      "code": "BACXBY",
-      "totalOdds": 1.14,
-      "legs": 1,
-      "link": "https://www.sportybet.com/gh/?shareCode=BACXBY",
+      "code": "DXVH3W",
+      "totalOdds": 1.84,
+      "legs": 4,
+      "link": "https://www.sportybet.com/gh/?shareCode=DXVH3W",
       "matches": [
-       "sr:match:72221544"
+       "sr:match:72221544",
+       "sr:match:72221546",
+       "sr:match:72221548",
+       "sr:match:72340244"
       ],
       "hit": 0,
       "status": "pending"
@@ -30,12 +36,15 @@
     ],
     "footballcom": [
      {
-      "code": "BACXBY",
-      "totalOdds": 1.14,
-      "legs": 1,
-      "link": "https://www.football.com/gh/?shareCode=BACXBY",
+      "code": "DXVH3W",
+      "totalOdds": 1.84,
+      "legs": 4,
+      "link": "https://www.football.com/gh/?shareCode=DXVH3W",
       "matches": [
-       "sr:match:72221544"
+       "sr:match:72221544",
+       "sr:match:72221546",
+       "sr:match:72221548",
+       "sr:match:72340244"
       ],
       "hit": 0,
       "status": "pending"
@@ -43,12 +52,15 @@
     ],
     "msport": [
      {
-      "code": "B3BA6KN",
-      "totalOdds": 1.13,
-      "legs": 1,
-      "link": "https://www.msport.com/gh/?shareCode=B3BA6KN",
+      "code": "B3BAAAZ",
+      "totalOdds": 1.81,
+      "legs": 4,
+      "link": "https://www.msport.com/gh/?shareCode=B3BAAAZ",
       "matches": [
-       "sr:match:72221544"
+       "sr:match:72221544",
+       "sr:match:72221546",
+       "sr:match:72221548",
+       "sr:match:72340244"
       ],
       "hit": 0,
       "status": "pending"
@@ -56,12 +68,15 @@
     ],
     "betika": [
      {
-      "code": "vGM1JL",
-      "totalOdds": 1.15,
-      "legs": 1,
-      "link": "https://betika.com/en-gh/share/vGM1JL",
+      "code": "Bps2B2",
+      "totalOdds": 1.88,
+      "legs": 4,
+      "link": "https://betika.com/en-gh/share/Bps2B2",
       "matches": [
-       "sr:match:72221544"
+       "sr:match:72221544",
+       "sr:match:72221546",
+       "sr:match:72221548",
+       "sr:match:72340244"
       ],
       "hit": 0,
       "status": "pending"
@@ -69,12 +84,15 @@
     ],
     "betpawa": [
      {
-      "code": "AUZ3FD5",
-      "totalOdds": 1.14,
-      "legs": 1,
-      "link": "https://www.betpawa.com.gh/share-betslip/AUZ3FD5",
+      "code": "PMV9IR5",
+      "totalOdds": 1.87,
+      "legs": 4,
+      "link": "https://www.betpawa.com.gh/share-betslip/PMV9IR5",
       "matches": [
-       "sr:match:72221544"
+       "sr:match:72221544",
+       "sr:match:72221546",
+       "sr:match:72221548",
+       "sr:match:72340244"
       ],
       "hit": 0,
       "status": "pending"
@@ -89,6 +107,54 @@
   }
  ],
  "legList": [
+  {
+   "eventId": "sr:match:72221546",
+   "marketId": "10",
+   "specifier": "",
+   "outcomeId": "11",
+   "date": "2026-12-29",
+   "ko": "19:30",
+   "kickoff": "2026-12-29T19:30:00Z",
+   "league": "England - Premier League",
+   "match": "Hull City v Leeds United",
+   "market": "Double Chance",
+   "selection": "Draw or Away",
+   "odds": 1.23,
+   "liveOdds": 1.23,
+   "result": "pending",
+   "matchStatus": "Not start",
+   "score": null,
+   "played": null,
+   "table": "11 v 12/20",
+   "x12": "4.53/3.62/1.91",
+   "case": "bottom3/form DC against Home @1.23",
+   "leagueFavRate": null,
+   "rate": null
+  },
+  {
+   "eventId": "sr:match:72340244",
+   "marketId": "10",
+   "specifier": "",
+   "outcomeId": "9",
+   "date": "2026-12-29",
+   "ko": "19:45",
+   "kickoff": "2026-12-29T19:45:00Z",
+   "league": "England - Championship",
+   "match": "West Bromwich v Preston North End",
+   "market": "Double Chance",
+   "selection": "Home or Draw",
+   "odds": 1.11,
+   "liveOdds": 1.11,
+   "result": "pending",
+   "matchStatus": "Not start",
+   "score": null,
+   "played": null,
+   "table": "5 v 24/24",
+   "x12": "1.44/4.89/7.54",
+   "case": "bottom3/form DC against Away @1.11",
+   "leagueFavRate": null,
+   "rate": null
+  },
   {
    "eventId": "sr:match:72221544",
    "marketId": "10",
@@ -112,11 +178,35 @@
    "case": "bottom3/form DC against Home @1.14",
    "leagueFavRate": null,
    "rate": null
+  },
+  {
+   "eventId": "sr:match:72221548",
+   "marketId": "10",
+   "specifier": "",
+   "outcomeId": "11",
+   "date": "2026-12-30",
+   "ko": "20:15",
+   "kickoff": "2026-12-30T20:15:00Z",
+   "league": "England - Premier League",
+   "match": "Ipswich Town v Chelsea",
+   "market": "Double Chance",
+   "selection": "Draw or Away",
+   "odds": 1.18,
+   "liveOdds": 1.18,
+   "result": "pending",
+   "matchStatus": "Not start",
+   "score": null,
+   "played": null,
+   "table": "14 v 4/20",
+   "x12": "5.30/4.57/1.63",
+   "case": "bottom3/form DC against Home @1.18",
+   "leagueFavRate": null,
+   "rate": null
   }
  ],
- "legs": 1,
- "totalOdds": 1.14,
+ "legs": 4,
+ "totalOdds": 1.84,
  "hit": 0,
- "total": 1,
+ "total": 4,
  "status": "pending"
 }
