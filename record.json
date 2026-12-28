@@ -1,5 +1,5 @@
 {
- "DATA_UPDATED": "2026-12-28T08:51:15Z",
+ "DATA_UPDATED": "2026-12-28T10:16:25Z",
  "stakeCurrency": "GHS",
  "flatStake": 10.0,
  "note": "Figures use only settled booking codes from our published slips. Pending codes are excluded. ROI assumes a flat GH₵10 stake on every settled code (no cash-out). The same slip booked on several sites is counted once in the headline, and once per site in the by-site table.",
@@ -13,7 +13,7 @@
   "returned": 22348.1,
   "profit": 7118.1,
   "roi": 46.7,
-  "pending": 1635,
+  "pending": 1636,
   "codesSettled": 4020,
   "codesWon": 718,
   "codesLost": 3302
@@ -1053,9 +1053,9 @@
   }
  ],
  "picks": {
-  "settled": 8892,
-  "won": 6605,
-  "lost": 2287,
+  "settled": 8897,
+  "won": 6609,
+  "lost": 2288,
   "winRate": 74.3
  },
  "recent": [
@@ -5113,7 +5113,7 @@
    "kind": "slip",
    "odds": 32.28,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 13,
    "profit": -10.0,
    "legs": [
@@ -5205,7 +5205,7 @@
      "match": "Newroz SC v AL Karkh",
      "selection": "Over 1.5",
      "odds": 1.47,
-     "result": "pending",
+     "result": "won",
      "score": "1:1"
     }
    ]
@@ -7151,7 +7151,7 @@
      "match": "Newroz SC v AL Karkh",
      "selection": "Newroz SC",
      "odds": 1.35,
-     "result": "pending",
+     "result": "lost",
      "score": "1:1"
     },
     {
