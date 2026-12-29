@@ -1,0 +1,123 @@
+{
+ "strategy": "nysm-v2",
+ "date": "2026-12-30",
+ "events": 78,
+ "tableUnchecked": 22,
+ "treePicks": 5,
+ "relaxed": false,
+ "qualifying": [
+  {
+   "eventId": "sr:match:78162994",
+   "marketId": "1",
+   "specifier": null,
+   "outcomeId": "1",
+   "market": "1X2",
+   "selection": "Home",
+   "odds": 1.49,
+   "match": "Stade Renard v Aigle Royal Du Moungo",
+   "league": "Cameroon - Elite One",
+   "date": "2026-12-30",
+   "ko": "14:30",
+   "kickoff": "2026-12-30T14:30:00Z",
+   "result": "pending",
+   "matchStatus": "Not start",
+   "branch": "2 Weaker attack very poor",
+   "tableChecked": true,
+   "strategy": "nysm-main"
+  },
+  {
+   "eventId": "sr:match:77973586",
+   "marketId": "18",
+   "specifier": "total=1.5",
+   "outcomeId": "12",
+   "market": "Over/Under",
+   "selection": "Over 1.5",
+   "odds": 1.43,
+   "match": "MC Saida v ESM Kolea",
+   "league": "Algeria - Ligue 2",
+   "date": "2026-12-30",
+   "ko": "13:00",
+   "kickoff": "2026-12-30T13:00:00Z",
+   "result": "pending",
+   "matchStatus": "Not start",
+   "branch": "2B Solid + can score O1.5",
+   "tableChecked": true,
+   "strategy": "nysm-conservative"
+  },
+  {
+   "eventId": "sr:match:78160702",
+   "marketId": "18",
+   "specifier": "total=3.5",
+   "outcomeId": "13",
+   "market": "Over/Under",
+   "selection": "Under 3.5",
+   "odds": 1.12,
+   "match": "Falcons FC v Real de Banjul",
+   "league": "Gambia - Division One",
+   "date": "2026-12-30",
+   "ko": "16:00",
+   "kickoff": "2026-12-30T16:00:00Z",
+   "result": "pending",
+   "matchStatus": "Not start",
+   "branch": "5 Fallback TierA U3.5",
+   "tableChecked": false,
+   "strategy": "nysm-conservative"
+  },
+  {
+   "eventId": "sr:match:111111114735118",
+   "marketId": "18",
+   "specifier": "total=3.5",
+   "outcomeId": "13",
+   "market": "Over/Under",
+   "selection": "Under 3.5",
+   "odds": 1.14,
+   "match": "G FC v Nogoom FC",
+   "league": "Egypt - Egypt Second Division B",
+   "date": "2026-12-30",
+   "ko": "12:30",
+   "kickoff": "2026-12-30T12:30:00Z",
+   "result": "pending",
+   "matchStatus": "Not start",
+   "branch": "5 Fallback TierA U3.5",
+   "tableChecked": false,
+   "strategy": "nysm-conservative"
+  }
+ ],
+ "slips": {
+  "nysm-main": {
+   "id": "nysm-main",
+   "candidates": 1,
+   "reason": "product 1.4900 under 25",
+   "n": 0,
+   "total": 0,
+   "relaxed": false,
+   "legs": []
+  },
+  "nysm-conservative": {
+   "id": "nysm-conservative",
+   "candidates": 1,
+   "reason": "product 1.2768 under 25 dropped 1 NG/DC 12",
+   "n": 0,
+   "total": 0,
+   "relaxed": false,
+   "legs": []
+  },
+  "nysm-ts2": {
+   "id": "nysm-ts2",
+   "candidates": 0,
+   "reason": "no legs",
+   "n": 0,
+   "total": 0,
+   "relaxed": false,
+   "legs": []
+  }
+ },
+ "conflicts": [
+  "Tree Win/DNB is not limited to goals markets, so obscure leagues can carry a result pick. Published with strategySpec so prune keeps the card; flagged against the goals-only rule.",
+  "Win is allowed up to 1.60 and DNB can be shorter or longer. The 1.60 extreme-stats cap and the 1.30 Over 1.5 / Under 3.5 cap are not applied.",
+  "3–5 legs at the preferred <=1.39 prices cannot reach 25. The full qualifying set is booked, or nothing is. No padding.",
+  "Bottom-3 v bottom-3 is not skipped on Main/Conservative (the tree only skips top-5). TS2+ does skip bottom-5.",
+  "SportyBet GH only. Under 25 books nothing rather than combining.",
+  "GG and leaky branches stay off the accumulators, so they are not booked."
+ ]
+}
