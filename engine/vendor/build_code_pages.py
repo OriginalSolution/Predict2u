@@ -66,7 +66,24 @@ def main():
             {"@type":"WebPage","name":title,"url":url,"description":desc,"dateModified":d.get("DATA_UPDATED") or day,"inLanguage":"en"},
             {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":BASE+"/"},{"@type":"ListItem","position":2,"name":f"{name} codes today","item":url}]}]}
         out = REPO/sl; out.mkdir(exist_ok=True)
-        (out/"index.html").write_text(page(title, desc[:160], url, body, ld), encoding="utf-8")
+        html_doc = page(title, desc[:160], url, body, ld)
+        if key == "sportybet":
+            html_doc = html_doc.replace(
+                "</style>",
+                '</style>\n  <link rel="stylesheet" href="../p2u-betagree-v367.css?v=367"/>',
+                1,
+            )
+            html_doc = html_doc.replace(
+                "</header>",
+                '</header><section class="p2u-ba" id="p2u-betagree-codes" aria-live="polite"></section>',
+                1,
+            )
+            html_doc = html_doc.replace(
+                "</main>",
+                '</main>\n<script src="../p2u-betagree-v367.js?v=367" defer></script>',
+                1,
+            )
+        (out/"index.html").write_text(html_doc, encoding="utf-8")
         paths.append(f"/{sl}/")
     sm = REPO/"sitemap.xml"
     if sm.exists():

@@ -3,7 +3,7 @@
   'use strict';
 
   const VERSION='v317';
-  const SW='sw.js';
+  const SW='/sw.js';
   const DISMISS_KEY='p2u_app_prompt_dismissed_v202';
   const DISMISS_LS='p2u_install_dismissed_at_v327',DISMISS_MS=7*864e5;
   const dismissed=()=>{try{if(sessionStorage.getItem(DISMISS_KEY))return true;return Date.now()-Number(localStorage.getItem(DISMISS_LS)||0)<DISMISS_MS;}catch(_){return false;}};
@@ -217,7 +217,7 @@
   async function register(){
     if(!('serviceWorker'in navigator))return null;
     try{
-      registration=await navigator.serviceWorker.register(SW,{scope:'./',updateViaCache:'none'});
+      registration=await navigator.serviceWorker.register(SW,{scope:'/',updateViaCache:'none'});
       if(registration.waiting&&navigator.serviceWorker.controller)announceUpdate(registration.waiting);
       registration.addEventListener('updatefound',()=>{
         const nw=registration.installing;if(!nw)return;
