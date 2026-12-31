@@ -1,0 +1,232 @@
+{
+ "strategy": "pipeline",
+ "date": "2026-12-31",
+ "seen": 32,
+ "simulated": false,
+ "log": {
+  "codes": 7,
+  "legs_in": 16,
+  "clashes": 3,
+  "dupes": 1,
+  "banned": 1,
+  "started_or_gone": 1,
+  "league_fit_dropped": [
+   "Airbus UK Broughton v Connah`s Quay Nomads FC Over 0.5 @1.42 > median 1.23",
+   "Al-Ittihad Club v Al-Taawoun FC Under 2.5 @1.5 > median 1.285"
+  ],
+  "o15_u35_rule": [],
+  "u45_to_overs": 0,
+  "swapped_over_145": 2,
+  "dropped_over_145": 3,
+  "final": 5
+ },
+ "codes": [],
+ "skipped": [
+  {
+   "id": "mp-early",
+   "label": "Master Early",
+   "n": 3,
+   "total": 2.36,
+   "reason": "under 25"
+  },
+  {
+   "id": "mp-late",
+   "label": "Master Late",
+   "n": 2,
+   "total": 1.42,
+   "reason": "under 25"
+  },
+  {
+   "id": "mp-low",
+   "label": "Low Odds",
+   "n": 3,
+   "total": 1.76,
+   "reason": "under 25"
+  },
+  {
+   "id": "mp-high",
+   "label": "High Odds",
+   "n": 2,
+   "total": 1.9,
+   "reason": "under 25"
+  },
+  {
+   "id": "mp-master",
+   "label": "Master <=1.42",
+   "n": 5,
+   "total": 3.34,
+   "reason": "under 25"
+  },
+  {
+   "id": "mp-above",
+   "label": "Above 1.42",
+   "n": 0,
+   "reason": "no legs"
+  },
+  {
+   "id": "mp-grp-m19",
+   "label": "Market m19 Group",
+   "n": 1,
+   "total": 1.37,
+   "reason": "under 25"
+  },
+  {
+   "id": "mp-grp-o15",
+   "label": "Over 1.5 Group",
+   "n": 2,
+   "total": 1.67,
+   "reason": "under 25"
+  },
+  {
+   "id": "mp-grp-u35",
+   "label": "Under 3.5 Group",
+   "n": 1,
+   "total": 1.24,
+   "reason": "under 25"
+  },
+  {
+   "id": "mp-grp-u45",
+   "label": "Under 4.5 Group",
+   "n": 1,
+   "total": 1.18,
+   "reason": "under 25"
+  }
+ ],
+ "booked": [],
+ "legs": [
+  {
+   "eventId": "sr:match:77872588",
+   "match": "Duhok FC v Al Kahrabaa SC",
+   "league": "Iraq - Stars League",
+   "date": "2026-12-31",
+   "ko": "11:15",
+   "kickoff": "2026-12-31T11:15:00Z",
+   "market": "Over/Under",
+   "selection": "Under 3.5",
+   "odds": 1.24,
+   "marketId": "18",
+   "specifier": "total=3.5",
+   "outcomeId": "13",
+   "true_p": 0.8441,
+   "ev": 0.0467,
+   "why": "season+form+h2h; λ 1.21-0.86; model 84% vs implied 81% (edge 5%); table 7 v 15/20",
+   "result": "pending",
+   "sourceCode": "BG3XHD",
+   "sourceOrigin": "sb-morning-master",
+   "leagueMedian": 1.21
+  },
+  {
+   "eventId": "sr:match:76638446",
+   "match": "Doqarah FC v Ramtha SC",
+   "league": "Jordan - Jordan League",
+   "date": "2026-12-31",
+   "ko": "12:00",
+   "kickoff": "2026-12-31T12:00:00Z",
+   "market": "Over/Under",
+   "selection": "Over 1.5",
+   "odds": 1.39,
+   "marketId": "18",
+   "specifier": "total=1.5",
+   "outcomeId": "12",
+   "true_p": 0.7833,
+   "ev": 0.0888,
+   "why": "season+form; λ 1.15-1.73; model 78% vs implied 72% (edge 9%); table 10 v 3/10",
+   "result": "pending",
+   "sourceCode": "BG3XHD",
+   "sourceOrigin": "sb-morning-master",
+   "leagueMedian": null
+  },
+  {
+   "eventId": "sr:match:77756500",
+   "match": "Pyramids FC v National Bank of Egypt SC",
+   "league": "Egypt - Egypt Cup",
+   "date": "2026-12-31",
+   "ko": "13:00",
+   "kickoff": "2026-12-31T13:00:00Z",
+   "market": "Home O/U",
+   "selection": "Under 2.5",
+   "odds": 1.37,
+   "marketId": "19",
+   "specifier": "total=2.5",
+   "outcomeId": "13",
+   "true_p": 0.8032,
+   "ev": 0.1004,
+   "why": "season+form+h2h; λ 1.52-0.66; model 80% vs implied 73% (edge 10%)",
+   "result": "pending",
+   "sourceCode": "BG3XHD",
+   "sourceOrigin": "sb-morning-master",
+   "leagueMedian": null
+  },
+  {
+   "eventId": "sr:match:76638978",
+   "marketId": "18",
+   "specifier": "total=1.5",
+   "outcomeId": "12",
+   "market": "Over/Under",
+   "selection": "Over 1.5",
+   "odds": 1.2,
+   "match": "Al-Kholood v Al-Hazm",
+   "home": "Al-Kholood",
+   "away": "Al-Hazm",
+   "league": "Saudi Arabia - Saudi Pro League",
+   "country": "Saudi Arabia",
+   "date": "2026-12-31",
+   "ko": "15:10",
+   "kickoff": "2026-12-31T15:10:00Z",
+   "result": "pending",
+   "matchStatus": "Not start",
+   "strategy": "pipeline",
+   "sourceCode": "BG3XHD",
+   "swappedFrom": "Yes"
+  },
+  {
+   "eventId": "sr:match:77956408",
+   "marketId": "18",
+   "specifier": "total=4.5",
+   "outcomeId": "13",
+   "market": "Over/Under",
+   "selection": "Under 4.5",
+   "odds": 1.18,
+   "match": "Tivoli Gardens v Tru-Juice FC",
+   "home": "Tivoli Gardens",
+   "away": "Tru-Juice FC",
+   "league": "Jamaica - Premier League",
+   "country": "Jamaica",
+   "date": "2026-12-31",
+   "ko": "20:00",
+   "kickoff": "2026-12-31T20:00:00Z",
+   "result": "pending",
+   "matchStatus": "Not start",
+   "strategy": "pipeline",
+   "sourceCode": "BG3XHD",
+   "swappedFrom": "Under 3.5"
+  }
+ ],
+ "rules": {
+  "leagueFitRatio": 1.08,
+  "strength": [
+   "sure80",
+   "nt",
+   "nysm-conservative",
+   "nysm-main",
+   "nysm-ts2",
+   "gg",
+   "rev-u45",
+   "rev-u45-draw",
+   "ttw",
+   "form80",
+   "mo25",
+   "ah1",
+   "hs15",
+   "master",
+   "sb-morning-master",
+   "ho-master",
+   "code-hub"
+  ],
+  "halfCap": 35,
+  "slipCap": 50,
+  "groupCap": 25,
+  "split": 1.42,
+  "swapMax": 1.45
+ }
+}
