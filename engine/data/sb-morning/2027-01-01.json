@@ -1,822 +1,204 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2027-01-01T09:12:48.051067+00:00",
- "eligible": 61,
- "picked": 21,
+ "generatedAt": "2027-01-01T15:30:24.908787+00:00",
+ "eligible": 7,
+ "picked": 5,
  "picks": [
   {
-   "eventId": "sr:match:73774698",
-   "match": "AL Qwarah v Mudhar",
-   "league": "Saudi Arabia - Second Division",
+   "eventId": "sr:match:72347124",
+   "match": "Newry City AFC v Rathfriland Rangers",
+   "league": "Northern Ireland - Championship",
    "market": "Away O/U",
    "selection": "Over 0.5",
-   "odds": 1.4,
+   "odds": 1.59,
    "marketId": "20",
    "specifier": "total=0.5",
    "outcomeId": "12",
-   "true_p": 0.7778,
-   "implied": 0.7143,
-   "ev": 0.0889,
-   "why": "season+form; λ 1.82-1.50; model 78% vs implied 71% (edge 9%); table 3 v 11/16",
+   "true_p": 0.7459,
+   "implied": 0.6289,
+   "ev": 0.1859,
+   "why": "season+form; λ 1.69-1.37; model 75% vs implied 63% (edge 19%); table 5 v 12/16",
    "lambda": [
-    1.825,
-    1.504
+    1.694,
+    1.37
    ],
    "form_games": [
     6,
     6
    ],
    "date": "2027-01-01",
-   "ko": "12:25",
+   "ko": "16:00",
    "alternatives": []
   },
   {
-   "eventId": "sr:match:72340258",
-   "match": "Millwall FC v Wolves",
-   "league": "England - Championship",
-   "market": "Home O/U",
-   "selection": "Over 0.5",
-   "odds": 1.4,
-   "marketId": "19",
-   "specifier": "total=0.5",
-   "outcomeId": "12",
-   "true_p": 0.7658,
-   "implied": 0.7143,
-   "ev": 0.0721,
-   "why": "season+form+h2h; λ 1.45-1.38; model 77% vs implied 71% (edge 7%); table 16 v 3/24",
-   "lambda": [
-    1.451,
-    1.378
-   ],
-   "form_games": [
-    6,
-    6
-   ],
-   "date": "2027-01-01",
-   "ko": "12:30",
-   "alternatives": [
-    {
-     "market": "2nd Half - Double Chance",
-     "selection": "Home or Draw",
-     "odds": 1.52,
-     "ev": 0.0509,
-     "true_p": 0.6914
-    }
-   ]
-  },
-  {
-   "eventId": "sr:match:77638288",
-   "match": "Defense Force SC v Adama City FC",
-   "league": "Ethiopia - Premier League",
-   "market": "Over/Under",
-   "selection": "Under 2.5",
-   "odds": 1.4,
-   "marketId": "18",
-   "specifier": "total=2.5",
-   "outcomeId": "13",
-   "true_p": 0.7461,
-   "implied": 0.7143,
-   "ev": 0.0446,
-   "why": "season+form+h2h; λ 0.99-0.76; model 75% vs implied 71% (edge 4%); table 4 v 6/18",
-   "lambda": [
-    0.987,
-    0.755
-   ],
-   "form_games": [
-    6,
-    6
-   ],
-   "date": "2027-01-01",
-   "ko": "12:30",
-   "alternatives": []
-  },
-  {
-   "eventId": "sr:match:73774708",
-   "match": "Afief v Al Taraji",
-   "league": "Saudi Arabia - Second Division",
+   "eventId": "sr:match:78073740",
+   "match": "Al Kharaitiyat SC v AL Waab",
+   "league": "Qatar - Amir Cup",
    "market": "Away O/U",
    "selection": "Under 1.5",
-   "odds": 1.58,
+   "odds": 1.41,
    "marketId": "20",
    "specifier": "total=1.5",
    "outcomeId": "13",
-   "true_p": 0.727,
-   "implied": 0.6329,
-   "ev": 0.1487,
-   "why": "season+form; λ 1.38-1.02; model 73% vs implied 63% (edge 15%); table 15 v 13/16",
+   "true_p": 0.8359,
+   "implied": 0.7092,
+   "ev": 0.1786,
+   "why": "season+form+h2h; λ 1.25-0.72; model 84% vs implied 71% (edge 18%)",
    "lambda": [
-    1.378,
-    1.024
+    1.254,
+    0.724
    ],
    "form_games": [
     6,
     6
    ],
    "date": "2027-01-01",
-   "ko": "12:35",
-   "alternatives": [
-    {
-     "market": "Over/Under",
-     "selection": "Under 3.5",
-     "odds": 1.4,
-     "ev": 0.0897,
-     "true_p": 0.7784
-    }
-   ]
-  },
-  {
-   "eventId": "sr:match:73019722",
-   "match": "Coastal Union FC v Mbeya City FC",
-   "league": "Tanzania - Premier League",
-   "market": "Away O/U",
-   "selection": "Over 0.5",
-   "odds": 1.56,
-   "marketId": "20",
-   "specifier": "total=0.5",
-   "outcomeId": "12",
-   "true_p": 0.6735,
-   "implied": 0.641,
-   "ev": 0.0506,
-   "why": "season+form+h2h; λ 1.22-1.12; model 67% vs implied 64% (edge 5%); table 13 v 8/16",
-   "lambda": [
-    1.219,
-    1.119
-   ],
-   "form_games": [
-    6,
-    6
-   ],
-   "date": "2027-01-01",
-   "ko": "13:00",
-   "alternatives": [
-    {
-     "market": "Over/Under",
-     "selection": "Over 1.5",
-     "odds": 1.54,
-     "ev": 0.0439,
-     "true_p": 0.6778
-    }
-   ]
-  },
-  {
-   "eventId": "sr:match:78073738",
-   "match": "Muaither SC v Al Mesaimeer",
-   "league": "Qatar - Amir Cup",
-   "market": "Over/Under",
-   "selection": "Over 2.5",
-   "odds": 1.55,
-   "marketId": "18",
-   "specifier": "total=2.5",
-   "outcomeId": "12",
-   "true_p": 0.7381,
-   "implied": 0.6452,
-   "ev": 0.1441,
-   "why": "season+form+h2h; λ 2.76-1.08; model 74% vs implied 65% (edge 14%)",
-   "lambda": [
-    2.764,
-    1.081
-   ],
-   "form_games": [
-    6,
-    6
-   ],
-   "date": "2027-01-01",
-   "ko": "13:15",
-   "alternatives": [
-    {
-     "market": "Away O/U",
-     "selection": "Under 1.5",
-     "odds": 1.51,
-     "ev": 0.066,
-     "true_p": 0.7059
-    }
-   ]
-  },
-  {
-   "eventId": "sr:match:72347116",
-   "match": "Harland And Wolff Welders v Glenavon FC",
-   "league": "Northern Ireland - Championship",
-   "market": "Over/Under",
-   "selection": "Over 2.5",
-   "odds": 1.47,
-   "marketId": "18",
-   "specifier": "total=2.5",
-   "outcomeId": "12",
-   "true_p": 0.7151,
-   "implied": 0.6803,
-   "ev": 0.0512,
-   "why": "season+form+h2h; λ 1.65-2.06; model 72% vs implied 68% (edge 5%); table 8 v 1/16",
-   "lambda": [
-    1.648,
-    2.055
-   ],
-   "form_games": [
-    6,
-    6
-   ],
-   "date": "2027-01-01",
-   "ko": "13:30",
-   "alternatives": [
-    {
-     "market": "GG/NG",
-     "selection": "Yes",
-     "odds": 1.49,
-     "ev": 0.0491,
-     "true_p": 0.7041
-    }
-   ]
-  },
-  {
-   "eventId": "sr:match:72522262",
-   "match": "Pen-y-Bont FC v Cambrian United",
-   "league": "Wales - Cymru Premier",
-   "market": "Over/Under",
-   "selection": "Over 2.5",
-   "odds": 1.52,
-   "marketId": "18",
-   "specifier": "total=2.5",
-   "outcomeId": "12",
-   "true_p": 0.7288,
-   "implied": 0.6579,
-   "ev": 0.1078,
-   "why": "season+form+h2h; λ 2.54-1.25; model 73% vs implied 66% (edge 11%); table 2 v 9/16",
-   "lambda": [
-    2.539,
-    1.247
-   ],
-   "form_games": [
-    6,
-    6
-   ],
-   "date": "2027-01-01",
-   "ko": "14:30",
+   "ko": "16:00",
    "alternatives": []
   },
   {
-   "eventId": "sr:match:72522260",
-   "match": "Flint Town United v Llandudno FC",
+   "eventId": "sr:match:72522258",
+   "match": "Colwyn Bay v Caernarfon Town FC",
    "league": "Wales - Cymru Premier",
-   "market": "GG/NG",
-   "selection": "Yes",
-   "odds": 1.6,
-   "marketId": "29",
-   "specifier": "",
-   "outcomeId": "74",
-   "true_p": 0.6572,
-   "implied": 0.625,
-   "ev": 0.0516,
-   "why": "season+form+h2h; λ 1.93-1.47; model 66% vs implied 62% (edge 5%); table 12 v 13/16",
-   "lambda": [
-    1.927,
-    1.467
-   ],
-   "form_games": [
-    6,
-    6
-   ],
-   "date": "2027-01-01",
-   "ko": "14:30",
-   "alternatives": [
-    {
-     "market": "Away O/U",
-     "selection": "Over 0.5",
-     "odds": 1.36,
-     "ev": 0.0462,
-     "true_p": 0.7693
-    }
-   ]
-  },
-  {
-   "eventId": "sr:match:72342558",
-   "match": "Grimsby Town v Tranmere Rovers FC",
-   "league": "England - League Two",
-   "market": "Home O/U",
-   "selection": "Under 2.5",
-   "odds": 1.39,
-   "marketId": "19",
-   "specifier": "total=2.5",
-   "outcomeId": "13",
-   "true_p": 0.8423,
-   "implied": 0.7194,
-   "ev": 0.1707,
-   "why": "season+form+h2h; λ 1.36-1.33; model 84% vs implied 72% (edge 17%); table 5 v 6/24",
-   "lambda": [
-    1.363,
-    1.334
-   ],
-   "form_games": [
-    6,
-    6
-   ],
-   "date": "2027-01-01",
-   "ko": "15:00",
-   "alternatives": [
-    {
-     "market": "Over/Under",
-     "selection": "Under 3.5",
-     "odds": 1.56,
-     "ev": 0.1148,
-     "true_p": 0.7146
-    },
-    {
-     "market": "2nd Half - Total",
-     "selection": "Under 2.5",
-     "odds": 1.28,
-     "ev": 0.0405,
-     "true_p": 0.8129
-    }
-   ]
-  },
-  {
-   "eventId": "sr:match:72340262",
-   "match": "Southampton v Cardiff City",
-   "league": "England - Championship",
-   "market": "Home O/U",
-   "selection": "Under 2.5",
-   "odds": 1.53,
-   "marketId": "19",
-   "specifier": "total=2.5",
-   "outcomeId": "13",
-   "true_p": 0.7492,
-   "implied": 0.6536,
-   "ev": 0.1463,
-   "why": "season+form+h2h; λ 1.73-1.79; model 75% vs implied 65% (edge 15%); table 10 v 15/24",
-   "lambda": [
-    1.73,
-    1.789
-   ],
-   "form_games": [
-    6,
-    6
-   ],
-   "date": "2027-01-01",
-   "ko": "15:00",
-   "alternatives": [
-    {
-     "market": "Over/Under",
-     "selection": "Under 4.5",
-     "odds": 1.46,
-     "ev": 0.0537,
-     "true_p": 0.7217
-    },
-    {
-     "market": "2nd Half - Total",
-     "selection": "Under 2.5",
-     "odds": 1.5,
-     "ev": 0.041,
-     "true_p": 0.694
-    }
-   ]
-  },
-  {
-   "eventId": "sr:match:72342570",
-   "match": "Walsall FC v Cheltenham Town",
-   "league": "England - League Two",
-   "market": "Home O/U",
-   "selection": "Under 2.5",
-   "odds": 1.49,
-   "marketId": "19",
-   "specifier": "total=2.5",
-   "outcomeId": "13",
-   "true_p": 0.7526,
-   "implied": 0.6711,
-   "ev": 0.1214,
-   "why": "season+form+h2h; λ 1.72-1.20; model 75% vs implied 67% (edge 12%); table 4 v 15/24",
-   "lambda": [
-    1.718,
-    1.199
-   ],
-   "form_games": [
-    6,
-    6
-   ],
-   "date": "2027-01-01",
-   "ko": "15:00",
-   "alternatives": [
-    {
-     "market": "Over/Under",
-     "selection": "Under 3.5",
-     "odds": 1.57,
-     "ev": 0.0455,
-     "true_p": 0.6659
-    }
-   ]
-  },
-  {
-   "eventId": "sr:match:72341556",
-   "match": "Bromley FC v Stevenage FC",
-   "league": "England - League One",
-   "market": "Home O/U",
+   "market": "1st Half - Over/Under",
    "selection": "Over 0.5",
-   "odds": 1.46,
-   "marketId": "19",
+   "odds": 1.37,
+   "marketId": "68",
    "specifier": "total=0.5",
    "outcomeId": "12",
-   "true_p": 0.7644,
-   "implied": 0.6849,
-   "ev": 0.116,
-   "why": "season+form; λ 1.45-1.43; model 76% vs implied 68% (edge 12%); table 23 v 18/24",
+   "true_p": 0.7806,
+   "implied": 0.7299,
+   "ev": 0.0695,
+   "why": "season+form+h2h; λ 1.67-1.70; model 78% vs implied 73% (edge 7%); table 4 v 6/16",
    "lambda": [
-    1.446,
-    1.43
+    1.67,
+    1.701
    ],
    "form_games": [
     6,
     6
    ],
    "date": "2027-01-01",
-   "ko": "15:00",
-   "alternatives": [
-    {
-     "market": "Over/Under",
-     "selection": "Over 1.5",
-     "odds": 1.41,
-     "ev": 0.1019,
-     "true_p": 0.7815
-    },
-    {
-     "market": "1st Half - Over/Under",
-     "selection": "Over 0.5",
-     "odds": 1.51,
-     "ev": 0.0961,
-     "true_p": 0.7259
-    },
-    {
-     "market": "2nd Half - Total",
-     "selection": "Over 0.5",
-     "odds": 1.31,
-     "ev": 0.0406,
-     "true_p": 0.7944
-    }
-   ]
-  },
-  {
-   "eventId": "sr:match:72340264",
-   "match": "Swansea v Charlton Athletic",
-   "league": "England - Championship",
-   "market": "Home O/U",
-   "selection": "Under 2.5",
-   "odds": 1.43,
-   "marketId": "19",
-   "specifier": "total=2.5",
-   "outcomeId": "13",
-   "true_p": 0.7745,
-   "implied": 0.6993,
-   "ev": 0.1075,
-   "why": "season+form+h2h; λ 1.63-1.10; model 77% vs implied 70% (edge 11%); table 7 v 18/24",
-   "lambda": [
-    1.634,
-    1.1
-   ],
-   "form_games": [
-    6,
-    6
-   ],
-   "date": "2027-01-01",
-   "ko": "15:00",
+   "ko": "17:15",
    "alternatives": [
     {
      "market": "Away O/U",
      "selection": "Over 0.5",
-     "odds": 1.58,
-     "ev": 0.054,
-     "true_p": 0.6671
-    },
-    {
-     "market": "Over/Under",
-     "selection": "Under 3.5",
-     "odds": 1.48,
-     "ev": 0.0457,
-     "true_p": 0.7066
+     "odds": 1.3,
+     "ev": 0.0627,
+     "true_p": 0.8174
     }
    ]
   },
   {
-   "eventId": "sr:match:77756920",
-   "match": "AL Ahly SC (EGY) v Suez Petrojet",
-   "league": "Egypt - Egypt Cup",
-   "market": "Home O/U",
-   "selection": "Over 1.5",
-   "odds": 1.51,
-   "marketId": "19",
-   "specifier": "total=1.5",
-   "outcomeId": "12",
-   "true_p": 0.717,
-   "implied": 0.6623,
-   "ev": 0.0826,
-   "why": "season+form+h2h; λ 2.52-0.53; model 72% vs implied 66% (edge 8%)",
-   "lambda": [
-    2.521,
-    0.525
-   ],
-   "form_games": [
-    6,
-    6
-   ],
-   "date": "2027-01-01",
-   "ko": "15:00",
-   "alternatives": []
-  },
-  {
-   "eventId": "sr:match:72341564",
-   "match": "Reading FC v Milton Keynes Dons",
-   "league": "England - League One",
-   "market": "Away O/U",
+   "eventId": "sr:match:72340252",
+   "match": "Burnley v Sheffield United",
+   "league": "England - Championship",
+   "market": "1st Half - Over/Under",
    "selection": "Over 0.5",
    "odds": 1.38,
-   "marketId": "20",
+   "marketId": "68",
    "specifier": "total=0.5",
    "outcomeId": "12",
-   "true_p": 0.7715,
+   "true_p": 0.7633,
    "implied": 0.7246,
-   "ev": 0.0647,
-   "why": "season+form+h2h; λ 1.88-1.48; model 77% vs implied 72% (edge 6%); table 6 v 7/24",
+   "ev": 0.0534,
+   "why": "season+form+h2h; λ 1.57-1.63; model 76% vs implied 72% (edge 5%); table 22 v 10/24",
    "lambda": [
-    1.879,
-    1.476
+    1.568,
+    1.635
    ],
    "form_games": [
     6,
     6
    ],
    "date": "2027-01-01",
-   "ko": "15:00",
+   "ko": "17:30",
    "alternatives": [
     {
-     "market": "1st Half - Over/Under",
+     "market": "Home O/U",
      "selection": "Over 0.5",
-     "odds": 1.35,
-     "ev": 0.0518,
-     "true_p": 0.7791
+     "odds": 1.32,
+     "ev": 0.0448,
+     "true_p": 0.7915
     }
    ]
   },
   {
-   "eventId": "sr:match:72340248",
-   "match": "Birmingham City v Portsmouth FC",
-   "league": "England - Championship",
-   "market": "Over/Under",
-   "selection": "Over 1.5",
-   "odds": 1.33,
-   "marketId": "18",
-   "specifier": "total=1.5",
-   "outcomeId": "12",
-   "true_p": 0.7979,
-   "implied": 0.7519,
-   "ev": 0.0613,
-   "why": "season+form+h2h; λ 1.79-1.19; model 80% vs implied 75% (edge 6%); table 5 v 17/24",
+   "eventId": "sr:match:72221566",
+   "match": "Leeds United v Everton",
+   "league": "England - Premier League",
+   "market": "2nd Half - Double Chance",
+   "selection": "Draw or Away",
+   "odds": 1.59,
+   "marketId": "85",
+   "specifier": "",
+   "outcomeId": "11",
+   "true_p": 0.7037,
+   "implied": 0.6289,
+   "ev": 0.1189,
+   "why": "season+form+h2h; λ 1.07-1.00; model 70% vs implied 63% (edge 12%); table 12 v 5/20",
    "lambda": [
-    1.788,
-    1.193
+    1.071,
+    1.0
    ],
    "form_games": [
     6,
     6
    ],
    "date": "2027-01-01",
-   "ko": "15:00",
+   "ko": "20:00",
    "alternatives": [
     {
-     "market": "1st Half - Over/Under",
-     "selection": "Over 0.5",
-     "odds": 1.42,
-     "ev": 0.0487,
-     "true_p": 0.7385
-    }
-   ]
-  },
-  {
-   "eventId": "sr:match:72340266",
-   "match": "Watford v Queens Park Rangers",
-   "league": "England - Championship",
-   "market": "Home O/U",
-   "selection": "Over 0.5",
-   "odds": 1.31,
-   "marketId": "19",
-   "specifier": "total=0.5",
-   "outcomeId": "12",
-   "true_p": 0.8002,
-   "implied": 0.7634,
-   "ev": 0.0482,
-   "why": "season+form+h2h; λ 1.61-1.46; model 80% vs implied 76% (edge 5%); table 19 v 12/24",
-   "lambda": [
-    1.61,
-    1.456
-   ],
-   "form_games": [
-    6,
-    6
-   ],
-   "date": "2027-01-01",
-   "ko": "15:00",
-   "alternatives": []
-  },
-  {
-   "eventId": "sr:match:72342550",
-   "match": "Accrington Stanley v Shrewsbury Town",
-   "league": "England - League Two",
-   "market": "Away O/U",
-   "selection": "Over 0.5",
-   "odds": 1.43,
-   "marketId": "20",
-   "specifier": "total=0.5",
-   "outcomeId": "12",
-   "true_p": 0.7328,
-   "implied": 0.6993,
-   "ev": 0.0479,
-   "why": "season+form+h2h; λ 1.69-1.32; model 73% vs implied 70% (edge 5%); table 14 v 17/24",
-   "lambda": [
-    1.693,
-    1.32
-   ],
-   "form_games": [
-    6,
-    6
-   ],
-   "date": "2027-01-01",
-   "ko": "15:00",
-   "alternatives": [
+     "market": "2nd Half - Total",
+     "selection": "Under 1.5",
+     "odds": 1.58,
+     "ev": 0.0818,
+     "true_p": 0.6847
+    },
+    {
+     "market": "Over/Under",
+     "selection": "Under 3.5",
+     "odds": 1.28,
+     "ev": 0.0803,
+     "true_p": 0.844
+    },
     {
      "market": "1st Half - Over/Under",
-     "selection": "Over 0.5",
-     "odds": 1.41,
-     "ev": 0.0466,
-     "true_p": 0.7423
+     "selection": "Under 1.5",
+     "odds": 1.38,
+     "ev": 0.0498,
+     "true_p": 0.7607
     }
    ]
-  },
-  {
-   "eventId": "sr:match:72342564",
-   "match": "Port Vale v Fleetwood Town",
-   "league": "England - League Two",
-   "market": "Away O/U",
-   "selection": "Over 0.5",
-   "odds": 1.47,
-   "marketId": "20",
-   "specifier": "total=0.5",
-   "outcomeId": "12",
-   "true_p": 0.7114,
-   "implied": 0.6803,
-   "ev": 0.0457,
-   "why": "season+form+h2h; λ 1.50-1.24; model 71% vs implied 68% (edge 5%); table 7 v 9/24",
-   "lambda": [
-    1.498,
-    1.243
-   ],
-   "form_games": [
-    6,
-    6
-   ],
-   "date": "2027-01-01",
-   "ko": "15:00",
-   "alternatives": []
-  },
-  {
-   "eventId": "sr:match:72347118",
-   "match": "Loughgall FC v Queens University",
-   "league": "Northern Ireland - Championship",
-   "market": "Over/Under",
-   "selection": "Over 2.5",
-   "odds": 1.6,
-   "marketId": "18",
-   "specifier": "total=2.5",
-   "outcomeId": "12",
-   "true_p": 0.6581,
-   "implied": 0.625,
-   "ev": 0.0529,
-   "why": "season+form+h2h; λ 1.92-1.47; model 66% vs implied 62% (edge 5%); table 10 v 6/16",
-   "lambda": [
-    1.915,
-    1.473
-   ],
-   "form_games": [
-    6,
-    6
-   ],
-   "date": "2027-01-01",
-   "ko": "19:45",
-   "alternatives": []
   }
  ],
  "rejected": {
-  "Leeds United SRL v Everton SRL": "youth/reserve/women/virtual",
-  "France SRL v Norway SRL": "youth/reserve/women/virtual",
-  "Honduras Srl v Panama Srl": "youth/reserve/women/virtual",
-  "Latvia SRL v Andorra SRL": "youth/reserve/women/virtual",
-  "Oman Srl v Australia SRL": "youth/reserve/women/virtual",
-  "Czech Republic SRL v Bosnia & Herzegovina SRL": "youth/reserve/women/virtual",
-  "El Salvador Srl v Ecuador SRL": "youth/reserve/women/virtual",
-  "Italy SRL v Wales SRL": "youth/reserve/women/virtual",
-  "New Zealand SRL v China Srl": "youth/reserve/women/virtual",
-  "AL Shoulla FC v AL Entesar": "even matchup (2 v 5/16)",
-  "AL Gottah v Nairea": "no 1.20–1.60 market with an edge",
-  "AL Rayan v Al-Ain FC (SA)": "no 1.20–1.60 market with an edge",
-  "Arar v AL Sahel SC": "even matchup (4 v 2/16)",
-  "AL Qala v Baish": "no 1.20–1.60 market with an edge",
-  "Abha Club v Al-Fateh SC": "even matchup (18 v 17/18)",
-  "Wej Taif SC v Hetten FC": "no 1.20–1.60 market with an edge",
-  "Bnei Yehuda Tel Aviv FC v Hapoel Acre FC": "no 1.20–1.60 market with an edge",
-  "Hapoel Kfar Saba FC v Maccabi Herzliya": "no 1.20–1.60 market with an edge",
-  "Hapoel Ra`anana FC v Hapoel Afula FC": "even matchup (4 v 5/16)",
-  "Maccabi Achi Nazareth FC v Maccabi Kabilio Jaffa": "obscure league goals-only",
-  "Maccabi Ironi Kiryat Gat v Ironi Modiin": "obscure league goals-only",
-  "Halaba Ketema v Hawassa Kenema SC": "obscure league goals-only",
-  "Ghaz Al-Shamal SC v Diyala FC": "no 1.20–1.60 market with an edge",
-  "Neom SC v Al Ahli Saudi FC": "no 1.20–1.60 market with an edge",
-  "Briton Ferry v Haverfordwest County AFC": "insufficient form/stats",
-  "Bristol City v West Ham": "no 1.20–1.60 market with an edge",
-  "Derby County v Blackburn Rovers": "no 1.20–1.60 market with an edge",
-  "Middlesbrough FC v Preston North End": "no 1.20–1.60 market with an edge",
-  "Norwich v Lincoln City": "no 1.20–1.60 market with an edge",
-  "West Bromwich v Stoke": "even matchup (4 v 2/24)",
-  "AFC Wimbledon v Peterborough United": "no 1.20–1.60 market with an edge",
-  "Barnsley FC v Notts County": "no 1.20–1.60 market with an edge",
-  "Blackpool FC v Doncaster Rovers": "no 1.20–1.60 market with an edge",
-  "Leyton Orient London v Oxford United": "no 1.20–1.60 market with an edge",
-  "Sheffield Wednesday v Huddersfield": "no 1.20–1.60 market with an edge",
-  "Wigan Athletic v Bradford City FC": "no 1.20–1.60 market with an edge",
-  "Wycombe Wanderers v Leicester": "no 1.20–1.60 market with an edge",
-  "Colchester United v Rotherham United": "no 1.20–1.60 market with an edge",
-  "Crewe Alexandra v Oldham Athletic": "no 1.20–1.60 market with an edge",
-  "Newport County v Barnet FC": "obscure league goals-only",
-  "Rochdale AFC v Chesterfield FC": "model disagrees with the 1X2 board (away favourite)",
-  "Swindon Town v Crawley Town": "no 1.20–1.60 market with an edge",
-  "York City FC v Salford City": "no 1.20–1.60 market with an edge",
-  "Newington FC v Armagh City FC": "no 1.20–1.60 market with an edge",
-  "Newry City AFC v Rathfriland Rangers": "no 1.20–1.60 market with an edge",
-  "Al Kharaitiyat SC v AL Waab": "no 1.20–1.60 market with an edge",
-  "Al Nassr Club v Al Hilal SFC": "even matchup (2 v 1/18)",
-  "Colwyn Bay v Caernarfon Town FC": "insufficient form/stats",
-  "Leeds United v Everton": "no 1.20–1.60 market with an edge"
+  "Al Nassr Club v Al Hilal SFC": "even matchup (3 v 1/18)",
+  "Loughgall FC v Queens University": "no 1.20–1.60 market with an edge"
  },
  "slips": [
   {
-   "name": "SportyBet Stats · part 1/5",
-   "totalOdds": 6.76,
+   "name": "SportyBet Stats",
+   "totalOdds": 6.74,
    "codes": {
-    "sportybet": "A6VYJF",
-    "footballcom": "A6VYJF",
-    "msport": "B3C4FJU",
-    "betika": "eKsaPh"
+    "sportybet": "EXL9K1",
+    "footballcom": "EXL9K1",
+    "msport": "B3C7Q2P",
+    "betika": "dvvNg3"
    },
    "legs": 5
-  },
-  {
-   "name": "SportyBet Stats · part 2/5",
-   "totalOdds": 7.7,
-   "codes": {
-    "sportybet": "DY4YZ2",
-    "footballcom": "DY4YZ2",
-    "msport": "B3C4FL4",
-    "betika": "44xrwN",
-    "betpawa": "EA59CVR"
-   },
-   "legs": 5
-  },
-  {
-   "name": "SportyBet Stats · part 3/5",
-   "totalOdds": 7.19,
-   "codes": {
-    "sportybet": "AAE4U8",
-    "footballcom": "AAE4U8",
-    "msport": "B3C4FM2",
-    "betika": "fqRLqk"
-   },
-   "legs": 5
-  },
-  {
-   "name": "SportyBet Stats · part 4/5",
-   "totalOdds": 5.05,
-   "codes": {
-    "sportybet": "8JVM17",
-    "footballcom": "8JVM17",
-    "msport": "B3C4FMT",
-    "betika": "NJc6RR"
-   },
-   "legs": 5
-  },
-  {
-   "name": "SportyBet Stats · part 5/5",
-   "totalOdds": 1.6,
-   "codes": {
-    "sportybet": "ADDUFN",
-    "footballcom": "ADDUFN",
-    "msport": "B3C4FNH",
-    "betika": "JXPSyc"
-   },
-   "legs": 1
   },
   {
    "name": "SportyBet Stats · Master",
-   "totalOdds": 3027.69,
+   "totalOdds": 6.74,
    "codes": {
-    "sportybet": "E01PJD",
-    "footballcom": "E01PJD",
-    "msport": "B3C4FQE",
-    "betika": "wKAn7t",
-    "betpawa": "V3R3OPW"
+    "sportybet": "EXL9K1",
+    "footballcom": "EXL9K1",
+    "msport": "B3C7Q3V",
+    "betika": "m6nv1y"
    },
-   "legs": 21
+   "legs": 5
   }
  ]
 }
