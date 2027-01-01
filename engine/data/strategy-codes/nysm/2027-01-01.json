@@ -1,0 +1,123 @@
+{
+ "strategy": "nysm-v2",
+ "date": "2027-01-01",
+ "events": 61,
+ "tableUnchecked": 6,
+ "treePicks": 7,
+ "relaxed": false,
+ "qualifying": [
+  {
+   "eventId": "sr:match:72347124",
+   "marketId": "11",
+   "specifier": null,
+   "outcomeId": "4",
+   "market": "Draw no bet",
+   "selection": "Home",
+   "odds": 1.25,
+   "match": "Newry City AFC v Rathfriland Rangers",
+   "league": "Northern Ireland - Championship",
+   "date": "2027-01-01",
+   "ko": "16:00",
+   "kickoff": "2027-01-01T16:00:00Z",
+   "result": "pending",
+   "matchStatus": "Not start",
+   "branch": "2 Weaker attack very poor",
+   "tableChecked": true,
+   "strategy": "nysm-main"
+  },
+  {
+   "eventId": "sr:match:72342566",
+   "marketId": "11",
+   "specifier": null,
+   "outcomeId": "5",
+   "market": "Draw no bet",
+   "selection": "Away",
+   "odds": 1.27,
+   "match": "Rochdale AFC v Chesterfield FC",
+   "league": "England - League Two",
+   "date": "2027-01-01",
+   "ko": "15:00",
+   "kickoff": "2027-01-01T15:00:00Z",
+   "result": "pending",
+   "matchStatus": "Not start",
+   "branch": "2 Stronger away v home that can score",
+   "tableChecked": true,
+   "strategy": "nysm-main"
+  },
+  {
+   "eventId": "sr:match:72341572",
+   "marketId": "18",
+   "specifier": "total=1.5",
+   "outcomeId": "12",
+   "market": "Over/Under",
+   "selection": "Over 1.5",
+   "odds": 1.15,
+   "match": "Wycombe Wanderers v Leicester",
+   "league": "England - League One",
+   "date": "2027-01-01",
+   "ko": "15:00",
+   "kickoff": "2027-01-01T15:00:00Z",
+   "result": "pending",
+   "matchStatus": "Not start",
+   "branch": "5 Fallback TierA O1.5",
+   "tableChecked": true,
+   "strategy": "nysm-conservative"
+  },
+  {
+   "eventId": "sr:match:72342572",
+   "marketId": "18",
+   "specifier": "total=1.5",
+   "outcomeId": "12",
+   "market": "Over/Under",
+   "selection": "Over 1.5",
+   "odds": 1.17,
+   "match": "York City FC v Salford City",
+   "league": "England - League Two",
+   "date": "2027-01-01",
+   "ko": "15:00",
+   "kickoff": "2027-01-01T15:00:00Z",
+   "result": "pending",
+   "matchStatus": "Not start",
+   "branch": "5 Fallback TierA O1.5",
+   "tableChecked": true,
+   "strategy": "nysm-conservative"
+  }
+ ],
+ "slips": {
+  "nysm-main": {
+   "id": "nysm-main",
+   "candidates": 2,
+   "reason": "product 1.5875 under 25",
+   "n": 0,
+   "total": 0,
+   "relaxed": false,
+   "legs": []
+  },
+  "nysm-conservative": {
+   "id": "nysm-conservative",
+   "candidates": 2,
+   "reason": "product 1.3455 under 25",
+   "n": 0,
+   "total": 0,
+   "relaxed": false,
+   "legs": []
+  },
+  "nysm-ts2": {
+   "id": "nysm-ts2",
+   "candidates": 0,
+   "reason": "no legs",
+   "n": 0,
+   "total": 0,
+   "relaxed": false,
+   "legs": []
+  }
+ },
+ "conflicts": [
+  "Tree Win/DNB is not limited to goals markets, so obscure leagues can carry a result pick. Published with strategySpec so prune keeps the card; flagged against the goals-only rule.",
+  "Win is allowed up to 1.60 and DNB can be shorter or longer. The 1.60 extreme-stats cap and the 1.30 Over 1.5 / Under 3.5 cap are not applied.",
+  "3–5 legs at the preferred <=1.39 prices cannot reach 25. The full qualifying set is booked, or nothing is. No padding.",
+  "Bottom-3 v bottom-3 is not skipped on Main/Conservative (the tree only skips top-5). TS2+ does skip bottom-5.",
+  "SportyBet GH only. Under 25 books nothing rather than combining.",
+  "GG and leaky branches stay off the accumulators, so they are not booked."
+ ]
+}
