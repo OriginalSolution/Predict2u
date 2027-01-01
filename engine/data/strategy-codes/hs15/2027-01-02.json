@@ -1,0 +1,831 @@
+{
+ "strategy": "hs15",
+ "name": "High-Scoring O1.5/O2.5",
+ "date": "2027-01-02",
+ "seen": 251,
+ "qualifying": 7,
+ "removed": {
+  "already on 2 codes": 72,
+  "Over 1.5 above 1.30": 50,
+  "Over 1.5 under 1.20, no Over 2.5 under 1.55": 34,
+  "no Over 1.5 price": 19,
+  "team averages under 1.5": 69
+ },
+ "rules": {
+  "min_scored": 1.5,
+  "min_conceded": 1.5,
+  "combine": "mean",
+  "min_season_games": 3,
+  "min_last_games": 5,
+  "last_n": 10,
+  "o15_min": 1.2,
+  "o15_max": 1.3,
+  "o25_max": 1.55,
+  "max_legs": 25,
+  "min_legs_per_code": 2
+ },
+ "booked": [
+  {
+   "id": "hs15-o15",
+   "label": "High-Scoring O1.5/O2.5 · Over 1.5",
+   "code": "DB72DZ",
+   "total": 1.9,
+   "reason": null,
+   "link": "https://www.sportybet.com/gh/?shareCode=DB72DZ",
+   "legs": [
+    {
+     "eventId": "sr:match:72759660",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.2,
+     "match": "AFC Telford United v Marine FC",
+     "home": "AFC Telford United",
+     "away": "Marine FC",
+     "league": "England Amateur - National League North",
+     "country": "England Amateur",
+     "date": "2027-01-02",
+     "ko": "15:00",
+     "kickoff": "2027-01-02T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.94,
+       "conceded": 1.85,
+       "seasonGames": 24,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.89,
+       "conceded": 1.52,
+       "seasonGames": 24,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72204394",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.22,
+     "match": "Annan Athletic FC v Spartans FC",
+     "home": "Annan Athletic FC",
+     "away": "Spartans FC",
+     "league": "Scotland - League 2",
+     "country": "Scotland",
+     "date": "2027-01-02",
+     "ko": "15:00",
+     "kickoff": "2027-01-02T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.59,
+       "conceded": 1.79,
+       "seasonGames": 19,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.08,
+       "conceded": 2.05,
+       "seasonGames": 19,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72037508",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.3,
+     "match": "Clermont Foot v Pau FC",
+     "home": "Clermont Foot",
+     "away": "Pau FC",
+     "league": "France - Ligue 2",
+     "country": "France",
+     "date": "2027-01-02",
+     "ko": "18:00",
+     "kickoff": "2027-01-02T18:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.52,
+       "conceded": 1.52,
+       "seasonGames": 15,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.97,
+       "conceded": 1.73,
+       "seasonGames": 15,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    }
+   ]
+  },
+  {
+   "id": "hs15-o25",
+   "label": "High-Scoring O1.5/O2.5 · Over 2.5",
+   "code": "BGD96L",
+   "total": 4.37,
+   "reason": null,
+   "link": "https://www.sportybet.com/gh/?shareCode=BGD96L",
+   "legs": [
+    {
+     "eventId": "sr:match:72546256",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.37,
+     "match": "Pontypridd Town v Treowen Stars",
+     "home": "Pontypridd Town",
+     "away": "Treowen Stars",
+     "league": "Wales - Cymru Championship South",
+     "country": "Wales",
+     "date": "2027-01-02",
+     "ko": "14:00",
+     "kickoff": "2027-01-02T14:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.36,
+       "conceded": 1.7,
+       "seasonGames": 17,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.74,
+       "conceded": 1.96,
+       "seasonGames": 17,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72546260",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.43,
+     "match": "Trethomas Bluebirds v Newport City FC",
+     "home": "Trethomas Bluebirds",
+     "away": "Newport City FC",
+     "league": "Wales - Cymru Championship South",
+     "country": "Wales",
+     "date": "2027-01-02",
+     "ko": "14:00",
+     "kickoff": "2027-01-02T14:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.03,
+       "conceded": 1.89,
+       "seasonGames": 18,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.01,
+       "conceded": 1.75,
+       "seasonGames": 16,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:73018852",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.45,
+     "match": "Avro FC v FC United of Manchester",
+     "home": "Avro FC",
+     "away": "FC United of Manchester",
+     "league": "England Amateur - Northern Premier League Premier",
+     "country": "England Amateur",
+     "date": "2027-01-02",
+     "ko": "15:00",
+     "kickoff": "2027-01-02T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.35,
+       "conceded": 1.62,
+       "seasonGames": 23,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.62,
+       "conceded": 1.53,
+       "seasonGames": 24,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:73022284",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.54,
+     "match": "Leiston FC v Bury Town FC",
+     "home": "Leiston FC",
+     "away": "Bury Town FC",
+     "league": "England Amateur - Southern League Premier Central",
+     "country": "England Amateur",
+     "date": "2027-01-02",
+     "ko": "15:00",
+     "kickoff": "2027-01-02T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.8,
+       "conceded": 2.16,
+       "seasonGames": 24,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.85,
+       "conceded": 1.62,
+       "seasonGames": 24,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    }
+   ]
+  },
+  {
+   "id": "hs15-master",
+   "label": "High-Scoring O1.5/O2.5 · Master",
+   "code": "FZS1Z0",
+   "total": 8.33,
+   "reason": null,
+   "link": "https://www.sportybet.com/gh/?shareCode=FZS1Z0",
+   "legs": [
+    {
+     "eventId": "sr:match:72759660",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.2,
+     "match": "AFC Telford United v Marine FC",
+     "home": "AFC Telford United",
+     "away": "Marine FC",
+     "league": "England Amateur - National League North",
+     "country": "England Amateur",
+     "date": "2027-01-02",
+     "ko": "15:00",
+     "kickoff": "2027-01-02T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.94,
+       "conceded": 1.85,
+       "seasonGames": 24,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.89,
+       "conceded": 1.52,
+       "seasonGames": 24,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72204394",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.22,
+     "match": "Annan Athletic FC v Spartans FC",
+     "home": "Annan Athletic FC",
+     "away": "Spartans FC",
+     "league": "Scotland - League 2",
+     "country": "Scotland",
+     "date": "2027-01-02",
+     "ko": "15:00",
+     "kickoff": "2027-01-02T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.59,
+       "conceded": 1.79,
+       "seasonGames": 19,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.08,
+       "conceded": 2.05,
+       "seasonGames": 19,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72037508",
+     "marketId": "18",
+     "specifier": "total=1.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.3,
+     "match": "Clermont Foot v Pau FC",
+     "home": "Clermont Foot",
+     "away": "Pau FC",
+     "league": "France - Ligue 2",
+     "country": "France",
+     "date": "2027-01-02",
+     "ko": "18:00",
+     "kickoff": "2027-01-02T18:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o15",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.52,
+       "conceded": 1.52,
+       "seasonGames": 15,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.97,
+       "conceded": 1.73,
+       "seasonGames": 15,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72546256",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.37,
+     "match": "Pontypridd Town v Treowen Stars",
+     "home": "Pontypridd Town",
+     "away": "Treowen Stars",
+     "league": "Wales - Cymru Championship South",
+     "country": "Wales",
+     "date": "2027-01-02",
+     "ko": "14:00",
+     "kickoff": "2027-01-02T14:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.36,
+       "conceded": 1.7,
+       "seasonGames": 17,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.74,
+       "conceded": 1.96,
+       "seasonGames": 17,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:72546260",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.43,
+     "match": "Trethomas Bluebirds v Newport City FC",
+     "home": "Trethomas Bluebirds",
+     "away": "Newport City FC",
+     "league": "Wales - Cymru Championship South",
+     "country": "Wales",
+     "date": "2027-01-02",
+     "ko": "14:00",
+     "kickoff": "2027-01-02T14:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.03,
+       "conceded": 1.89,
+       "seasonGames": 18,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 2.01,
+       "conceded": 1.75,
+       "seasonGames": 16,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:73018852",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.45,
+     "match": "Avro FC v FC United of Manchester",
+     "home": "Avro FC",
+     "away": "FC United of Manchester",
+     "league": "England Amateur - Northern Premier League Premier",
+     "country": "England Amateur",
+     "date": "2027-01-02",
+     "ko": "15:00",
+     "kickoff": "2027-01-02T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 2.35,
+       "conceded": 1.62,
+       "seasonGames": 23,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.62,
+       "conceded": 1.53,
+       "seasonGames": 24,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    },
+    {
+     "eventId": "sr:match:73022284",
+     "marketId": "18",
+     "specifier": "total=2.5",
+     "outcomeId": "12",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.54,
+     "match": "Leiston FC v Bury Town FC",
+     "home": "Leiston FC",
+     "away": "Bury Town FC",
+     "league": "England Amateur - Southern League Premier Central",
+     "country": "England Amateur",
+     "date": "2027-01-02",
+     "ko": "15:00",
+     "kickoff": "2027-01-02T15:00:00Z",
+     "result": "pending",
+     "matchStatus": "Not start",
+     "strategy": "hs15",
+     "rule": "o25",
+     "teamAverages": {
+      "home": {
+       "ok": true,
+       "scored": 1.8,
+       "conceded": 2.16,
+       "seasonGames": 24,
+       "lastGames": 10
+      },
+      "away": {
+       "ok": true,
+       "scored": 1.85,
+       "conceded": 1.62,
+       "seasonGames": 24,
+       "lastGames": 10
+      }
+     },
+     "free": 2
+    }
+   ]
+  }
+ ],
+ "bankersSlips": [
+  {
+   "codes": {
+    "sportybet": "DB72DZ"
+   },
+   "legs": [
+    {
+     "date": "2027-01-02",
+     "kickoff": "2027-01-02T15:00:00Z",
+     "league": "England Amateur - National League North",
+     "match": "AFC Telford United v Marine FC",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.2,
+     "score": 0.792,
+     "result": "pending"
+    },
+    {
+     "date": "2027-01-02",
+     "kickoff": "2027-01-02T15:00:00Z",
+     "league": "Scotland - League 2",
+     "match": "Annan Athletic FC v Spartans FC",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.22,
+     "score": 0.779,
+     "result": "pending"
+    },
+    {
+     "date": "2027-01-02",
+     "kickoff": "2027-01-02T18:00:00Z",
+     "league": "France - Ligue 2",
+     "match": "Clermont Foot v Pau FC",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.3,
+     "score": 0.731,
+     "result": "pending"
+    }
+   ],
+   "house": true,
+   "name": "High-Scoring O1.5/O2.5 · Over 1.5",
+   "strategy": "High-Scoring O1.5/O2.5",
+   "hsId": "hs15-o15",
+   "floorExempt": true,
+   "dates": [
+    "2027-01-02"
+   ],
+   "date": "2027-01-02",
+   "firstKickoff": "2027-01-02T15:00:00Z",
+   "totalOdds": 1.9,
+   "combined": 0.451,
+   "rating": 0.548,
+   "grade": "B",
+   "picks": 3,
+   "links": {
+    "sportybet": "https://www.sportybet.com/gh/?shareCode=DB72DZ"
+   },
+   "label": "High-Scoring O1.5/O2.5 · Over 1.5",
+   "code": "DB72DZ",
+   "link": "https://www.sportybet.com/gh/?shareCode=DB72DZ"
+  },
+  {
+   "codes": {
+    "sportybet": "BGD96L"
+   },
+   "legs": [
+    {
+     "date": "2027-01-02",
+     "kickoff": "2027-01-02T14:00:00Z",
+     "league": "Wales - Cymru Championship South",
+     "match": "Pontypridd Town v Treowen Stars",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.37,
+     "score": 0.693,
+     "result": "pending"
+    },
+    {
+     "date": "2027-01-02",
+     "kickoff": "2027-01-02T14:00:00Z",
+     "league": "Wales - Cymru Championship South",
+     "match": "Trethomas Bluebirds v Newport City FC",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.43,
+     "score": 0.664,
+     "result": "pending"
+    },
+    {
+     "date": "2027-01-02",
+     "kickoff": "2027-01-02T15:00:00Z",
+     "league": "England Amateur - Northern Premier League Premier",
+     "match": "Avro FC v FC United of Manchester",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.45,
+     "score": 0.655,
+     "result": "pending"
+    },
+    {
+     "date": "2027-01-02",
+     "kickoff": "2027-01-02T15:00:00Z",
+     "league": "England Amateur - Southern League Premier Central",
+     "match": "Leiston FC v Bury Town FC",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.54,
+     "score": 0.617,
+     "result": "pending"
+    }
+   ],
+   "house": true,
+   "name": "High-Scoring O1.5/O2.5 · Over 2.5",
+   "strategy": "High-Scoring O1.5/O2.5",
+   "hsId": "hs15-o25",
+   "floorExempt": true,
+   "dates": [
+    "2027-01-02"
+   ],
+   "date": "2027-01-02",
+   "firstKickoff": "2027-01-02T14:00:00Z",
+   "totalOdds": 4.37,
+   "combined": 0.186,
+   "rating": 0.357,
+   "grade": "B",
+   "picks": 4,
+   "links": {
+    "sportybet": "https://www.sportybet.com/gh/?shareCode=BGD96L"
+   },
+   "label": "High-Scoring O1.5/O2.5 · Over 2.5",
+   "code": "BGD96L",
+   "link": "https://www.sportybet.com/gh/?shareCode=BGD96L"
+  },
+  {
+   "codes": {
+    "sportybet": "FZS1Z0"
+   },
+   "legs": [
+    {
+     "date": "2027-01-02",
+     "kickoff": "2027-01-02T14:00:00Z",
+     "league": "Wales - Cymru Championship South",
+     "match": "Pontypridd Town v Treowen Stars",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.37,
+     "score": 0.693,
+     "result": "pending"
+    },
+    {
+     "date": "2027-01-02",
+     "kickoff": "2027-01-02T14:00:00Z",
+     "league": "Wales - Cymru Championship South",
+     "match": "Trethomas Bluebirds v Newport City FC",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.43,
+     "score": 0.664,
+     "result": "pending"
+    },
+    {
+     "date": "2027-01-02",
+     "kickoff": "2027-01-02T15:00:00Z",
+     "league": "England Amateur - National League North",
+     "match": "AFC Telford United v Marine FC",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.2,
+     "score": 0.792,
+     "result": "pending"
+    },
+    {
+     "date": "2027-01-02",
+     "kickoff": "2027-01-02T15:00:00Z",
+     "league": "Scotland - League 2",
+     "match": "Annan Athletic FC v Spartans FC",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.22,
+     "score": 0.779,
+     "result": "pending"
+    },
+    {
+     "date": "2027-01-02",
+     "kickoff": "2027-01-02T15:00:00Z",
+     "league": "England Amateur - Northern Premier League Premier",
+     "match": "Avro FC v FC United of Manchester",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.45,
+     "score": 0.655,
+     "result": "pending"
+    },
+    {
+     "date": "2027-01-02",
+     "kickoff": "2027-01-02T15:00:00Z",
+     "league": "England Amateur - Southern League Premier Central",
+     "match": "Leiston FC v Bury Town FC",
+     "market": "Over/Under",
+     "selection": "Over 2.5",
+     "odds": 1.54,
+     "score": 0.617,
+     "result": "pending"
+    },
+    {
+     "date": "2027-01-02",
+     "kickoff": "2027-01-02T18:00:00Z",
+     "league": "France - Ligue 2",
+     "match": "Clermont Foot v Pau FC",
+     "market": "Over/Under",
+     "selection": "Over 1.5",
+     "odds": 1.3,
+     "score": 0.731,
+     "result": "pending"
+    }
+   ],
+   "house": true,
+   "name": "High-Scoring O1.5/O2.5 · Master",
+   "strategy": "High-Scoring O1.5/O2.5",
+   "hsId": "hs15-master",
+   "floorExempt": true,
+   "dates": [
+    "2027-01-02"
+   ],
+   "date": "2027-01-02",
+   "firstKickoff": "2027-01-02T14:00:00Z",
+   "totalOdds": 8.33,
+   "combined": 0.0839,
+   "rating": 0.296,
+   "grade": "C",
+   "picks": 7,
+   "links": {
+    "sportybet": "https://www.sportybet.com/gh/?shareCode=FZS1Z0"
+   },
+   "label": "High-Scoring O1.5/O2.5 · Master",
+   "code": "FZS1Z0",
+   "link": "https://www.sportybet.com/gh/?shareCode=FZS1Z0"
+  }
+ ]
+}
