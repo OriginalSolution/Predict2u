@@ -1,5 +1,5 @@
 {
- "DATA_UPDATED": "2027-01-01T22:16:19Z",
+ "DATA_UPDATED": "2027-01-01T23:36:01Z",
  "stakeCurrency": "GHS",
  "flatStake": 10.0,
  "note": "Figures use only settled booking codes from our published slips. Pending codes are excluded. ROI assumes a flat GH₵10 stake on every settled code (no cash-out). The same slip booked on several sites is counted once in the headline, and once per site in the by-site table.",
@@ -13,7 +13,7 @@
   "returned": 22407.0,
   "profit": 6627.0,
   "roi": 42.0,
-  "pending": 1737,
+  "pending": 1773,
   "codesSettled": 4108,
   "codesWon": 725,
   "codesLost": 3383
@@ -1102,8 +1102,8 @@
  ],
  "picks": {
   "settled": 8890,
-  "won": 6606,
-  "lost": 2284,
+  "won": 6608,
+  "lost": 2282,
   "winRate": 74.3
  },
  "recent": [
@@ -1472,7 +1472,7 @@
    "kind": "high-odds",
    "odds": 3027.69,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 21,
    "profit": -10.0,
    "legs": [
@@ -1508,7 +1508,7 @@
      "match": "Coastal Union FC v Mbeya City FC",
      "selection": "Over 0.5",
      "odds": 1.9,
-     "result": "pending",
+     "result": "won",
      "score": "2:0"
     },
     {
@@ -1619,7 +1619,7 @@
     {
      "match": "Loughgall FC v Queens University",
      "selection": "Over 2.5",
-     "odds": 2.0,
+     "odds": 7.25,
      "result": "pending",
      "score": "2:0"
     }
@@ -1872,7 +1872,7 @@
      "match": "AL Faisaly (Jor) v AL Salt",
      "selection": "AL Faisaly (Jor)",
      "odds": 7.25,
-     "result": "lost",
+     "result": "pending",
      "score": "0:0"
     },
     {
@@ -2068,7 +2068,7 @@
      "match": "AL Faisaly (Jor) v AL Salt",
      "selection": "AL Salt",
      "odds": 3.05,
-     "result": "lost",
+     "result": "pending",
      "score": "0:0"
     }
    ]
@@ -3924,7 +3924,7 @@
      "selection": "Over 0.5",
      "odds": 1.25,
      "result": "pending",
-     "score": "3:0"
+     "score": "3:1"
     },
     {
      "match": "Tottenham v Brighton",
@@ -5212,7 +5212,7 @@
      "selection": "Over 0.5",
      "odds": 1.25,
      "result": "pending",
-     "score": "3:0"
+     "score": "3:1"
     },
     {
      "match": "Tottenham v Brighton",
@@ -5987,7 +5987,7 @@
    "kind": "slip",
    "odds": 260.43,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 24,
    "profit": -10.0,
    "legs": [
@@ -6051,7 +6051,7 @@
      "match": "Dover Athletic FC v Ebbsfleet United FC",
      "selection": "Over 1.5",
      "odds": 1.05,
-     "result": "pending",
+     "result": "won",
      "score": "2:1"
     },
     {
@@ -6135,7 +6135,7 @@
      "match": "Stade Malien de Bamako v AS Kayes",
      "selection": "Over 1.5",
      "odds": 6.25,
-     "result": "lost",
+     "result": "pending",
      "score": "0:1"
     },
     {
@@ -6184,7 +6184,7 @@
      "match": "Stade Malien de Bamako v AS Kayes",
      "selection": "Stade Malien de Bamako",
      "odds": 1.07,
-     "result": "lost",
+     "result": "pending",
      "score": "0:1"
     },
     {
@@ -6289,7 +6289,7 @@
      "match": "Dagenham and Redbridge FC v Maidstone United FC",
      "selection": "Dagenham and Redbridge FC",
      "odds": 1.66,
-     "result": "pending",
+     "result": "lost",
      "score": "0:0"
     },
     {
@@ -6667,7 +6667,7 @@
      "match": "Dagenham and Redbridge FC v Maidstone United FC",
      "selection": "Over 0.5",
      "odds": 6.25,
-     "result": "pending",
+     "result": "lost",
      "score": "0:0"
     },
     {
@@ -6757,7 +6757,7 @@
    "kind": "high-odds",
    "odds": 6295.6,
    "status": "lost",
-   "hit": 0,
+   "hit": 1,
    "total": 38,
    "profit": -10.0,
    "legs": [
@@ -6765,7 +6765,7 @@
      "match": "Stade Malien de Bamako v AS Kayes",
      "selection": "Stade Malien de Bamako",
      "odds": 1.07,
-     "result": "lost",
+     "result": "pending",
      "score": "0:1"
     },
     {
@@ -6814,7 +6814,7 @@
      "match": "Dover Athletic FC v Ebbsfleet United FC",
      "selection": "Over 1.5",
      "odds": 1.05,
-     "result": "pending",
+     "result": "won",
      "score": "2:1"
     },
     {
@@ -6912,7 +6912,7 @@
      "match": "Dagenham and Redbridge FC v Maidstone United FC",
      "selection": "Over 0.5",
      "odds": 6.25,
-     "result": "pending",
+     "result": "lost",
      "score": "0:0"
     },
     {
@@ -7178,7 +7178,7 @@
      "match": "Dagenham and Redbridge FC v Maidstone United FC",
      "selection": "Over 0.5",
      "odds": 6.25,
-     "result": "pending",
+     "result": "lost",
      "score": "0:0"
     }
    ]
