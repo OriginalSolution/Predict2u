@@ -439,6 +439,9 @@ Applies to sure80, GG, NYSM, NerdyTips, High-Scoring and the master pipeline. Dr
 
 ## 6. Services and accounts
 
+> **Relay moved to the Hostinger VPS (2 Jan 2027).** The live relay is now `https://relay.predict2u.com` (Hostinger VPS 2174856 `vps.chaledeals.com`, Docker Compose project `/opt/p2u-relay`, containers `p2u-relay` + `p2u-redis`, restart unless-stopped, HTTPS by Coolify Traefik + Let's Encrypt). Code is `p2u-relay` main (bff5745); env vars copied from Render (file `/opt/p2u-relay/p2u-relay.env`, mode 600). `REDIS_URL` points at the local `p2u-redis`. The preview host `https://p2u.69-62-118-235.sslip.io` serves the same container. Health: `curl https://relay.predict2u.com/health`. Render `p2u-relay` services are no longer called by the site.
+
+
 | Service | What | Account / login | Notes |
 |---|---|---|---|
 | GitHub | All repos, Pages, Actions | `OriginalSolution` (same account as old `riddimbossy-prog`) | Box `gh` CLI is logged in; token in `/home/box/.config/gh/hosts.yml` (box only) |
