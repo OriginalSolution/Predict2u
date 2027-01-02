@@ -51,6 +51,10 @@ jobs:
         run: node tests/public-data-size.test.js
       - name: Run repository consistency audit
         run: node audit-site.js
+      - name: Run Match Model engine tests
+        run: node match-model/test.js
+      - name: Verify remodeled Match Model site files
+        run: node check-remodel.js
       - name: Upload deterministic reports on failure
         if: failure()
         uses: actions/upload-artifact@v4

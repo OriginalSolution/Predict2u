@@ -70,7 +70,8 @@ const pages = ['index.html', 'board.html', 'engines.html', 'proof.html', 'commun
 pages.forEach(file => {
   const source = read(file);
   check(`${file} manifest`, source.includes('manifest.webmanifest'));
-  check(`${file} app controller`, source.includes('pwa-launch.js'));
+  if (file === 'index.html') check(`${file} remodel controller`, source.includes('assets/remodel.js'));
+  else check(`${file} app controller`, source.includes('pwa-launch.js'));
 });
 
 const admin = read('admin.html');
