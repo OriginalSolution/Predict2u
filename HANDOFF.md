@@ -447,7 +447,7 @@ Applies to sure80, GG, NYSM, NerdyTips, High-Scoring and the master pipeline. Dr
 | GitHub | All repos, Pages, Actions | `OriginalSolution` (same account as old `riddimbossy-prog`) | Box `gh` CLI is logged in; token in `/home/box/.config/gh/hosts.yml` (box only) |
 | GitHub Pages | predict2u.com hosting | same | Source `main` `/`; CNAME `predict2u.com` |
 | Domain predict2u.com | DNS → GitHub Pages | Registrar/login: **unknown** (not in repo or memory) | Renewal date **unknown** |
-| Render | Relay web service `p2u-relay` | Render workspace `tea-dbr591uc6qcc73crvc2g`; login in **the owner's vault** | Service `srv-dbr5cqt9fdbs73db28k0`, URL https://p2u-relay-c0mn.onrender.com, Frankfurt, plan **Starter**, auto-deploy on commit to `p2u-relay` `main`, created 13 Nov 2026. `render.yaml` also defines Key Value `p2u-relay-kv` (free). **Old `p2u-relay.onrender.com` is retired** (site repointed in PR #26) |
+| Render (previous host) | Relay web service `p2u-relay` | Render workspace `tea-dbr591uc6qcc73crvc2g`; login in **the owner's vault** | Service `srv-dbr5cqt9fdbs73db28k0`, URL https://p2u-relay-c0mn.onrender.com, Frankfurt, plan **Starter**, auto-deploy on commit to `p2u-relay` `main`, created 13 Nov 2026. `render.yaml` also defines Key Value `p2u-relay-kv` (free). **Old `p2u-relay.onrender.com` is retired** (site repointed in PR #26) **Replaced on 2 Jan 2027 by https://relay.predict2u.com on the Hostinger VPS (see note above).** |
 | Paystack (Medit USA LTD) | Card/MoMo payments for unlocks | Medit USA LTD Paystack account; login in **the owner's vault** | Relay runs on its **TEST** keys (`pay:true` in `/health`) |
 | Paystack (Predict2u, business 2091346) | Predict2u's own activation | account mail: `predict2u@gmail.com` | **Pending review**; see §1 |
 | Supabase project `tjbkkhirnwfensqzuvzn` | Community features: profiles, slips, follows, tails, leaderboard, user ranks, reports, avatars (`community.js`, `slip.js`, `board.html`, `cloud-config.js`), the weekly digest and the disabled news sync | Org / owner login: **unknown** (not determinable from the repo) | Browser uses the public publishable key (in `cloud-config.js`); server key is the `SUPABASE_SECRET_KEY` repo secret. SQL migrations in `supabase/` |
@@ -563,8 +563,8 @@ Monitor locally: `cd .github/monitor && python3 monitor.py` (no token = no issue
 - **Site:** merge to `main` → GitHub Pages deploys automatically. When you change site JS/CSS, bump
   `BUILD_VERSION.txt`, `sw.js` and the `?v=` query strings (the self-heal job keeps them in sync). PR checks:
   `engine-tests.yml` (pytest, check_rules, pyflakes) and `site-quality.yml`.
-- **Relay:** commit to `OriginalSolution/p2u-relay` `main` → Render auto-deploys `srv-dbr5cqt9fdbs73db28k0`.
-  Env vars are changed in the Render dashboard (never in git). Health: `curl https://p2u-relay-c0mn.onrender.com/health`
+- **Relay:** the live relay runs on the Hostinger VPS and does not auto-deploy. Copy the committed files from `OriginalSolution/p2u-relay` `main` into `/opt/p2u-relay/src` on VPS 2174856, then run `docker compose build relay && docker compose up -d --no-deps relay` in `/opt/p2u-relay`.
+  Env vars are in `/opt/p2u-relay/p2u-relay.env` on the VPS (mode 600, never in git). Health: `curl https://relay.predict2u.com/health`
   should return `{"ok":true,...,"pay":true}`.
 
 ### Switch to paid mode (ONLY with the owner's yes, after Paystack approval and LIVE keys)
@@ -582,5 +582,5 @@ Monitor locally: `cd .github/monitor && python3 monitor.py` (no token = no issue
 1. https://predict2u.com loads; feeds are fresh (run `monitor.yml` or look at its last run).
 2. Actions: `engine-ticker.yml` has a run **in progress**; `engine-watchdog.yml` runs every ~30 min and is green.
 3. Issue #22 (health) and any `monitor` / `[watchdog]` issues.
-4. `curl https://p2u-relay-c0mn.onrender.com/health` → `ok:true`.
+4. `curl https://relay.predict2u.com/health` → `ok:true`.
 5. `p2u-free-mode.js` still `true` unless the owner switched to paid.
