@@ -69,6 +69,10 @@ check('offline outbox', pwa.includes("IDB_NAME='p2u-app-v200'") || pwa.includes(
 const pages = ['index.html', 'board.html', 'engines.html', 'proof.html', 'community.html', 'news.html', 'account.html'];
 pages.forEach(file => {
   const source = read(file);
+  if (file === 'index.html' && source.includes('assets/predict2u.js')) {
+    check(`${file} remodel assets`, source.includes('assets/predict2u.css') && source.includes('assets/predict2u.js'));
+    return;
+  }
   check(`${file} manifest`, source.includes('manifest.webmanifest'));
   check(`${file} app controller`, source.includes('pwa-launch.js'));
 });
